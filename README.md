@@ -1,6 +1,6 @@
 # Project Atlas
 
-Atlas Industries is a fictional offshore drilling contractor: 12 rigs, about 3,200 people, about $1.3B revenue. It exists so that applied enterprise AI questions can be tested against one coherent company instead of disconnected demos.
+Atlas Industries is a **fictional** offshore drilling contractor (not a real company): 12 rigs, about 3,200 people, about $1.3B revenue. It exists so that applied enterprise AI questions can be tested against one coherent company instead of disconnected demos.
 
 The working question: **if you set out to transform a company with AI, what actually has to be true for it to work?**
 
@@ -14,6 +14,7 @@ The working question: **if you set out to transform a company with AI, what actu
 
 | Path | What it holds |
 | --- | --- |
+| `company/` | The Atlas company profile: functions, processes, P&L, leadership |
 | `ROADMAP.md` | Current plan and what each week delivers |
 | `DECISIONS.md` | Decisions made, with the reason |
 | `CLAUDE.md` | Working rules for coding agents |

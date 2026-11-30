@@ -1,12 +1,15 @@
-# Atlas Industries: company profile
+# Atlas Industries (fictional company): profile
 
-**Status: draft v0.1 for the owner's review.** Every figure is a fictional modeling assumption.
+> **Atlas Industries is not a real company.** It is an invented offshore drilling contractor used as a test bed for applied AI work. Every person, rig, customer, contract and number here is made up. It is not based on, and does not describe, any single real company; any resemblance to a real business or person is coincidental.
+
+**Status: v0.1, approved by the owner on 2026-11-30.**
 
 ## 1. The business in one paragraph
 
 Atlas owns 12 offshore drilling rigs and rents them, with crews, to oil and gas producers under contracts that pay a fixed rate per day (the dayrate). Atlas does not own any oil. It makes money when a rig is on contract and working, and loses it when a rig is idle or broken down, because most of its costs (crew, maintenance, debt) continue either way. Think of an airline that owns very expensive planes: the whole game is keeping them flying and full.
 
-- Headquarters: Houston. Founded 1987. Publicly traded.
+- Company name: Atlas Industries (fictional)
+- Headquarters: Houston (fictional). Founded 1987 (fictional). Publicly traded (fictional, no real ticker).
 - Fleet: 8 deepwater drillships, 4 harsh-environment semisubmersibles.
 - Regions: US Gulf, Brazil, West Africa, North Sea, Australia.
 - People: about 3,200 employees and contractors.

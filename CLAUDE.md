@@ -17,6 +17,16 @@ Do not build ahead of the roadmap or add scope that was not asked for.
 - Atlas must work with all AI removed. AI is added on top and measured against that baseline.
 - This is applied work, not academic research. Prefer a working result with a number over a survey.
 
+## The public lens
+
+Everything here is also raw material for published writing (Substack, LinkedIn, X) from 2027. The through-line is a **playbook for running an AI transformation, shown on one fictional company**: here is the company, its people and its problems, and here is how AI would be applied to it step by step.
+
+- Two kinds of output feed the writing: **playbook steps** (how to choose where AI goes, size it, win over leadership, measure it) and **builds** (one use case or tool at a time, with a result).
+- The reader is both the leader deciding where to invest and the builder doing the work. Explain the reasoning behind each choice, not just the choice.
+- Keep Atlas as realistic as a real company of its kind. When something is easy only because Atlas is fictional (clean data, invented numbers, no politics), say so and note what would be harder in reality.
+- The owner wants to be challenged. Push back on weak reasoning before agreeing.
+- Capture what was learned and what was surprising as the work happens; those notes become the articles.
+
 ## The privacy boundary
 
 - `private/` holds the project history and research on real companies used as reference. Nothing in `private/` is ever released.

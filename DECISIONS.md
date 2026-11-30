@@ -9,6 +9,7 @@
 | 2026-11-30 | Applied focus: each week yields one question, one build, one number, one takeaway | Serves both leaders and builders, and the owner's own learning |
 | 2026-11-30 | Atlas may be released later; `private/` never is, and nothing outside it names a real reference company or employer | Keeps a clean line between the fictional company and its inspiration |
 | 2026-11-30 | December stays private: no posting, no external users | Pilot first |
+| 2026-11-30 | Company first: a one-document profile (four functions, their processes, P&L, leadership), then an AI opportunity map, then build | The company is the fixed stage for 52 weeks of problems; the profile stays at scaffold depth |
 
 ## Proposed, not yet decided
 

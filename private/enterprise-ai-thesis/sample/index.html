@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enterprise Calendar Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a working tool. Controls in one row, summary tiles, then two charts, then how findings would read. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --ink:#191c22; --ink-2:#5b6270; --line:#dfe2e8; --accent:#1b64be;
+  --cap:#257de0; --rel:#f47230; --del:#00b894; --muted-mark:#aab0bb; --note-bg:#fff6dd; --note-ink:#5c4400;
+  --display:"IBM Plex Serif",Georgia,serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#111317; --surface:#191919; --ink:#efefef; --ink-2:#a2a8b3; --line:#30343b; --accent:#6aabf1;
+    --cap:#338ced; --rel:#e76624; --del:#00a888; --muted-mark:#5a606b; --note-bg:#33290a; --note-ink:#f2dc9b;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111317; --surface:#191919; --ink:#efefef; --ink-2:#a2a8b3; --line:#30343b; --accent:#6aabf1;
+  --cap:#338ced; --rel:#e76624; --del:#00a888; --muted-mark:#5a606b; --note-bg:#33290a; --note-ink:#f2dc9b;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:1040px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:20px}
+h1{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:20px;margin:0 0 4px;text-wrap:balance}
+p{margin:0}
+.lede{color:var(--ink-2);max-width:65ch}
+.note{background:var(--note-bg);color:var(--note-ink);border-radius:8px;padding:10px 14px;font-size:14px;max-width:none}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.sub{color:var(--ink-2);font-size:14px;max-width:70ch}
+.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.controls label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink-2);font-weight:500}
+.controls output{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+select,input[type=range]{width:100%;font:inherit}
+select{padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+input[type=range]{accent-color:var(--accent)}
+select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile .k{font-size:13px;color:var(--ink-2)}
+.tile .v{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.2}
+.tile .d{font-size:12px;color:var(--ink-2)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink-2);margin:10px 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.scroll{overflow-x:auto}
+svg{display:block;width:100%;height:auto}
+.scroll svg{min-width:760px}
+svg text{font-family:var(--body);fill:var(--ink)}
+svg .t2{fill:var(--ink-2)}
+details{margin-top:10px;font-size:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+table{border-collapse:collapse;width:100%;margin-top:8px;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink-2);font-weight:500}
+ul.findings{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:70ch}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;line-height:1.4;padding:6px 9px;border-radius:6px;max-width:240px;opacity:0;transition:opacity .08s;z-index:10}
+@media (max-width:760px){.controls,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}h1{font-size:25px}}
+@media (max-width:420px){.controls,.tiles{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <header style="display:flex;flex-direction:column;gap:10px">
+    <h1>The Enterprise Calendar: a sample of the output</h1>
+    <p class="lede">When can each kind of enterprise work be handed to AI, and which of three clocks is holding it back: what models can do, how reliably they do it, or how much companies let them do.</p>
+    <p class="note"><strong>Illustrative numbers.</strong> Every workflow setting and industry mix on this page is a placeholder chosen to show how the tool behaves. Nothing here is a finding. The one real input is the starting point: a 27-hour task horizon doubling about every 3.6 months, as reported for METR's November 2026 update.</p>
+  </header>
+
+  <section class="card" aria-label="Assumptions">
+    <div class="controls">
+      <label for="industry">Industry
+        <select id="industry"></select>
+      </label>
+      <label for="dbl">Capability doubles every <output id="dblOut"></output>
+        <input id="dbl" type="range" min="2" max="8" step="0.1" value="3.6">
+      </label>
+      <label for="relm">Reliability lag <output id="relOut"></output>
+        <input id="relm" type="range" min="0.5" max="2" step="0.1" value="1">
+      </label>
+      <label for="delm">Delegation lag <output id="delOut"></output>
+        <input id="delm" type="range" min="0.5" max="2" step="0.1" value="1">
+      </label>
+    </div>
+  </section>
+
+  <section class="tiles" aria-label="Summary" id="tiles"></section>
+
+  <section class="card">
+    <h2>When each workflow crosses each clock</h2>
+    <p class="sub">Each row is a workflow. The three marks show when capability arrives, when it is dependable enough for production, and when companies hand it over. Changing the industry does not move these; the sliders do.</p>
+    <div class="legend" aria-hidden="true">
+      <span><svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="var(--cap)"/></svg>Capability</span>
+      <span><svg width="14" height="14"><rect x="2.5" y="2.5" width="9" height="9" transform="rotate(45 7 7)" fill="var(--rel)"/></svg>Reliability</span>
+      <span><svg width="14" height="14"><rect x="1.5" y="1.5" width="11" height="11" fill="var(--del)"/></svg>Delegation</span>
+    </div>
+    <div class="scroll"><svg id="cal" role="img" aria-label="Timeline of capability, reliability and delegation dates for each workflow"></svg></div>
+    <details><summary>Show as table</summary><div class="scroll"><table id="calTable"></table></div></details>
+  </section>
+
+  <section class="card">
+    <h2 id="lineTitle"></h2>
+    <p class="sub">Share of all work hours in the industry that could be delegated by the end of each year. The ceiling is the share of work done on a screen, so a frontline-heavy industry levels off low however fast the clocks run.</p>
+    <svg id="line" role="img" aria-label="Share of work hours delegable by year, by industry"></svg>
+    <details><summary>Show as table</summary><div class="scroll"><table id="lineTable"></table></div></details>
+  </section>
+
+  <div class="two">
+    <section class="card">
+      <h2>How findings would read</h2>
+      <p class="sub">Generated from the settings above, to show the kind of statement the report would make.</p>
+      <ul class="findings" id="findings"></ul>
+    </section>
+    <section class="card">
+      <h2>What the real version replaces</h2>
+      <ul class="findings">
+        <li><strong>Industry mixes</strong> come from public labour statistics on occupations by industry, not placeholders.</li>
+        <li><strong>Workflow settings</strong> are scored against a published rubric by two models, with disagreements shown.</li>
+        <li><strong>Lags</strong> are anchored to measured data where it exists, and marked as estimates where it does not.</li>
+        <li><strong>Each workflow</strong> links to the evidence behind its three dates.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<div id="tip" role="status"></div>
+
+<script>
+const NOW = 2026 + 11/12, FRONTIER = 27, XMAX = 2034;
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+// Placeholder settings: hours of unattended work needed, months of reliability lag, months of delegation lag.
+const WF = [
+  {id:"se", name:"Software engineering",              need:40,  rel:9,  del:6},
+  {id:"cs", name:"Customer service",                  need:4,   rel:12, del:12},
+  {id:"mk", name:"Marketing content",                 need:16,  rel:6,  del:9},
+  {id:"an", name:"Analytics and reporting",           need:64,  rel:9,  del:9},
+  {id:"lg", name:"Legal and contract review",         need:160, rel:15, del:18},
+  {id:"fn", name:"Finance back office",               need:240, rel:15, del:18},
+  {id:"sc", name:"Supply chain and merchandise planning", need:800, rel:12, del:12},
+  {id:"fl", name:"Frontline store and field work",    physical:true}
+];
+const IND = [
+  {id:"it",  name:"IT services and consulting", screen:.92, mix:{se:.55,cs:.05,mk:.05,an:.15,lg:.03,fn:.07,sc:.10}},
+  {id:"bk",  name:"Banking and insurance",      screen:.85, mix:{se:.15,cs:.25,mk:.05,an:.15,lg:.10,fn:.25,sc:.05}},
+  {id:"ph",  name:"Pharma and life sciences",   screen:.60, mix:{se:.10,cs:.05,mk:.15,an:.30,lg:.10,fn:.15,sc:.15}},
+  {id:"lo",  name:"Logistics",                  screen:.22, mix:{se:.10,cs:.20,mk:.05,an:.15,lg:.05,fn:.15,sc:.30}},
+  {id:"rt",  name:"Retail",                     screen:.18, mix:{se:.10,cs:.20,mk:.15,an:.15,lg:.03,fn:.12,sc:.25}},
+  {id:"rs",  name:"Restaurants",                screen:.08, mix:{se:.05,cs:.15,mk:.25,an:.15,lg:.05,fn:.20,sc:.15}}
+];
+const YEARS = [2026,2027,2028,2029,2030,2031,2032,2033];
+const $ = id => document.getElementById(id);
+const el = (n, a={}, t) => { const e=document.createElementNS("http://www.w3.org/2000/svg",n); for(const k in a) e.setAttribute(k,a[k]); if(t!=null) e.textContent=t; return e; };
+const fmt = y => y <= NOW ? "Reached" : y >= XMAX ? "After 2033" : MONTHS[Math.min(11,Math.floor((y%1)*12+1e-6))]+" "+Math.floor(y);
+const pct = v => Math.round(v*100)+"%";
+
+function compute(){
+  const d=+$("dbl").value, rm=+$("relm").value, dm=+$("delm").value;
+  return WF.map(w=>{
+    if(w.physical) return {...w};
+    const capRaw = NOW + Math.log2(w.need/FRONTIER)*d/12;
+    const relRaw = capRaw + w.rel*rm/12, delRaw = relRaw + w.del*dm/12;
+    const waits = {Capability:Math.max(0,capRaw-NOW), Reliability:Math.max(0,relRaw-Math.max(NOW,capRaw)), Delegation:Math.max(0,delRaw-Math.max(NOW,relRaw))};
+    const top = Object.entries(waits).sort((a,b)=>b[1]-a[1])[0];
+    return {...w, cap:capRaw, relD:relRaw, delD:delRaw, binding: top[1]>0 ? top[0] : "None"};
+  });
+}
+const share = (ind, rows, y) => ind.screen * rows.filter(r=>!r.physical && r.delD <= y+1).reduce((s,r)=>s+ind.mix[r.id],0);
+
+const tip=$("tip");
+function hook(node, text){
+  node.setAttribute("tabindex","0");
+  const show=e=>{ tip.textContent=text; tip.style.opacity=1; const r=node.getBoundingClientRect();
+    tip.style.left=Math.min(window.innerWidth-250,Math.max(8,r.left+r.width/2-60))+"px"; tip.style.top=Math.max(8,r.top-tip.offsetHeight-8)+"px"; };
+  const hide=()=>tip.style.opacity=0;
+  node.addEventListener("mouseenter",show); node.addEventListener("focus",show);
+  node.addEventListener("mouseleave",hide); node.addEventListener("blur",hide);
+}
+
+function drawCal(rows){
+  const svg=$("cal"); svg.innerHTML="";
+  const W=980, L=262, R=800, top=30, rh=46, H=top+rows.length*rh+10;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const x = y => L + (Math.min(Math.max(y,NOW),XMAX)-NOW)/(XMAX-NOW)*(R-L);
+  svg.append(el("text",{x:L-6,y:14,"font-size":12,"text-anchor":"end",class:"t2"},"Now"));
+  svg.append(el("line",{x1:L,x2:L,y1:top-8,y2:H-10,stroke:"var(--line)"}));
+  for(let y=2027;y<=2033;y++){ const px=x(y);
+    svg.append(el("line",{x1:px,x2:px,y1:top-8,y2:H-10,stroke:"var(--line)","stroke-dasharray":"2 4"}));
+    svg.append(el("text",{x:px,y:14,"font-size":12,"text-anchor":"middle",class:"t2"},y)); }
+  svg.append(el("text",{x:R+16,y:14,"font-size":12,class:"t2"},"Slowest clock"));
+  rows.forEach((r,i)=>{
+    const cy=top+i*rh+rh/2;
+    if(i) svg.append(el("line",{x1:0,x2:W,y1:top+i*rh,y2:top+i*rh,stroke:"var(--line)"}));
+    svg.append(el("text",{x:0,y:cy+5,"font-size":14,"font-weight":500},r.name));
+    if(r.physical){
+      svg.append(el("line",{x1:L,x2:R,y1:cy,y2:cy,stroke:"var(--muted-mark)","stroke-width":2,"stroke-dasharray":"6 6"}));
+      svg.append(el("rect",{x:L+60,y:cy-11,width:372,height:22,fill:"var(--surface)"}));
+      svg.append(el("text",{x:L+68,y:cy+4,"font-size":13,class:"t2"},"Physical work. AI assists the worker; the clocks do not apply."));
+      svg.append(el("text",{x:R+16,y:cy+5,"font-size":13,class:"t2"},"Physical world"));
+      return;
+    }
+    const xs=[x(r.cap),x(r.relD),x(r.delD)];
+    svg.append(el("line",{x1:xs[0],x2:xs[2],y1:cy,y2:cy,stroke:"var(--muted-mark)","stroke-width":2}));
+    const ring={stroke:"var(--surface)","stroke-width":2};
+    const c=el("circle",{cx:xs[0],cy,r:7,fill:"var(--cap)",...ring});
+    const dmd=el("rect",{x:xs[1]-6,y:cy-6,width:12,height:12,transform:`rotate(45 ${xs[1]} ${cy})`,fill:"var(--rel)",...ring});
+    const sq=el("rect",{x:xs[2]-7,y:cy-7,width:14,height:14,fill:"var(--del)",...ring});
+    hook(c, `${r.name}. Capability: ${fmt(r.cap)} (needs about ${r.need} hours unattended)`);
+    hook(dmd, `${r.name}. Reliable enough for production: ${fmt(r.relD)}`);
+    hook(sq, `${r.name}. Handed over by companies: ${fmt(r.delD)}`);
+    svg.append(c,dmd,sq);
+    svg.append(el("text",{x:R+16,y:cy-2,"font-size":13,"font-weight":600},r.binding));
+    svg.append(el("text",{x:R+16,y:cy+14,"font-size":12,class:"t2"},"Delegable: "+fmt(r.delD).toLowerCase().replace(/^\w{3} /,m=>m[0].toUpperCase()+m.slice(1))));
+  });
+  $("calTable").innerHTML="<tr><th>Workflow</th><th>Hours needed</th><th>Capability</th><th>Reliability</th><th>Delegation</th><th>Slowest clock</th></tr>"+
+    rows.map(r=>r.physical?`<tr><td>${r.name}</td><td colspan="5">Physical work; not on the clocks</td></tr>`:
+      `<tr><td>${r.name}</td><td>${r.need}</td><td>${fmt(r.cap)}</td><td>${fmt(r.relD)}</td><td>${fmt(r.delD)}</td><td>${r.binding}</td></tr>`).join("");
+}
+
+function drawLine(rows, sel){
+  const svg=$("line"); svg.innerHTML="";
+  const W=980,H=340,L=44,R=760,T=16,B=H-30;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const x=y=>L+(y-2026)/(2033-2026)*(R-L), yy=v=>B-v*(B-T);
+  [0,.25,.5,.75,1].forEach(v=>{ svg.append(el("line",{x1:L,x2:R,y1:yy(v),y2:yy(v),stroke:"var(--line)"}));
+    svg.append(el("text",{x:L-8,y:yy(v)+4,"font-size":12,"text-anchor":"end",class:"t2"},pct(v))); });
+  YEARS.forEach(y=>svg.append(el("text",{x:x(y),y:H-8,"font-size":12,"text-anchor":"middle",class:"t2"},y)));
+  const series=IND.map(ind=>({ind,vals:YEARS.map(y=>share(ind,rows,y))}));
+  const labels=series.map(s=>({s,y:yy(s.vals.at(-1))})).sort((a,b)=>a.y-b.y);
+  for(let i=1;i<labels.length;i++) if(labels[i].y-labels[i-1].y<16) labels[i].y=labels[i-1].y+16;
+  series.sort((a,b)=>(a.ind===sel)-(b.ind===sel)).forEach(s=>{
+    const on=s.ind===sel, col=on?"var(--cap)":"var(--muted-mark)";
+    svg.append(el("polyline",{points:s.vals.map((v,i)=>x(YEARS[i])+","+yy(v)).join(" "),fill:"none",stroke:col,"stroke-width":on?2.5:1.5,"stroke-linejoin":"round"}));
+    s.vals.forEach((v,i)=>{ if(on) svg.append(el("circle",{cx:x(YEARS[i]),cy:yy(v),r:4,fill:col,stroke:"var(--surface)","stroke-width":2}));
+      const hit=el("circle",{cx:x(YEARS[i]),cy:yy(v),r:11,fill:"transparent"}); hook(hit,`${s.ind.name}, end of ${YEARS[i]}: ${pct(v)} of work hours`); svg.append(hit); });
+    const lab=labels.find(l=>l.s===s);
+    svg.append(el("text",{x:R+12,y:lab.y+4,"font-size":13,"font-weight":on?600:400,class:on?"":"t2"},`${s.ind.name}  ${pct(s.vals.at(-1))}`));
+  });
+  $("lineTitle").textContent=`Work hours that could be delegated: ${sel.name} against other industries`;
+  $("lineTable").innerHTML="<tr><th>Industry</th>"+YEARS.map(y=>`<th>${y}</th>`).join("")+"</tr>"+
+    IND.map(ind=>`<tr><td>${ind.name}</td>`+YEARS.map(y=>`<td>${pct(share(ind,rows,y))}</td>`).join("")+"</tr>").join("");
+}
+
+function render(){
+  $("dblOut").textContent=(+$("dbl").value).toFixed(1)+" months";
+  $("relOut").textContent="×"+(+$("relm").value).toFixed(1);
+  $("delOut").textContent="×"+(+$("delm").value).toFixed(1);
+  const rows=compute(), sel=IND.find(i=>i.id===$("industry").value), digital=rows.filter(r=>!r.physical);
+  const w={}; digital.forEach(r=>w[r.binding]=(w[r.binding]||0)+sel.mix[r.id]);
+  const slow=Object.entries(w).sort((a,b)=>b[1]-a[1])[0];
+  $("tiles").innerHTML=[
+    ["Work done on a screen",pct(sel.screen),"of all work hours in this industry"],
+    ["Delegable by end of 2028",pct(share(sel,rows,2028)),"of all work hours"],
+    ["Delegable by end of 2030",pct(share(sel,rows,2030)),"of all work hours"],
+    ["Slowest clock",slow[0],"for "+pct(slow[1])+" of screen-based work"]
+  ].map(t=>`<div class="tile"><span class="k">${t[0]}</span><span class="v">${t[1]}</span><span class="d">${t[2]}</span></div>`).join("");
+  drawCal(rows); drawLine(rows,sel);
+  const it=IND[0], rt=IND.find(i=>i.id==="rt");
+  const capBy27=digital.filter(r=>r.cap<=2028).length;
+  const gaps=digital.map(r=>(r.delD-r.cap)*12).sort((a,b)=>a-b), med=Math.round(gaps[Math.floor(gaps.length/2)]);
+  const last=digital.slice().sort((a,b)=>b.delD-a.delD)[0];
+  $("findings").innerHTML=[
+    `By the end of 2028, ${pct(share(it,rows,2028))} of work hours in IT services could be delegated, against ${pct(share(rt,rows,2028))} in retail.`,
+    `Capability stops being the constraint for ${capBy27} of ${digital.length} screen-based workflows by the end of 2027.`,
+    `Handover trails capability by a median of ${med} months. The gap is organisational, not technical.`,
+    `${last.name} is the last workflow to be handed over (${fmt(last.delD)}), held back by ${last.binding.toLowerCase()}.`
+  ].map(t=>`<li>${t}</li>`).join("");
+}
+$("industry").innerHTML=IND.map(i=>`<option value="${i.id}">${i.name}</option>`).join("");
+$("industry").value="rt";
+["industry","dbl","relm","delm"].forEach(id=>$(id).addEventListener("input",render));
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,2940 @@
+[
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "ChatGPT plugins (beta)",
+  "announced": "2023-03",
+  "what_was_built": "Third-party plugins that let ChatGPT call external services through a plugin store inside ChatGPT, announced 23 March 2023 as a gradual alpha rollout; OpenAI also hosted two plugins itself (a web browser and a code interpreter) and open-sourced a retrieval plugin.",
+  "layers": [
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "OpenAI closed plugin installation and new plugin conversations on 19 March 2024 and ended existing conversations on 9 April 2024 (OpenAI forum notice, read directly; corroborated by Zapier's help page). The notice links to an OpenAI help article on winding down the plugins beta that now returns 404, so OpenAI's stated reason (first pass: GPTs offered a better route) could not be re-read. The 2023 launch post is now labelled outdated. The OpenAI-hosted code interpreter outlived the store as a built-in ChatGPT capability (see separate case); the later fate of the browsing plugin and the retrieval plugin was not checked. In 2026 OpenAI reused the word 'plugins' for a different construct (skills + reference files + connected apps) that replaces custom GPTs.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://openai.com/index/chatgpt-plugins/?authuser=0",
+    "publisher": "OpenAI",
+    "date": "2023-03-23",
+    "supports": "Launch post (dated March 23, 2023); now carries a banner saying the post is outdated; names browser and code interpreter as OpenAI-hosted plugins.",
+    "access": "fetched_and_read",
+    "quote": "We’ve implemented initial support for plugins in ChatGPT."
+   },
+   {
+    "url": "https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877",
+    "publisher": "OpenAI Developer Community",
+    "date": "2024-03-19",
+    "supports": "Closure notice posted 19 March 2024 with both dates.",
+    "access": "fetched_and_read",
+    "quote": "On March 19, 2024, you will no longer be able to install new plugins or create new conversations with existing plugins."
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/24785309335565",
+    "publisher": "Zapier",
+    "date": "2024",
+    "supports": "Partner confirmation of the 19 March and 9 April 2024 dates.",
+    "access": "fetched_and_read",
+    "quote": "Your ChatGPT conversations using the Zapier ChatGPT plugin will stop working on April 9, 2024."
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8988022-winding-down-the-chatgpt-plugins-beta",
+    "publisher": "OpenAI Help Center",
+    "date": "2024",
+    "supports": "OpenAI wind-down article linked from the forum notice; returned HTTP 404 on 3 Dec 2026.",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities",
+    "publisher": "OpenAI Help Center",
+    "date": "2026-12",
+    "supports": "Old code-interpreter-plugin help URL now redirects to the current data analysis article, showing the Python tool persists.",
+    "access": "fetched_and_read",
+    "quote": "For some data-analysis tasks, ChatGPT writes and runs Python code in a stateful Jupyter notebook environment.",
+    "resolved_url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Launch post, OpenAI forum closure notice and Zapier help page all read. OpenAI's own wind-down help article is gone (404), so the stated reason is not re-verified; the driver is retained from the first pass on that basis.",
+  "in_window": true,
+  "change_type": "shutdown",
+  "lifespan_months": 13,
+  "lifespan_note": "2023-03 (alpha launch) to 2024-04 (existing plugin conversations ended 9 April 2024).",
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Third-party plugin store and plugin manifest mechanism for calling partner APIs from ChatGPT.",
+    "fate": "removed",
+    "fate_date": "2024-04",
+    "stated_reason": null,
+    "evidence_url": "https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "OpenAI-hosted code interpreter plugin (sandboxed Python).",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "OpenAI-hosted web browsing plugin.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/index/chatgpt-plugins/?authuser=0"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Open-sourced knowledge-base retrieval plugin for self-hosting.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/index/chatgpt-plugins/?authuser=0"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Custom GPTs and the GPT Store",
+  "announced": "2023-11",
+  "what_was_built": "User-built custom versions of ChatGPT (instructions, knowledge files, custom actions), announced at DevDay on 6 November 2023, with a public GPT Store opened in January 2024. OpenAI promised a builder revenue programme for Q1 2024.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access",
+   "vendor_product_adoption",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "OpenAI's help-centre FAQ (read directly) says custom GPTs are scheduled to retire on 11 December 2026, with FedRAMP workspaces and Enterprise workspaces holding a qualifying approved deferral retiring on 28 February 2027. Enterprise timeline in the FAQ: admin notice 11 Sep 2026, migration experience targeted 22 Sep, new GPT creation ended 26 Oct 2026 (FedRAMP excepted). On migration the GPT's instructions become a skill in a plugin, knowledge files are copied to plugin reference files, connected apps carry over, and custom actions do not transfer (rebuilding may need a custom MCP server); the selected model does not carry over; existing conversations stay accessible. The FAQ gives no creation cut-off for non-Enterprise plans and no explicit reason for retirement; the only rationale offered is that plugins 'can bring reusable instructions, reference files, and connected apps together'. As of 3 December 2026 GPTs were still running.",
+  "change_driver": "unknown",
+  "reported_results": "OpenAI launch post: users had created 'over 3 million custom versions of ChatGPT' (as of Jan 2024). No later official usage or builder-revenue figures found.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/11/06/everything-announced-at-openais-first-developer-event/",
+    "publisher": "TechCrunch",
+    "date": "2023-11-06",
+    "supports": "GPTs and a GPT Store announced at DevDay.",
+    "access": "fetched_and_read",
+    "quote": "OpenAI announced that it will let users create their own versions of GPT for fun or productivity use cases."
+   },
+   {
+    "url": "https://openai.com/index/introducing-the-gpt-store/?re=true",
+    "publisher": "OpenAI",
+    "date": "2024-01-10",
+    "supports": "GPT Store launch (10 January 2024); 3 million figure; Q1 builder revenue programme promise.",
+    "access": "fetched_and_read",
+    "quote": "In Q1 we will launch a GPT builder revenue program."
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "publisher": "OpenAI Help Center",
+    "date": "2026-12",
+    "supports": "Retirement and migration FAQ: dates, what migrates, Enterprise timeline.",
+    "access": "fetched_and_read",
+    "quote": "Custom GPTs are scheduled to retire on Dec 11, 2026."
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/",
+    "publisher": "TechRepublic",
+    "date": "2026-10",
+    "supports": "Secondary coverage of the retirement (site returned HTTP 403; claims not re-read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://campustechnology.com/articles/2026/10/05/openai-discontinuing-custom-gpts-and-moving-to-plugin-architecture.aspx",
+    "publisher": "Campus Technology",
+    "date": "2026-10-05",
+    "supports": "Secondary coverage; gives 26 Oct creation cut-off and an 11 Feb 2027 deferral date that differs from the current FAQ (28 Feb 2027).",
+    "access": "fetched_and_read",
+    "quote": "Custom GPT retirement is currently scheduled for Dec. 11, 2026, although the company says timing and migration availability can vary by account and workspace."
+   },
+   {
+    "url": "https://venturebeat.com/technology/openai-now-accepting-chatgpt-app-submissions-from-third-party-devs-launches",
+    "publisher": "VentureBeat",
+    "date": "2025-12",
+    "supports": "Apps SDK / app directory alongside the GPT Store in late 2025 (site returned HTTP 429; not re-read).",
+    "access": "fetch_failed"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Retirement timeline and migration mapping read directly from OpenAI's FAQ (page showed 'Updated: 8 hours ago'). Correction: the deferral date is 28 Feb 2027 on the FAQ; Campus Technology (5 Oct 2026) printed 11 Feb 2027, which the first pass repeated. No OpenAI statement of why GPTs are being retired was found. TechRepublic and VentureBeat pages were blocked.",
+  "in_window": true,
+  "change_type": "true_rebuild",
+  "lifespan_months": 37,
+  "lifespan_note": "2023-11 (DevDay announcement) to 2026-12 (standard scheduled retirement, 11 December 2026; not yet reached on 3 December 2026).",
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Custom instructions (the GPT system prompt) configured in the GPT builder.",
+    "fate": "replaced",
+    "fate_date": "2026-12",
+    "stated_reason": "Instructions become a skill within a plugin; OpenAI gives no reason beyond plugins bundling instructions, files and apps.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Knowledge files attached to a GPT for retrieval.",
+    "fate": "replaced",
+    "fate_date": "2026-12",
+    "stated_reason": "Copied into the plugin reference files on migration.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Custom actions (OpenAPI-described calls to external services).",
+    "fate": "removed",
+    "fate_date": "2026-12",
+    "stated_reason": "Do not transfer; rebuilding may require a custom MCP server.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Connected apps attached to a GPT.",
+    "fate": "kept",
+    "fate_date": "2026-12",
+    "stated_reason": "Added to the migrated plugin as apps.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "GPT Store distribution, public GPT pages and sharing settings.",
+    "fate": "removed",
+    "fate_date": "2026-12",
+    "stated_reason": "GPT pages become inaccessible at retirement; sharing settings do not carry over.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "GPT builder revenue programme promised for Q1 2024.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/index/introducing-the-gpt-store/?re=true"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Enterprise admin controls over GPTs (creation freeze, bulk migration via Admin plugin, plugin permissions).",
+    "fate": "replaced",
+    "fate_date": "2026-10",
+    "stated_reason": "New GPT creation ended 26 Oct 2026 for affected Enterprise workspaces; plugin permissions take over.",
+    "evidence_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Assistants API",
+  "announced": "2023-11",
+  "what_was_built": "A stateful API (assistants, threads, runs) with built-in code interpreter, retrieval/file search and function calling, launched in beta at DevDay 2023 as OpenAI's 'first step' toward agent-like experiences in third-party apps.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "OpenAI staff announced on 26 August 2025 that the Assistants API beta would sunset one year later; OpenAI's migration guide and deprecations page (both read) confirm it was sunset on 26 August 2026 and is no longer available, with the Responses API and Conversations API as replacements. Mapping: assistants -> request configuration kept in the developer's application, threads -> conversations, runs -> responses, run steps -> items. OpenAI's stated reasoning: Assistants were 'our early take on how agents could be built (before reasoning models)' and Responses had reached feature parity. The deprecations page also shows that /v1/prompts reusable prompt objects, the Evals API and OpenAI's Agent Builder were shut down on 30 November 2026. Azure documentation quoted in a Microsoft Q&A answer gives the same 26 August 2026 retirement in favour of Foundry Agents.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/11/06/everything-announced-at-openais-first-developer-event/",
+    "publisher": "TechCrunch",
+    "date": "2023-11-06",
+    "supports": "Assistants API launched at DevDay 2023.",
+    "access": "fetched_and_read",
+    "quote": "At its first developer day event, OpenAI launched a new Assistants API, to let developers build their own “agent-like experiences.”"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/assistants/migration",
+    "publisher": "OpenAI",
+    "date": "2026",
+    "supports": "Migration guide stating the sunset and the object mapping.",
+    "access": "fetched_and_read",
+    "quote": "The Assistants API was officially sunset on August 26, 2026, and is no longer available."
+   },
+   {
+    "url": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666",
+    "publisher": "OpenAI Developer Community (OpenAI staff post)",
+    "date": "2025-08-26",
+    "supports": "Deprecation announcement with OpenAI rationale.",
+    "access": "fetched_and_read",
+    "quote": "Assistants were our early take on how agents could be built (before reasoning models)."
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "publisher": "OpenAI",
+    "date": "2026",
+    "supports": "Deprecations table: Assistants API shutdown 26 Aug 2026 (notice 26 Aug 2025); /v1/prompts, Evals API and Agent Builder shutdown 30 Nov 2026.",
+    "access": "fetched_and_read",
+    "quote": "The Assistants API notice followed the release of the Responses API in March 2025 ."
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/answers/a/12618532",
+    "publisher": "Microsoft Q&A",
+    "date": "2026-02-26",
+    "supports": "AI-generated answer quoting Azure docs: Azure OpenAI Assistants API retired 26 Aug 2026 in favour of Foundry Agents.",
+    "access": "fetched_and_read",
+    "quote": "The Assistants API is deprecated and will be retired on August 26, 2026."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Sunset date read on three OpenAI pages (staff forum post, migration guide, deprecations table). First-pass wording corrected: reusable prompt objects are not merely 'being deprecated' but were shut down on 30 Nov 2026. The Microsoft source is an AI-generated Q&A answer quoting Azure docs, so it is weak corroboration only.",
+  "in_window": true,
+  "change_type": "true_rebuild",
+  "lifespan_months": 33,
+  "lifespan_note": "2023-11 (beta launch) to 2026-08 (sunset 26 August 2026).",
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Server-side assistant objects holding model, instructions and tools.",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Configuration now kept in the application and passed per request to the Responses API.",
+    "evidence_url": "https://developers.openai.com/api/docs/assistants/migration"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Threads and runs (stateful conversation and execution objects).",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Threads -> Conversations; runs -> Responses; tool-call loops explicitly managed.",
+    "evidence_url": "https://developers.openai.com/api/docs/assistants/migration"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Built-in code interpreter tool.",
+    "fate": "kept",
+    "fate_date": "2026-08",
+    "stated_reason": "OpenAI says the best parts of Assistants, including code interpreter, were folded into Responses.",
+    "evidence_url": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Built-in retrieval / file search tool.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://developers.openai.com/api/docs/assistants/migration"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Function calling inside the Assistants API.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Function calling continues in the Responses API.",
+    "evidence_url": "https://developers.openai.com/api/docs/assistants/migration"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "/v1/prompts reusable prompt objects (an interim migration target).",
+    "fate": "removed",
+    "fate_date": "2026-11",
+    "stated_reason": "Replacement listed as: move prompts into code.",
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Self-serve fine-tuning API / platform",
+  "announced": "2023-08",
+  "what_was_built": "Self-serve fine-tuning of OpenAI models via API and dashboard, starting with GPT-3.5 Turbo in August 2023 and extended to GPT-4o (August 2024) and reinforcement fine-tuning on o4-mini. OpenAI said thousands of organisations had trained hundreds of thousands of models.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "What is being wound down is creation of new self-serve fine-tuning jobs. OpenAI's deprecations page (read directly): from 7 May 2026 organisations that had never run a fine-tuning job cannot create one; from 2 July 2026 organisations with no inference on a fine-tuned model in the past 60 days cannot create training jobs; from 15 December 2026 no organisation can (moved up from 6 January 2027). Inference on each existing fine-tuned model continues until OpenAI retires its base model. An 8 May 2026 update on OpenAI's own 2024 blog post says 'OpenAI is winding down the fine-tuning platform'. OpenAI's public pages give no reason. The only stated reason is from OpenAI's email to developers as quoted by Tessl: newer base models follow instructions and formats much better, prompt-based approaches are cheaper and faster, and OpenAI is 'seeing fewer use cases that require fine-tuning'. The fate of the assisted/custom-model programmes announced in April 2024 is not stated on any page read.",
+  "change_driver": "model_improvement",
+  "reported_results": "OpenAI (April 2024 post): 'thousands of organizations have trained hundreds of thousands of models' since Aug 2023. No shutdown-era usage figures found.",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program/?cId=cj",
+    "publisher": "OpenAI",
+    "date": "2024-04-04",
+    "supports": "Launch history (Aug 2023), usage claim, and an 8 May 2026 update announcing the wind-down.",
+    "access": "fetched_and_read",
+    "quote": "We launched the self-serve fine-tuning API ⁠ (opens in a new window) for GPT‑3.5 in August 2023."
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "publisher": "OpenAI",
+    "date": "2026",
+    "supports": "Fine-tuning timeline: 7 May 2026, 2 July 2026, cut-off moved from 6 Jan 2027 to 15 Dec 2026; inference continues.",
+    "access": "fetched_and_read",
+    "quote": "We previously announced January 6, 2027, as the cutoff for creating new self-serve fine-tuning jobs."
+   },
+   {
+    "url": "https://community.openai.com/t/openai-s-self-serve-fine-tuning-availability/1380481",
+    "publisher": "OpenAI Developer Community (user post)",
+    "date": "2026-05-08",
+    "supports": "A user quoting the email OpenAI sent; thread closed 27 May 2026 with no staff reply.",
+    "access": "fetched_and_read",
+    "quote": "OpenAI is winding down the fine-tuning API and platform."
+   },
+   {
+    "url": "https://tessl.io/blog/openai-shutting-fine-tuning-signals-for-enterprise-ai",
+    "publisher": "Tessl",
+    "date": "2026-05",
+    "supports": "Quotes OpenAI email to developers giving the reason.",
+    "access": "fetched_and_read",
+    "quote": "“Newer base models like GPT-5.5 are much better at following instructions and formats than prior models,” the company wrote."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Timeline and scope read directly on OpenAI's deprecations page and blog update. The reason still rests on one secondary outlet quoting an email I did not see. Correction: the forum thread listed in the first pass is a user's post quoting that email, not an official notice, and it contains no OpenAI staff reply; the first-pass remark that staff said fine-tuning 'itself is not being removed' was not found on any page read.",
+  "in_window": true,
+  "change_type": "shutdown",
+  "lifespan_months": 40,
+  "lifespan_note": "2023-08 (GPT-3.5 Turbo self-serve fine-tuning) to 2026-12 (15 December 2026 cut-off for creating new self-serve jobs; inference on existing fine-tuned models continues until base-model retirement, so this is the end of training, not of serving).",
+  "components": [
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Self-serve creation of fine-tuning training jobs via API and dashboard.",
+    "fate": "removed",
+    "fate_date": "2026-12",
+    "stated_reason": "Per OpenAI email quoted by Tessl: newer base models make prompt-based approaches cheaper and faster, so fewer use cases require fine-tuning.",
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Inference on already fine-tuned models.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Continues until OpenAI retires the underlying base model.",
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Access for organisations that had never fine-tuned.",
+    "fate": "removed",
+    "fate_date": "2026-05",
+    "stated_reason": null,
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Access for organisations with no fine-tuned inference in the prior 60 days.",
+    "fate": "removed",
+    "fate_date": "2026-07",
+    "stated_reason": null,
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Assisted fine-tuning / Custom Models programme with OpenAI staff (announced April 2024).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program/?cId=cj"
+   },
+   {
+    "layer": "evals_and_testing",
+    "description": "Evals API, dashboard, datasets and graders used alongside fine-tuning.",
+    "fate": "removed",
+    "fate_date": "2026-11",
+    "stated_reason": "Listed replacement: Promptfoo.",
+    "evidence_url": "https://developers.openai.com/api/docs/deprecations"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Swarm, succeeded by the Agents SDK",
+  "announced": "2024-10",
+  "what_was_built": "Swarm was an open-source, explicitly experimental and educational Python framework for multi-agent orchestration built around lightweight agents and handoffs, running on Chat Completions.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "governance_and_controls",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Swarm's README says it is replaced by the OpenAI Agents SDK, 'a production-ready evolution of Swarm' (SDK released 11 March 2025). The SDK kept the agent and handoff concepts and added guardrails. On 15 April 2026 OpenAI added a 'model-native harness' (configurable memory, sandbox-aware orchestration, Codex-like filesystem tools, MCP, AGENTS.md, shell and apply-patch tools) and native sandbox execution, Python first with TypeScript planned. Separately, OpenAI's deprecations page lists its visual Agent Builder as shut down on 30 November 2026 with 'Agents SDK or ChatGPT Workspace Agents' as replacements. Net: the scaffolding layer was replaced by a heavier supported framework and then extended, not removed.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/openai/swarm/HEAD/README.md",
+    "publisher": "OpenAI (GitHub)",
+    "date": "2025",
+    "supports": "Replacement notice at the top of the Swarm README.",
+    "access": "fetched_and_read",
+    "quote": "Swarm is now replaced by the [OpenAI Agents SDK](https://github.com/openai/openai-agents-python), which is a production-ready evolution of Swarm."
+   },
+   {
+    "url": "https://www.simonwillison.net/2025/Mar/11/openai-agents-sdk",
+    "publisher": "Simon Willison",
+    "date": "2025-03-11",
+    "supports": "Agents SDK release date and relation to Swarm.",
+    "access": "fetched_and_read",
+    "quote": "OpenAI's other big announcement today ( see also ) - a Python library ( openai-agents ) for building \"agents\", which is a replacement for their previous swarm research project."
+   },
+   {
+    "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+    "publisher": "OpenAI",
+    "date": "2026-04-15",
+    "supports": "Agents SDK update: model-native harness and native sandbox execution.",
+    "access": "fetched_and_read",
+    "quote": "The new harness and sandbox capabilities are launching first in Python, with TypeScript support planned for a future release."
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "publisher": "OpenAI",
+    "date": "2026",
+    "supports": "Agent Builder shutdown 30 Nov 2026; replacement Agents SDK or ChatGPT Workspace Agents.",
+    "access": "fetched_and_read"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "README, Simon Willison post, OpenAI April 2026 post and deprecations page all read directly.",
+  "in_window": true,
+  "change_type": "true_rebuild",
+  "lifespan_months": 5,
+  "lifespan_note": "2024-10 (Swarm release) to 2025-03 (Agents SDK released as its replacement). No end-of-life date for the Swarm repository itself was found.",
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Swarm experimental/educational multi-agent library on Chat Completions.",
+    "fate": "replaced",
+    "fate_date": "2025-03",
+    "stated_reason": "README: replaced by the Agents SDK, a production-ready evolution of Swarm.",
+    "evidence_url": "https://raw.githubusercontent.com/openai/swarm/HEAD/README.md"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Agent and handoff primitives (one agent passing control to another).",
+    "fate": "kept",
+    "fate_date": "2025-03",
+    "stated_reason": null,
+    "evidence_url": "https://www.simonwillison.net/2025/Mar/11/openai-agents-sdk"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Guardrail classes for filtering input (new in the Agents SDK).",
+    "fate": "extended",
+    "fate_date": "2025-03",
+    "stated_reason": null,
+    "evidence_url": "https://www.simonwillison.net/2025/Mar/11/openai-agents-sdk"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Model-native harness: memory, sandbox-aware orchestration, filesystem tools, AGENTS.md support.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "OpenAI: developers need standardized infrastructure built correctly for OpenAI models.",
+    "evidence_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Native sandbox execution with bring-your-own or built-in sandbox providers.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Operator (browser-using agent), folded into ChatGPT agent",
+  "announced": "2025-01",
+  "what_was_built": "A research-preview agent at operator.chatgpt.com that drove its own remote browser (clicking, typing, scrolling) using the Computer-Using Agent model, initially for US ChatGPT Pro users. Launched 23 January 2025, i.e. just outside the 2023-24 window; included because it was a named candidate.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption",
+   "custom_or_finetuned_model",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 17 July 2025 OpenAI integrated Operator into ChatGPT as 'ChatGPT agent' (agent mode) and said the standalone site operator.chatgpt.com would sunset 'in the coming weeks' (launch-post update and ChatGPT agent release notes, both read). Neither OpenAI page gives a shutdown date; 31 August 2025 appears only on secondary sites. The Operator launch post now directs readers to 'Workspace agents' and 'ChatGPT Work' as the current experience. OpenAI later retired its Atlas browser: the help article (read) says Atlas 'has been retired'; the 9 August 2026 stop date is from search results and TechCrunch's 9 July 2026 report describes agentic browsing moving into the ChatGPT desktop app, a cloud browser and a Chrome extension. A claim on an unvetted wiki that ChatGPT agent mode itself was removed in August 2026 remains unverified.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://openai.com/blog/introducing-operator",
+    "publisher": "OpenAI",
+    "date": "2025-01-23",
+    "supports": "Launch post with a 17 July 2025 update on integration into ChatGPT agent.",
+    "access": "fetched_and_read",
+    "quote": "As a result, the standalone Operator site (operator.chatgpt.com) will sunset on in the coming weeks.",
+    "resolved_url": "https://openai.com/index/introducing-operator/"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes",
+    "publisher": "OpenAI Help Center",
+    "date": "2025-07-17",
+    "supports": "ChatGPT agent release notes: Operator functionality integrated; site to be deprecated.",
+    "access": "fetched_and_read",
+    "quote": "The standalone Operator experience at operator.chatgpt.com will be deprecated in the coming weeks."
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+    "publisher": "TechCrunch",
+    "date": "2026-07-09",
+    "supports": "Atlas shutdown; agentic browsing redistributed to ChatGPT desktop app, cloud browser and Chrome extension.",
+    "access": "fetched_and_read",
+    "quote": "OpenAI is sunsetting Atlas, the AI-powered browser it launched in October with ChatGPT at its core."
+   },
+   {
+    "url": "https://help.openai.com/ro-ro/articles/20001371-chatgpt-atlas-retirement",
+    "publisher": "OpenAI Help Center (Romanian machine translation)",
+    "date": "2026",
+    "supports": "Atlas retirement article; states Atlas has been retired but no longer gives the stop date.",
+    "access": "fetched_and_read",
+    "quote": "ChatGPT Atlas a fost retras și nu mai primește actualizări."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Integration into ChatGPT agent read on two OpenAI pages. Still unverified from a primary source: Operator's exact shutdown date (official wording is 'coming weeks'), the Atlas stop date (the help page was rewritten after retirement and no longer states it), and the late-2026 status of ChatGPT agent mode.",
+  "in_window": false,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": 7,
+  "lifespan_note": "2025-01 (launch) to 2025-08. The 31 August 2025 end date for operator.chatgpt.com comes from secondary sites seen only in search results; OpenAI pages read say only that the site would sunset in the weeks after 17 July 2025 (6 months to that announcement).",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Standalone research-preview site operator.chatgpt.com.",
+    "fate": "removed",
+    "fate_date": "2025-08",
+    "stated_reason": "Functionality integrated into ChatGPT agent (end month from secondary sources only).",
+    "evidence_url": "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Remote virtual browser driven by clicking, typing and scrolling.",
+    "fate": "kept",
+    "fate_date": "2025-07",
+    "stated_reason": "Core functionality integrated as ChatGPT agent built-in virtual browser.",
+    "evidence_url": "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Computer-Using Agent model powering Operator.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/blog/introducing-operator"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Safeguards: prompt-injection detection, monitor model, detection pipeline.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/blog/introducing-operator"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: 'harness engineering' with Codex",
+  "announced": "2026-02",
+  "what_was_built": "An OpenAI engineering post (Ryan Lopopolo, 11 Feb 2026) describes an internal team that built and shipped an internal beta product with zero manually written lines of code, all generated by Codex, starting from a first commit in late August 2025. Engineers' work shifted to designing environments, specifying intent, structuring repository documentation and building feedback loops for agents.",
+  "layers": [
+   "process_or_org_redesign",
+   "scaffolding_rag_orchestration_prompting",
+   "evals_and_testing",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "The post (read in full) is an account of a practice, and it describes harness work growing rather than being deleted as models improved. Within the five-month experiment the team did replace two of its own practices: a single large AGENTS.md was abandoned for a roughly 100-line AGENTS.md acting as a table of contents over a structured docs/ directory, and a weekly manual 'AI slop' clean-up day was replaced by encoded 'golden principles' plus recurring background Codex clean-up tasks. The author states: 'We also don’t know how this system will evolve as models continue to become more capable over time.' No later public update on this experiment was found. On the flagged question of a first-hand OpenAI statement about deleting harness code as models improved: none was found. 'Unrolling the Codex agent loop' (Jan 2026, read) describes the loop without such cuts; an OpenAI developer post of 14 Oct 2026 says only that 'future model releases can make these corrections obsolete, so it’s important to revisit prompts when new models are released' (prompt corrections, forward-looking, no deletion reported).",
+  "change_driver": "not_applicable",
+  "reported_results": "Self-reported by OpenAI (Feb 2026): roughly a million lines of code in about five months, built in an estimated 1/10th of the time of hand-writing. Not independently verified.",
+  "sources": [
+   {
+    "url": "https://openai.com/blog/harness-engineering",
+    "publisher": "OpenAI",
+    "date": "2026-02-11",
+    "supports": "Ryan Lopopolo post on building an internal product with zero manually written code.",
+    "access": "fetched_and_read",
+    "quote": "The primary job of our engineering team became enabling the agents to do useful work.",
+    "resolved_url": "https://openai.com/index/harness-engineering/"
+   },
+   {
+    "url": "https://openai.com/index/unrolling-the-codex-agent-loop",
+    "publisher": "OpenAI",
+    "date": "2026-01-23",
+    "supports": "Description of the Codex agent loop and harness; no account of removing harness components.",
+    "access": "fetched_and_read",
+    "quote": "At the heart of every AI agent is something called “the agent loop.”"
+   },
+   {
+    "url": "https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family",
+    "publisher": "OpenAI Developers",
+    "date": "2026-10-14",
+    "supports": "Core Experimentation team post; forward-looking remark that new models can make prompt corrections obsolete.",
+    "access": "fetched_and_read",
+    "quote": "At the same time, future model releases can make these corrections obsolete, so it’s important to revisit prompts when new models are released."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Both OpenAI posts read in full (first pass had snippets only). Figures are company self-reports. Absence of a first-hand deletion statement reflects targeted searches plus three OpenAI posts read, not an exhaustive review.",
+  "in_window": false,
+  "change_type": "none_evident",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "One large AGENTS.md instruction file.",
+    "fate": "replaced",
+    "fate_date": null,
+    "stated_reason": "It failed in predictable ways: crowds out context, becomes non-guidance, rots, hard to verify.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Short (~100-line) AGENTS.md as a map into a structured, versioned docs/ knowledge base (design docs, exec plans, product specs).",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Enables progressive disclosure.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Weekly manual clean-up day (every Friday, 20% of the week) for AI-generated drift.",
+    "fate": "replaced",
+    "fate_date": null,
+    "stated_reason": "Did not scale; replaced by golden principles and recurring background Codex clean-up tasks.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "evals_and_testing",
+    "description": "Custom linters and structural tests enforcing layered architecture and taste invariants, with remediation text in error messages.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Constraints allow speed without decay or architectural drift.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "evals_and_testing",
+    "description": "Agent-to-agent pull-request review loop, with human review optional.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Human attention is the scarce resource.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Per-worktree app instances, Chrome DevTools Protocol skills and an ephemeral observability stack (LogQL/PromQL) exposed to Codex.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Makes UI, logs and metrics legible to the agent.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Recurring doc-gardening agent that opens fix-up pull requests for stale documentation.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "No-manually-written-code rule; engineers specify intent and build environments and feedback loops.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Chosen deliberately to force building what raises engineering velocity.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Minimal blocking merge gates; short-lived pull requests; flaky tests handled by follow-up runs.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Corrections are cheap and waiting is expensive at agent throughput.",
+    "evidence_url": "https://openai.com/blog/harness-engineering"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Tool use (function calling) on the Claude API",
+  "announced": "2024-05",
+  "what_was_built": "Tool use let developers define tools that Claude can call through the Messages API; it reached general availability across Claude 3 models on the Anthropic API, Amazon Bedrock and Vertex AI at the end of May 2024 after a beta.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The core mechanism endured and was extended. Anthropic added three 'advanced tool use' features in November 2025 (tool search tool, programmatic tool calling, tool use examples). The tool reference (read) lists the tool search tool with dated types and the release notes show programmatic tool calling available with no beta header via the code execution tool, SDK support for it on 18 June 2026, and MCP toolsets through the MCP connector beta in September 2026. Forced tool use (tool_choice any/tool) now returns an error on some newer models, per the release notes.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/tool-use-ga",
+    "publisher": "Anthropic",
+    "date": "2024-05-30",
+    "supports": "Tool use GA announcement (page dated May 30, 2024; now served from claude.com).",
+    "access": "fetched_and_read",
+    "quote": "Claude now connects with external tools and APIs to perform tasks, manipulate data, and deliver more accurate responses.",
+    "resolved_url": "https://claude.com/resources/articles/tool-use-ga"
+   },
+   {
+    "url": "https://anthropic.com/engineering/advanced-tool-use",
+    "publisher": "Anthropic",
+    "date": "2025-11-24",
+    "supports": "Tool Search Tool, Programmatic Tool Calling, Tool Use Examples.",
+    "access": "fetched_and_read",
+    "quote": "Instead of loading all tool definitions upfront, the Tool Search Tool discovers tools on-demand.",
+    "resolved_url": "https://www.anthropic.com/research/advanced-tool-use"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference.md",
+    "publisher": "Anthropic",
+    "date": "2026",
+    "supports": "Tool reference listing tool search types and code execution versions.",
+    "access": "fetched_and_read",
+    "quote": "Neither supersedes the other."
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Anthropic",
+    "date": "2026",
+    "supports": "Release notes: programmatic tool calling without beta header; MCP toolsets.",
+    "access": "fetched_and_read",
+    "quote": "The web search tool and programmatic tool calling are available with no beta header required."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "GA post (dated 30 May 2024), advanced tool use post, tool reference and release notes all read directly.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "User-defined tools with JSON-schema inputs called through the Messages API.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference.md"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Tool search tool for on-demand discovery of tool definitions.",
+    "fate": "extended",
+    "fate_date": "2025-11",
+    "stated_reason": "Avoids loading all tool definitions into context upfront.",
+    "evidence_url": "https://anthropic.com/engineering/advanced-tool-use"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Programmatic tool calling from inside code execution.",
+    "fate": "extended",
+    "fate_date": "2025-11",
+    "stated_reason": "Keeps large intermediate results out of the context window.",
+    "evidence_url": "https://anthropic.com/engineering/advanced-tool-use"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "MCP toolsets supplied through the MCP connector.",
+    "fate": "extended",
+    "fate_date": "2026-09",
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Forced tool use (tool_choice any / tool).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Computer use tool",
+  "announced": "2024-10",
+  "what_was_built": "A public-beta API tool, launched 22 October 2024 with the upgraded Claude 3.5 Sonnet, that lets Claude operate a computer by viewing screenshots and issuing mouse and keyboard actions. Anthropic called it experimental and at times error-prone at launch.",
+  "layers": [
+   "tool_and_system_integration",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Stayed in beta for almost two years with successive tool versions, then left beta on the Claude API on 19 August 2026 as the computer_toolset_20260801 toolset (no beta header, batch actions, zoom on by default), alongside a new browser use tool; both toolsets later reached Google Cloud. Earlier beta versions remain available on listed models, though the release notes show computer_20251124 and computer_20250124 returning errors on some newer models. A computer-use research preview also shipped in the Claude desktop app on 23 March 2026.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+    "publisher": "Anthropic",
+    "date": "2024-10-22",
+    "supports": "Launch of computer use in public beta.",
+    "access": "fetched_and_read",
+    "quote": "We’re also introducing a groundbreaking new capability in public beta: computer use ."
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Anthropic",
+    "date": "2026-08-19",
+    "supports": "Computer use out of beta; browser use tool launched.",
+    "access": "fetched_and_read",
+    "quote": "Earlier beta versions remain available."
+   },
+   {
+    "url": "https://siliconangle.com/2026/03/23/anthropics-claude-gets-computer-use-capabilities/",
+    "publisher": "SiliconANGLE",
+    "date": "2026-03-23",
+    "supports": "Computer use research preview in the Claude apps.",
+    "access": "fetched_and_read",
+    "quote": "Anthropic PBC wants users to give Claude the keys to their computer, announcing new “computer use” functionality for its artificial intelligence assistant so it can now click, scroll and navigate through web pages and applications to complete tasks on behalf of users."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Launch post, release notes and tool reference read directly. The first-pass note about other doc pages still saying beta was not re-checked; the tool reference read here describes computer_toolset_20260801 as the stable successor.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Screenshot-and-action computer use tool on the API (beta tool versions 2024-2025).",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Superseded by the stable computer_toolset_20260801; earlier beta versions remain available on listed models.",
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Stable computer use toolset with batch actions and per-member configuration.",
+    "fate": "extended",
+    "fate_date": "2026-08",
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Browser use toolset operating inside a browser viewport.",
+    "fate": "extended",
+    "fate_date": "2026-08",
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Computer use research preview in the Claude desktop app.",
+    "fate": "extended",
+    "fate_date": "2026-03",
+    "stated_reason": null,
+    "evidence_url": "https://siliconangle.com/2026/03/23/anthropics-claude-gets-computer-use-capabilities/"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Model Context Protocol (MCP)",
+  "announced": "2024-11",
+  "what_was_built": "An open protocol, released 25 November 2024 with a spec, SDKs, local server support in Claude Desktop and a repository of pre-built servers, for connecting AI assistants to data sources and tools.",
+  "layers": [
+   "tool_and_system_integration",
+   "data_and_context_access",
+   "governance_and_controls",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "MCP was adopted by competing products (Anthropic lists ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code) and on 9 December 2025 Anthropic donated it to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded by Anthropic, Block and OpenAI. An O'Reilly Radar article (read) says the current spec is dated 28 July 2026, the fifth dated protocol revision since launch. OpenAI's custom GPT retirement FAQ refers users to custom MCP servers for rebuilding custom actions.",
+  "change_driver": "not_applicable",
+  "reported_results": "Anthropic (Dec 2025): more than 10,000 active public MCP servers and over 97 million monthly SDK downloads across Python and TypeScript.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "publisher": "Anthropic",
+    "date": "2024-11-25",
+    "supports": "Launch post.",
+    "access": "fetched_and_read",
+    "quote": "To help developers start exploring, we’re sharing pre-built MCP servers for popular enterprise systems like Google Drive, Slack, GitHub, Git, Postgres, and Puppeteer."
+   },
+   {
+    "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+    "publisher": "Anthropic",
+    "date": "2025-12-09",
+    "supports": "Donation to the Agentic AI Foundation; adoption figures.",
+    "access": "fetched_and_read",
+    "quote": "There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments;"
+   },
+   {
+    "url": "https://www.oreilly.com/radar/the-interfaces-are-arriving/",
+    "publisher": "O’Reilly Radar",
+    "date": "2026",
+    "supports": "Secondary account of 2026 spec revisions.",
+    "access": "fetched_and_read",
+    "quote": "The current spec is dated July 28, 2026, the fifth dated protocol revision since the project launched in November 2024."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Launch and donation posts read; the 2026 spec-revision detail is from a secondary O'Reilly article, not the spec itself. Adoption figures are Anthropic's own as of December 2025.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Open protocol specification and SDKs for connecting AI applications to tools and data.",
+    "fate": "extended",
+    "fate_date": "2026-07",
+    "stated_reason": "Fifth dated spec revision by July 2026 (secondary source).",
+    "evidence_url": "https://www.oreilly.com/radar/the-interfaces-are-arriving/"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Pre-built reference MCP servers (Google Drive, Slack, GitHub, Git, Postgres, Puppeteer).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.anthropic.com/news/model-context-protocol"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Local MCP server support in the Claude Desktop app.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.anthropic.com/news/model-context-protocol"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Protocol stewardship: Anthropic-owned at launch.",
+    "fate": "replaced",
+    "fate_date": "2025-12",
+    "stated_reason": "Donated to the Agentic AI Foundation under the Linux Foundation.",
+    "evidence_url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Cross-vendor adoption (ChatGPT, Cursor, Gemini, Microsoft Copilot, VS Code).",
+    "fate": "extended",
+    "fate_date": "2025-12",
+    "stated_reason": null,
+    "evidence_url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Artifacts in Claude",
+  "announced": "2024-06",
+  "what_was_built": "A side-panel workspace in Claude.ai, previewed in June 2024 and made generally available on free and paid plans in August 2024, where Claude renders code, documents, diagrams and small interactive apps next to the conversation.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Artifacts grew from rendered outputs to shareable AI-powered apps (25 June 2025; MCP and persistent storage added 21 October 2025 per the post's update note) and spread to other surfaces: Claude Cowork 'live artifacts' and, on 18 June 2026, artifacts in Claude Code. Anthropic's support page (read) says live artifacts are those made in Cowork before 19 August 2026: they keep working and can be shared but cannot be edited in place, and must be republished as a standard artifact to edit; artifacts made in Cowork on or after that date work like any other artifact (CMEK, ZDR and HIPAA-ready organisations keep live artifacts).",
+  "change_driver": "not_applicable",
+  "reported_results": "'over half a billion artifacts' created by June 2025 (Anthropic post, read). The 'tens of millions' figure for June-August 2024 comes from VentureBeat, which could not be opened in either pass.",
+  "sources": [
+   {
+    "url": "https://venturebeat.com/ai/anthropic-launches-claude-artifacts-generally-for-all-users-mobile",
+    "publisher": "VentureBeat",
+    "date": "2024-08",
+    "supports": "GA on free and paid plans (HTTP 429; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://claude.com/blog/build-artifacts",
+    "publisher": "Anthropic",
+    "date": "2025-06-25",
+    "supports": "AI-powered apps in artifacts; half a billion artifacts figure.",
+    "access": "fetched_and_read",
+    "quote": "Since launch, millions of users have created over half a billion artifacts—from productivity tools to educational games—and now you can create even more interactive experiences to use and share.",
+    "resolved_url": "https://claude.com/resources/articles/build-artifacts"
+   },
+   {
+    "url": "https://claude.com/resources/articles/artifacts-in-claude-code",
+    "publisher": "Anthropic",
+    "date": "2026-06-18",
+    "supports": "Artifacts in Claude Code.",
+    "access": "fetched_and_read",
+    "quote": "Claude Code builds an artifact using the full context of your session, including your codebase, your connectors, and the conversation itself."
+   },
+   {
+    "url": "https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork",
+    "publisher": "Anthropic Help Center",
+    "date": "2026",
+    "supports": "Definition and handling of legacy live artifacts.",
+    "access": "fetched_and_read",
+    "quote": "Live artifacts are artifacts made in Claude Cowork before August 19, 2026."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "2025-2026 developments read on Anthropic pages. The August 2024 GA date and the 'tens of millions' figure remain unverified (VentureBeat returned HTTP 429; Anthropic's original GA post was a 404 in the first pass).",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Side-panel rendering of code, documents, diagrams and small apps in Claude.ai.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://claude.com/blog/build-artifacts"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Artifacts that embed AI capabilities (AI-powered apps).",
+    "fate": "extended",
+    "fate_date": "2025-06",
+    "stated_reason": null,
+    "evidence_url": "https://claude.com/blog/build-artifacts"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "MCP connections and persistent storage inside artifacts.",
+    "fate": "extended",
+    "fate_date": "2025-10",
+    "stated_reason": null,
+    "evidence_url": "https://claude.com/blog/build-artifacts"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Artifacts generated from Claude Code sessions.",
+    "fate": "extended",
+    "fate_date": "2026-06",
+    "stated_reason": null,
+    "evidence_url": "https://claude.com/resources/articles/artifacts-in-claude-code"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Cowork live artifacts as a separate artifact type.",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Artifacts made in Cowork from 19 Aug 2026 work like any other artifact; older ones are not editable in place.",
+    "evidence_url": "https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Published guidance: 'Building effective agents'",
+  "announced": "2024-12",
+  "what_was_built": "An engineering essay (19 December 2024, Erik S. and Barry Zhang) distilling customer work into a taxonomy of workflows versus agents and advising simple, composable patterns over complex frameworks.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "The post remains online (published 19 December 2024) with a note that much of the tooling landscape it describes has changed since December 2024. Anthropic followed it with further guidance (context engineering, 29 September 2025; harness design, 24 March 2026) and with productised scaffolding: Claude Managed Agents launched in beta on 8 April 2026 and gained scheduled deployments (9 June 2026), self-hosted sandboxes (19 May 2026), a fully self-hosted option (12 November 2026) and a Bedrock beta (1 December 2026). The later posts restate the principle of questioning harness complexity; the specific tooling advice was superseded.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "publisher": "Anthropic",
+    "date": "2024-12-19",
+    "supports": "Original essay with superseding note.",
+    "access": "fetched_and_read",
+    "quote": "Note: Much of the tooling landscape described in this post has changed since December 2024.",
+    "resolved_url": "https://www.anthropic.com/research/building-effective-agents"
+   },
+   {
+    "url": "https://anthropic.com/engineering/managed-agents",
+    "publisher": "Anthropic",
+    "date": "2026-04-08",
+    "supports": "Managed Agents design post.",
+    "access": "fetched_and_read",
+    "quote": "We expect harnesses to continue evolving.",
+    "resolved_url": "https://www.anthropic.com/research/managed-agents"
+   },
+   {
+    "url": "https://anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "publisher": "Anthropic",
+    "date": "2025-09-29",
+    "supports": "Follow-up guidance on context engineering (date confirmed: 29 Sep 2025).",
+    "access": "fetched_and_read",
+    "quote": "Get started with context engineering in the Claude Developer Platform today, and access helpful tips and best practices via our memory and context management cookbook.",
+    "resolved_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Anthropic",
+    "date": "2026",
+    "supports": "Managed Agents release-note entries April-December 2026.",
+    "access": "fetched_and_read",
+    "quote": "We’ve launched Claude Managed Agents in beta, a fully managed agent harness for running Claude as an autonomous agent with secure sandboxing, built-in tools, and server-sent event streaming."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "All four Anthropic pages read. Treating published guidance as a case, and the status and change_type assigned to it, are judgement calls; Anthropic gives no reason beyond the landscape having changed.",
+  "in_window": true,
+  "change_type": "vendor_or_model_swap",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Workflow-versus-agent taxonomy and the advice to prefer simple composable patterns.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.anthropic.com/engineering/building-effective-agents"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Specific tooling and framework advice as of December 2024.",
+    "fate": "replaced",
+    "fate_date": null,
+    "stated_reason": "Anthropic note: much of the tooling landscape has changed since December 2024.",
+    "evidence_url": "https://www.anthropic.com/engineering/building-effective-agents"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Hosted agent harness (Claude Managed Agents) offered in place of self-built loops.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "Anthropic expects harnesses to keep evolving, so it built a hosted service with stable interfaces.",
+    "evidence_url": "https://anthropic.com/engineering/managed-agents"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Self-hosted sandboxes and fully self-hosted Managed Agents.",
+    "fate": "extended",
+    "fate_date": "2026-11",
+    "stated_reason": null,
+    "evidence_url": "https://platform.claude.com/docs/en/release-notes/overview"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: pruning harness and prompt scaffolding as models improved",
+  "announced": "2025-09",
+  "what_was_built": "First-hand accounts by Anthropic staff of agent harnesses for long-running coding and app-building work (context resets, sprint decomposition, planner and evaluator agents) and of Claude Code's system prompt, and of what was removed as newer models arrived. Start date is approximate: the scaffolding described was built around Sonnet 4.5-era models.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "evals_and_testing",
+   "process_or_org_redesign",
+   "data_and_context_access",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Three first-hand Anthropic accounts, all read. (1) Prithvi Rajasekaran (24 March 2026): context resets, essential with Sonnet 4.5, were dropped because 'Opus 4.5 largely removed that behavior on its own'; with Opus 4.6 he removed the sprint construct entirely and moved the evaluator to a single end-of-run pass; he kept the planner and evaluator 'as each continued to add obvious value', and concludes the space of useful harness combinations 'doesn't shrink as models improve. Instead, it moves'. (2) The Managed Agents post (8 April 2026) says of the same resets on Opus 4.5: 'The resets had become dead weight.' (3) Thariq Shihipar (24 July 2026; the claude.com URL redirects to claude.dev): 'We removed over 80% of Claude Code’s system prompt for models like Claude Opus 5 and Claude Fable 5 with no measurable loss on our coding evaluations.' He lists what was cut or changed: hard rules replaced by judgement guidance, tool-usage examples removed, upfront code-review and verification instructions moved into skills, repeated tool instructions deleted, CLAUDE.md memory replaced by auto-memory, simple markdown specs supplemented by richer references. Counter-evidence: the 23 April 2026 postmortem reports that a verbosity instruction added to the system prompt hurt coding quality and was reverted on 20 April, and commits Anthropic to per-model evals for every system-prompt change, continued ablations and new review tooling.",
+  "change_driver": "model_improvement",
+  "reported_results": "Over 80% of Claude Code's system prompt removed for models like Claude Opus 5 and Claude Fable 5, 'with no measurable loss on our coding evaluations' (Anthropic's own claim; no prompt diff, eval set or scores published in the post). Postmortem: one ablation evaluation showed a 3% drop for Opus 4.6 and 4.7 from the verbosity instruction.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "publisher": "Anthropic",
+    "date": "2026-03-24",
+    "supports": "Harness design post: what was dropped and kept.",
+    "access": "fetched_and_read",
+    "quote": "I kept both the planner and evaluator, as each continued to add obvious value.",
+    "resolved_url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+   },
+   {
+    "url": "https://anthropic.com/engineering/managed-agents",
+    "publisher": "Anthropic",
+    "date": "2026-04-08",
+    "supports": "Managed Agents post on stale harness assumptions.",
+    "access": "fetched_and_read",
+    "quote": "The resets had become dead weight.",
+    "resolved_url": "https://www.anthropic.com/research/managed-agents"
+   },
+   {
+    "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+    "publisher": "Anthropic (claude.dev blog)",
+    "date": "2026-07-24",
+    "supports": "Thariq Shihipar on cutting the Claude Code system prompt.",
+    "access": "fetched_and_read",
+    "quote": "We removed over 80% of Claude Code ’s system prompt for models like Claude Opus 5 and Claude Fable 5 with no measurable loss on our coding evaluations.",
+    "resolved_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/"
+   },
+   {
+    "url": "https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/",
+    "publisher": "The Decoder",
+    "date": "2026-07-02",
+    "supports": "Earlier secondary report of Shihipar remarks; paywalled after the opening paragraphs.",
+    "access": "fetched_and_read",
+    "quote": "Anthropic says it has cut 80 percent of the system prompt for Claude Code."
+   },
+   {
+    "url": "https://anthropic.com/engineering/april-23-postmortem",
+    "publisher": "Anthropic",
+    "date": "2026-04-23",
+    "supports": "Postmortem on Claude Code quality reports; system-prompt change controls.",
+    "access": "fetched_and_read",
+    "quote": "We will run a broad suite of per-model evals for every system prompt change to Claude Code, continuing ablations to understand the impact of each line, and we have built new tooling to make prompt changes easier to review and audit.",
+    "resolved_url": "https://www.anthropic.com/research/april-23-postmortem"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "All four Anthropic posts read directly, including the system-prompt post (first pass: snippet only). Corrections: the models named are Claude Opus 5 and Claude Fable 5; the 'no measurable loss' wording is Anthropic's, not only press; the postmortem is dated 23 April 2026, not May. The first-pass statement that some constraints were added back was not found in anything read (The Decoder article is dated 2 July 2026, predates the post and is paywalled past the opening).",
+  "in_window": false,
+  "change_type": "true_rebuild",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Context resets with structured handoff between fresh agents (built for Sonnet 4.5 context anxiety).",
+    "fate": "removed",
+    "fate_date": null,
+    "stated_reason": "Opus 4.5 largely removed the behaviour on its own; compaction in one continuous session sufficed.",
+    "evidence_url": "https://www.anthropic.com/engineering/harness-design-long-running-apps"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Sprint construct decomposing the build into per-feature sprints with sprint contracts.",
+    "fate": "removed",
+    "fate_date": null,
+    "stated_reason": "Opus 4.6 could handle the job natively without this decomposition.",
+    "evidence_url": "https://www.anthropic.com/engineering/harness-design-long-running-apps"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Planner agent expanding a short prompt into a product spec.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Without it the generator under-scoped.",
+    "evidence_url": "https://www.anthropic.com/engineering/harness-design-long-running-apps"
+   },
+   {
+    "layer": "evals_and_testing",
+    "description": "Separate evaluator / QA agent testing the running app with Playwright.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Continued to add obvious value; moved from per-sprint grading to a single pass at the end.",
+    "evidence_url": "https://www.anthropic.com/engineering/harness-design-long-running-apps"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Hard rules in the Claude Code system prompt (e.g. default to no comments, no planning documents).",
+    "fate": "replaced",
+    "fate_date": "2026-07",
+    "stated_reason": "Newer models have better judgement; replaced by guidance to match surrounding code.",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Tool-usage examples in the system prompt.",
+    "fate": "removed",
+    "fate_date": "2026-07",
+    "stated_reason": "Examples constrain newer models to a narrower exploration space; interface design used instead.",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Upfront code-review and verification instructions in the system prompt.",
+    "fate": "replaced",
+    "fate_date": "2026-07",
+    "stated_reason": "Moved into skills loaded on demand (progressive disclosure).",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Repeated tool instructions in both system prompt and tool descriptions.",
+    "fate": "removed",
+    "fate_date": "2026-07",
+    "stated_reason": "Earlier models needed repetition; instructions now live only in tool descriptions.",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "User-written memory in CLAUDE.md via the # hotkey.",
+    "fate": "replaced",
+    "fate_date": "2026-07",
+    "stated_reason": "Claude now saves relevant memories automatically.",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Deferred-loading tools discovered through ToolSearch.",
+    "fate": "kept",
+    "fate_date": "2026-07",
+    "stated_reason": "Allows more tools without consuming context.",
+    "evidence_url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "System-prompt length-limit instruction added with Opus 4.7 (16 April 2026).",
+    "fate": "removed",
+    "fate_date": "2026-04",
+    "stated_reason": "Hurt coding quality in a broader evaluation; reverted on 20 April 2026.",
+    "evidence_url": "https://anthropic.com/engineering/april-23-postmortem"
+   },
+   {
+    "layer": "evals_and_testing",
+    "description": "Per-model eval suite and line-by-line ablations required for every Claude Code system-prompt change.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "Introduced after the April 2026 quality regressions.",
+    "evidence_url": "https://anthropic.com/engineering/april-23-postmortem"
+   }
+  ]
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Internal adoption of Claude / Claude Code by Anthropic staff",
+  "announced": "2025-02",
+  "what_was_built": "Anthropic's own engineers and researchers adopted Claude and Claude Code for daily work; Anthropic published a study (survey of 132 staff in August 2025, 53 interviews, usage data) and a later employment report on the effects. Start date approximate (Claude Code's public research preview).",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Usage deepened sharply between the two reports (both read). The December 2025 study (survey of 132 staff in August 2025) reported Claude used in 59% of work, up from 28% a year earlier, with self-reported productivity gains of about 50%. The October 2026 employment report says agent work hours passed human work hours for the first time in March 2026 and interactive agent hours outnumbered employees' six to one by August; the junior share of technical employment fell from 21% to 14% since early 2025 and the junior share of technical hires from 27% to 9%.",
+  "change_driver": "not_applicable",
+  "reported_results": "Aug 2025 survey: Claude used in 59% of work (28% twelve months earlier), +50% self-reported productivity; the report cites a 67% increase in merged pull requests. Oct 2026 report: agent hours outnumber human hours 6 to 1; junior share of technical employment 21% -> 14% and of technical hires 27% -> 9% since early 2025. The first-pass figures '27% of assisted work would not otherwise have been done' and 'commits per engineer 5x' were not re-checked in this pass.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+    "publisher": "Anthropic",
+    "date": "2025-12-02",
+    "supports": "Internal study of Claude use by Anthropic engineers and researchers.",
+    "access": "fetched_and_read",
+    "quote": "Employees self-report using Claude in 60% of their work and achieving a 50% productivity boost, a 2-3x increase from this time last year."
+   },
+   {
+    "url": "https://anthropic.com/research/employment-at-anthropic",
+    "publisher": "Anthropic",
+    "date": "2026-10-16",
+    "supports": "Employment report: agent hours, junior hiring share.",
+    "access": "fetched_and_read",
+    "quote": "Agent hours worked outnumber human hours 6 to 1.",
+    "resolved_url": "https://www.anthropic.com/research/employment-at-anthropic"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Both Anthropic reports re-read; figures are Anthropic's own, largely self-reported or internal telemetry. Two secondary first-pass figures were not re-verified (see reported_results).",
+  "in_window": false,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Daily use of Claude and Claude Code by Anthropic engineers and researchers.",
+    "fate": "extended",
+    "fate_date": "2026-08",
+    "stated_reason": "Agent hours grew to six times employee hours.",
+    "evidence_url": "https://anthropic.com/research/employment-at-anthropic"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Workflows reorganised around fleets of autonomous and interactive agents.",
+    "fate": "extended",
+    "fate_date": "2026-03",
+    "stated_reason": "Agent work hours passed human work hours for the first time in March 2026.",
+    "evidence_url": "https://anthropic.com/research/employment-at-anthropic"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Pre-2025 hiring mix with a 21% junior share of technical staff.",
+    "fate": "replaced",
+    "fate_date": null,
+    "stated_reason": "Report links slower junior technical hiring to rising agent use; presented as association with internal data.",
+    "evidence_url": "https://anthropic.com/research/employment-at-anthropic"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Bard, renamed Gemini (consumer assistant)",
+  "announced": "2023-03",
+  "what_was_built": "Google's consumer chatbot Bard, launched in 2023, was renamed Gemini on 8 February 2024 with a mobile app and a paid Gemini Advanced tier on Ultra 1.0. (Bard's original March 2023 launch date is from general knowledge, not sourced in this run.)",
+  "layers": [
+   "vendor_product_adoption",
+   "custom_or_finetuned_model"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The product continued under the Gemini name (rename 8 February 2024, with a mobile app and Gemini Advanced on Ultra 1.0) and kept growing by Google's own account: 750 million monthly users in February 2026, over 950 million at Q2 2026 results, and over 1 billion announced on 11 August 2026, which Google called the fastest-growing product in its history. Google's Q3 2026 remarks repeat the one-billion figure. Google does not define monthly user in the posts read. The first-pass milestones of 400 million (May 2025) and 900 million (I/O 2026) were not re-checked.",
+  "change_driver": "not_applicable",
+  "reported_results": "Gemini app: over 1 billion monthly users (Google, 11 Aug 2026); over 950 million at Q2 2026 results and 750 million in February 2026 (TechCrunch).",
+  "sources": [
+   {
+    "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/",
+    "publisher": "Google",
+    "date": "2024-02-08",
+    "supports": "Bard renamed Gemini; Ultra 1.0 and mobile app.",
+    "access": "fetched_and_read",
+    "quote": "Bard is now known as Gemini, and we’re rolling out a mobile app and Gemini Advanced with Ultra 1.0.",
+    "resolved_url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/",
+    "publisher": "Google",
+    "date": "2026-08-11",
+    "supports": "Gemini app passes 1 billion monthly users.",
+    "access": "fetched_and_read",
+    "quote": "The Gemini app has officially surpassed 1 billion monthly users, making it the fastest-growing product in Google’s history."
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/23/google-closes-in-on-another-billion-user-product-with-gemini/",
+    "publisher": "TechCrunch",
+    "date": "2026-07-23",
+    "supports": "950 million monthly users at Q2 2026 call; 750 million in February.",
+    "access": "fetched_and_read",
+    "quote": "The company said during its Q2 2026 call that the AI assistant Gemini now has over 950 million monthly users."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Rename post, one-billion post and TechCrunch report read directly. Bard's original March 2023 launch date is still not sourced. Change_type is recorded as a rebrand because the name and underlying model changed; the dominant later pattern is expansion.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "lifespan_note": "Rename of a continuing product; no end date. (Bard brand: 2023-03 to 2024-02, about 11 months, launch month not sourced.)",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Bard brand for the consumer assistant.",
+    "fate": "replaced",
+    "fate_date": "2024-02",
+    "stated_reason": "Renamed Gemini alongside the Ultra 1.0 launch.",
+    "evidence_url": "https://blog.google/products/gemini/bard-gemini-advanced-app/"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Underlying model family serving the assistant.",
+    "fate": "replaced",
+    "fate_date": "2024-02",
+    "stated_reason": "Moved to Gemini models (Ultra 1.0 for the paid tier); later generations followed.",
+    "evidence_url": "https://blog.google/products/gemini/bard-gemini-advanced-app/"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Paid tier (Gemini Advanced) and mobile app.",
+    "fate": "extended",
+    "fate_date": "2024-02",
+    "stated_reason": null,
+    "evidence_url": "https://blog.google/products/gemini/bard-gemini-advanced-app/"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Consumer assistant user base.",
+    "fate": "extended",
+    "fate_date": "2026-08",
+    "stated_reason": "Over 1 billion monthly users reported by Google.",
+    "evidence_url": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Bard Extensions (connections to Gmail, Docs, Drive, Maps, YouTube)",
+  "announced": "2023-09",
+  "what_was_built": "Launched 19 September 2023 in English, Extensions let Bard pull information from Gmail, Docs, Drive, Maps, YouTube and Google Flights/hotels into a conversation, with Workspace extensions opt-in.",
+  "layers": [
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The feature survived the Bard-to-Gemini rename. 9to5Google (read) reported on 3 March 2025 that Google was renaming 'Gemini Extensions' to 'apps'; the article describes a branding change in the app and does not quote Google on functionality. By 2026 Google uses 'connected apps': a 12 August 2026 Google post (first pass said only 'August') announces a new slate of connected apps at Made by Google.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://blog.google/products/gemini/google-bard-new-features-update-sept-2023/",
+    "publisher": "Google",
+    "date": "2023-09-19",
+    "supports": "Bard Extensions launch.",
+    "access": "fetched_and_read",
+    "quote": "Today we’re launching Bard Extensions in English, a completely new way to interact and collaborate with Bard.",
+    "resolved_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-sept-2023/"
+   },
+   {
+    "url": "https://9to5google.com/2025/03/03/gemini-apps-extensions-rename/",
+    "publisher": "9to5Google",
+    "date": "2025-03-03",
+    "supports": "Extensions renamed apps.",
+    "access": "fetched_and_read",
+    "quote": "Amid this morning’s big Live announcement , Google is renaming “Gemini Extensions” to “apps.”"
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026/",
+    "publisher": "Google",
+    "date": "2026-08-12",
+    "supports": "New connected apps added to Gemini.",
+    "access": "fetched_and_read",
+    "quote": "Today at Made by Google, we’re announcing that a new slate of connected apps are coming to Gemini to help you get more done."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "All three pages read. Correction: the first-pass statement that 'Google said functionality was unchanged' is not supported by the 9to5Google article; removed. No usage figures. The intermediate name 'Connected Apps' is inferred from Google's 2026 wording.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "data_and_context_access",
+    "description": "Connections from the assistant to Gmail, Docs, Drive and other Google services.",
+    "fate": "extended",
+    "fate_date": "2026-08",
+    "stated_reason": "More connected apps and services added.",
+    "evidence_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026/"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Extensions brand and settings surface.",
+    "fate": "replaced",
+    "fate_date": "2025-03",
+    "stated_reason": "Renamed apps (later connected apps).",
+    "evidence_url": "https://9to5google.com/2025/03/03/gemini-apps-extensions-rename/"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Opt-in controls for connecting Workspace data.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://blog.google/products/gemini/google-bard-new-features-update-sept-2023/"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Duet AI for Google Workspace, later Gemini for Workspace",
+  "announced": "2023-08",
+  "what_was_built": "A paid generative-AI add-on for Workspace (writing in Gmail and Docs, meeting summaries, Sheets and Slides help) that went generally available on 29 August 2023 at $30 per user per month for enterprises.",
+  "layers": [
+   "vendor_product_adoption",
+   "data_and_context_access",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Rebranded Gemini for Google Workspace on 21 February 2024 ('a straightforward rebrand of existing features' per 9to5Google) with Business (from $20) and Enterprise add-ons. On 15 January 2025 Google announced AI features would be included in Workspace Business and Enterprise plans 'without the need to purchase an add-on', stopped selling the Gemini Business, Gemini Enterprise, AI Meetings & Messaging and AI Security add-ons, and adjusted plan pricing for new customers from 16 January 2025; existing add-on customers were not charged after 31 January 2025. What Google said: on the Workspace Updates blog, that 'expanding the latest generative AI capabilities to more of our customers ensures they have the tools they need to stay on the cutting and competitive edge' and that the change reflects 'increased investment and measurable business value now included' in the plans; its President of Cloud Applications, as quoted by PCWorld, said that by 'removing the need to pay for an add-on' Google was 'simplifying our plans and pricing'. PCWorld's headline characterises this as Google being unable to sell the add-on; that is the outlet's interpretation. Education add-ons were not affected.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.cnbc.com/2023/08/29/google-will-charge-enterprises-30-a-month-for-duet-ai-in-workspace.html",
+    "publisher": "CNBC",
+    "date": "2023-08-29",
+    "supports": "Duet AI GA and $30 per user per month (HTTP 403; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://9to5google.com/2024/02/21/google-workspace-gemini/",
+    "publisher": "9to5Google",
+    "date": "2024-02-21",
+    "supports": "Duet AI rebranded Gemini for Workspace; Business and Enterprise add-ons.",
+    "access": "fetched_and_read",
+    "quote": "As teased earlier this month, the Gemini rebrand is now coming to Duet AI in Gmail, Drive, Docs, and other Google Workspace apps."
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1",
+    "publisher": "Google Workspace Updates",
+    "date": "2025-01-15",
+    "supports": "Bundling announcement, add-ons withdrawn, pricing dates.",
+    "access": "fetched_and_read",
+    "quote": "Today we announced that we’re including the best of Google AI in Workspace Business and Enterprise plans without the need to purchase an add-on."
+   },
+   {
+    "url": "https://www.pcworld.com/article/2578255/google-couldnt-sell-ai-for-workspace-so-it-upped-the-price-and-bundled.html",
+    "publisher": "PCWorld",
+    "date": "2025-01-15",
+    "supports": "Critical reading; quotes Google President of Cloud Applications.",
+    "access": "fetched_and_read",
+    "quote": "Instead of charging $20 per user for Gemini in Workspace, Google is just including it from now on."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Google's Workspace Updates post, 9to5Google and PCWorld read directly; CNBC (launch price) was blocked, so the $30 enterprise launch price rests on the first-pass snippet. Google's stated framing is recorded verbatim; no sales, seat or usage figures were found, so the commercial motive stays unknown. The approximately $2 price rise in the first pass was not on the pages read.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": 17,
+  "lifespan_note": "2023-08 (Duet AI add-on GA) to 2025-01 (Gemini add-ons withdrawn from sale and features bundled into plans). The AI features themselves continued.",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Duet AI brand for Workspace AI features.",
+    "fate": "replaced",
+    "fate_date": "2024-02",
+    "stated_reason": "Rebranded Gemini for Google Workspace.",
+    "evidence_url": "https://9to5google.com/2024/02/21/google-workspace-gemini/"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Paid per-seat AI add-on SKUs (Gemini Business, Gemini Enterprise, AI Meetings & Messaging, AI Security).",
+    "fate": "removed",
+    "fate_date": "2025-01",
+    "stated_reason": "Google: features now included in Business and Enterprise plans; plans and pricing simplified.",
+    "evidence_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "In-app AI features (Help me write, summaries, meeting notes) for Business and Enterprise customers.",
+    "fate": "extended",
+    "fate_date": "2025-01",
+    "stated_reason": "Google: expanding generative AI capabilities to more customers.",
+    "evidence_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Admin controls and Gemini usage reports in the Admin console.",
+    "fate": "extended",
+    "fate_date": "2025-01",
+    "stated_reason": null,
+    "evidence_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Education add-ons (Gemini Education, Education Premium).",
+    "fate": "kept",
+    "fate_date": "2025-01",
+    "stated_reason": "Listed as not impacted.",
+    "evidence_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "NotebookLM (Project Tailwind), now Gemini Notebook",
+  "announced": "2023-05",
+  "what_was_built": "A source-grounded research notebook introduced at Google I/O 2023 as Project Tailwind: users upload documents and query, summarise and transform them. Audio Overviews were added in September 2024 and an enterprise version in December 2024.",
+  "layers": [
+   "data_and_context_access",
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The product kept expanding (enterprise version in early access 13 December 2024; cinematic video overviews, slide revisions and more file types in March 2026; notebooks usable inside the Gemini app) and was renamed Gemini Notebook on 16 July 2026. Google describes it as 'the same standalone product' with cross-app syncing, and says it will bring notebooks into AI Mode in Search.",
+  "change_driver": "not_applicable",
+  "reported_results": "Google (July 2026): more than 30 million people and over 600,000 organisations using it.",
+  "sources": [
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?authuser=0",
+    "publisher": "Google",
+    "date": "2026-07-16",
+    "supports": "Rename to Gemini Notebook; origin; usage figures.",
+    "access": "fetched_and_read",
+    "quote": "We introduced NotebookLM at Google I/O 2023 as Project Tailwind with a simple goal: help people learn."
+   },
+   {
+    "url": "https://techcrunch.com/2024/12/13/google-debuts-notebooklm-for-enterprise",
+    "publisher": "TechCrunch",
+    "date": "2024-12-13",
+    "supports": "NotebookLM for enterprises, early access.",
+    "access": "fetched_and_read",
+    "quote": "It’s launching today in early access."
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html",
+    "publisher": "Google Workspace Updates",
+    "date": "2026-03-20",
+    "supports": "March 2026 feature expansion.",
+    "access": "fetched_and_read",
+    "quote": "We’re introducing several updates to NotebookLM that give users more flexibility when uploading sources, new ways to create and edit visuals from NotebookLM and improvements to the interactive study tools."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Google rename post, TechCrunch and Workspace Updates read directly. The September 2024 Audio Overviews date is from the first pass and was not re-sourced. Recorded as a rebrand because of the July 2026 rename; the substantive pattern is expansion.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "data_and_context_access",
+    "description": "Source-grounded notebooks over user-uploaded documents.",
+    "fate": "kept",
+    "fate_date": "2026-07",
+    "stated_reason": "Google: the same standalone product.",
+    "evidence_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?authuser=0"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "NotebookLM brand.",
+    "fate": "replaced",
+    "fate_date": "2026-07",
+    "stated_reason": "Renamed Gemini Notebook.",
+    "evidence_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?authuser=0"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Generated study and media outputs (overviews, slides, flashcards, video).",
+    "fate": "extended",
+    "fate_date": "2026-03",
+    "stated_reason": null,
+    "evidence_url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Notebooks inside the Gemini app with cross-app syncing; planned AI Mode integration.",
+    "fate": "extended",
+    "fate_date": "2026-07",
+    "stated_reason": null,
+    "evidence_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?authuser=0"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Enterprise edition.",
+    "fate": "extended",
+    "fate_date": "2024-12",
+    "stated_reason": null,
+    "evidence_url": "https://techcrunch.com/2024/12/13/google-debuts-notebooklm-for-enterprise"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Vertex AI Agent Builder",
+  "announced": "2024-04",
+  "what_was_built": "Announced 9 April 2024 at Cloud Next, Agent Builder combined Vertex AI Search and Conversation with no-code and code-first tools for building grounded generative-AI agents on Google Cloud.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "vendor_product_adoption",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 22 April 2026 Google launched Gemini Enterprise Agent Platform, calling it 'the evolution of Vertex AI' and stating that 'all Vertex AI services and roadmap evolutions will be delivered exclusively through the Agent Platform, rather than as a standalone service'. The Agent Builder documentation page (read) says it 'has transitioned to become part of' that platform and still links Agent Builder, Agent Development Kit and Agent Engine guides. This reads as consolidation and rebranding of agent tooling rather than removal; how far underlying functionality changed was not verified. The first-pass statement that Agentspace was absorbed into Gemini Enterprise was not re-checked.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/build-generative-ai-experiences-with-vertex-ai-agent-builder",
+    "publisher": "Google Cloud",
+    "date": "2024-04-09",
+    "supports": "Launch announcement.",
+    "access": "fetched_and_read",
+    "quote": "To help our customers manage these obstacles and accelerate the development of gen AI agents, we’re pleased to announce Vertex AI Agent Builder, which brings together our Vertex AI Search and Conversation products, along with a number of enhanced tools for developers."
+   },
+   {
+    "url": "https://docs.cloud.google.com/agent-builder?hl=en",
+    "publisher": "Google Cloud",
+    "date": "2026",
+    "supports": "Documentation banner on the transition.",
+    "access": "fetched_and_read",
+    "quote": "Agent Builder has transitioned to become part of Gemini Enterprise Agent Platform."
+   },
+   {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform",
+    "publisher": "Google Cloud",
+    "date": "2026-04-22",
+    "supports": "Introduction of Gemini Enterprise Agent Platform.",
+    "access": "fetched_and_read",
+    "quote": "Moving forward, all Vertex AI services and roadmap evolutions will be delivered exclusively through the Agent Platform, rather than as a standalone service, to power the next generation of agent development."
+   },
+   {
+    "url": "https://campustechnology.com/articles/2026/05/04/google-intros-new-gemini-enterprise-agent-platform.aspx",
+    "publisher": "Campus Technology",
+    "date": "2026-05-04",
+    "supports": "Secondary coverage.",
+    "access": "fetched_and_read",
+    "quote": "Google Cloud has announced a new platform for building and managing enterprise AI agents, as the company seeks to turn its Gemini models and Vertex AI tooling into a broader system for automating business workflows."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Launch post, docs banner, the April 2026 Google Cloud post and Campus Technology read directly. Product-level detail (what happened to Vertex AI Search and Conversation components, Agentspace) remains unverified.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "lifespan_note": "Folded into Gemini Enterprise Agent Platform 24 months after launch (2024-04 to 2026-04); no shutdown or end date announced.",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Vertex AI Agent Builder as a named standalone product.",
+    "fate": "replaced",
+    "fate_date": "2026-04",
+    "stated_reason": "Transitioned to become part of Gemini Enterprise Agent Platform.",
+    "evidence_url": "https://docs.cloud.google.com/agent-builder?hl=en"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Agent building and orchestration tooling (no-code and code-first).",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "Google: agent building combined with new integration, DevOps, orchestration and security features.",
+    "evidence_url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Vertex AI Search and Conversation grounding components.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://cloud.google.com/blog/products/ai-machine-learning/build-generative-ai-experiences-with-vertex-ai-agent-builder"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Agent governance and security features in the new platform.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": null,
+    "evidence_url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform"
+   }
+  ]
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: AI-generated code at Google",
+  "announced": "2024-10",
+  "what_was_built": "Google engineers use internal AI coding tools, with output reviewed and accepted by engineers; Sundar Pichai first quantified this on the Q3 2024 earnings call as more than a quarter of all new code.",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The disclosed share rose from more than a quarter of new code (Q3 2024 call, October 2024) to 50% 'last fall' and 75% by April 2026 (Semafor, read), with Pichai describing the workflow as 'truly agentic'. In Google's Q3 2026 CEO remarks (read) the code-share figure is not repeated; Pichai instead says teams across Chrome, Ads and Search used Argon to ship '35% more code with 30% fewer errors'. Argon is Gemini 4 Argon, a publicly launched model, not an internal one as the first pass stated.",
+  "change_driver": "not_applicable",
+  "reported_results": "75% of new code AI-generated (Pichai, April 2026, via Semafor), up from more than a quarter (Oct 2024). Q3 2026 (Google's own post): teams across Chrome, Ads and Search using Argon shipped 35% more code with 30% fewer errors 'in the last few weeks'. Google has not disclosed rejection or rewrite rates or the metric definition.",
+  "sources": [
+   {
+    "url": "https://fortune.com/2024/10/30/googles-code-ai-sundar-pichai/",
+    "publisher": "Fortune",
+    "date": "2024-10-30",
+    "supports": "More than a quarter of new code generated by AI.",
+    "access": "fetched_and_read",
+    "quote": "More than a quarter of all new code at the search giant is now generated by AI, CEO Sundar Pichai said during the company’s third-quarter earnings call on Tuesday."
+   },
+   {
+    "url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated",
+    "publisher": "Semafor",
+    "date": "2026-04-24",
+    "supports": "75% of new code AI-generated; trajectory.",
+    "access": "fetched_and_read",
+    "quote": "Google chief Sundar Pichai said 75% of the company’s new code is AI-generated."
+   },
+   {
+    "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+    "publisher": "Google",
+    "date": "2026-10",
+    "supports": "Q3 2026 CEO remarks on teams using Argon.",
+    "access": "fetched_and_read",
+    "quote": "And at Google, just in the last few weeks, teams across Chrome, Ads, and Search have used Argon to write and optimize code much faster, shipping 35% more code with 30% fewer errors."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Fortune, Semafor and Google's Q3 2026 remarks read directly. Headline percentages are CEO statements; the metric's definition is not public. The intermediate 'over 30% (April 2025)' datapoint in the first pass was not re-checked. Correction: Argon is a public Gemini 4 model.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Internal AI coding tools used by Google engineers.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "Share of new code reported as AI-generated rose from over 25% to 75%.",
+    "evidence_url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Engineer review and approval of AI-generated code.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://fortune.com/2024/10/30/googles-code-ai-sundar-pichai/"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Shift from prompt completion to engineers supervising agentic workflows.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": "Pichai described the workflow as truly agentic.",
+    "evidence_url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Adoption of Gemini 4 Argon by Chrome, Ads and Search teams.",
+    "fate": "extended",
+    "fate_date": "2026-10",
+    "stated_reason": null,
+    "evidence_url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+   }
+  ]
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Bing Chat, rebranded Microsoft Copilot (consumer)",
+  "announced": "2023-02",
+  "what_was_built": "The GPT-4-based chat assistant launched in Bing in early 2023 was renamed Copilot at Ignite on 15 November 2023, with Bing Chat Enterprise also folded under the Copilot name and general availability from 1 December 2023.",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Bing Chat was renamed Copilot on 15 November 2023, with Bing Chat Enterprise also becoming Copilot and generally available from 1 December 2023 (Engadget, read). The consumer Copilot continued but was repeatedly reorganised. On 17 March 2026 Satya Nadella told employees Microsoft was 'bringing the Copilot system across commercial and consumer together as one unified effort' across four pillars, with a Copilot leadership team and a doubled-down superintelligence and models mission for Mustafa Suleyman (Microsoft post, read). On 13 August 2026 Fortune reported Microsoft beginning to merge the consumer and enterprise Copilot apps, with some consumer features (Copilot Podcasts, Group Chat, Deep Research) going away from 18 August and the Microsoft 365 app becoming the 'Microsoft Copilot' app. Fortune's May 2026 feature says consumer Copilot usage 'lags far behind ChatGPT, Gemini, and Claude'.",
+  "change_driver": "organisational",
+  "reported_results": "Fortune (May 2026, read): Copilot usage 'had flatlined at about 20 million weekly active users, according to press reports'; less than 4.5% of 450 million Microsoft 365 customers pay for Copilot features. The first-pass Sensor Tower figure (about 6 million daily active users) and the Microsoft 'nearly 3x' claim do not appear on the cited Fortune page and are unverified.",
+  "sources": [
+   {
+    "url": "https://www.engadget.com/microsoft-rebrands-its-ai-powered-bing-chat-as-copilot-160027250.html",
+    "publisher": "Engadget",
+    "date": "2023-11-15",
+    "supports": "Bing Chat rebranded Copilot.",
+    "access": "fetched_and_read",
+    "quote": "Similarly, Bing Chat Enterprise will also just be known as Copilot, and it will be generally available starting on December 1."
+   },
+   {
+    "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update",
+    "publisher": "Microsoft",
+    "date": "2026-03-17",
+    "supports": "Copilot leadership update unifying consumer and commercial.",
+    "access": "fetched_and_read",
+    "quote": "To that end, we are bringing the Copilot system across commercial and consumer together as one unified effort.",
+    "resolved_url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+   },
+   {
+    "url": "https://fortune.com/2026/05/21/microsoft-copilot-ai-openai-satya-nadella-gemini-claude/",
+    "publisher": "Fortune",
+    "date": "2026-05-21",
+    "supports": "Feature on Copilot position; weekly-user and paid-share figures.",
+    "access": "fetched_and_read",
+    "quote": "Usage of its consumer-facing Copilot chatbot, meanwhile, lags far behind ChatGPT, Gemini, and Claude."
+   },
+   {
+    "url": "https://fortune.com/2026/08/13/microsoft-begins-merge-consumer-and-enterprise-copilot-ai-apps/",
+    "publisher": "Fortune",
+    "date": "2026-08-13",
+    "supports": "Consumer and enterprise Copilot apps begin merging.",
+    "access": "fetched_and_read",
+    "quote": "Microsoft has begun to integrate its consumer and enterprise Copilot apps, starting a process that will culminate in a super app planned to feature chat, coding, and autonomous functions."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Engadget, Microsoft's leadership post and both Fortune articles read directly. Correction: the Sensor Tower daily-user comparison attributed to the Fortune article in the first pass is not on that page. The 'organisational' driver remains my reading of the reorganisation; Microsoft's own framing is system unification.",
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "lifespan_note": "Rename of a continuing product; no end date. (Bing Chat brand: 2023-02 to 2023-11, about 9 months.)",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Bing Chat / Bing Chat Enterprise brands.",
+    "fate": "replaced",
+    "fate_date": "2023-11",
+    "stated_reason": "Renamed Copilot for a consistent identity across products.",
+    "evidence_url": "https://www.engadget.com/microsoft-rebrands-its-ai-powered-bing-chat-as-copilot-160027250.html"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Separate consumer (Microsoft AI) and commercial Copilot organisations.",
+    "fate": "replaced",
+    "fate_date": "2026-03",
+    "stated_reason": "Nadella: move from a collection of products to one integrated system.",
+    "evidence_url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Separate consumer Copilot app.",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Being merged with the enterprise app into a unified Microsoft Copilot app.",
+    "evidence_url": "https://fortune.com/2026/08/13/microsoft-begins-merge-consumer-and-enterprise-copilot-ai-apps/"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Consumer-only features Copilot Podcasts, Group Chat and Deep Research.",
+    "fate": "removed",
+    "fate_date": "2026-08",
+    "stated_reason": null,
+    "evidence_url": "https://fortune.com/2026/08/13/microsoft-begins-merge-consumer-and-enterprise-copilot-ai-apps/"
+   }
+  ]
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Copilot GPT Builder (consumer Copilot Pro)",
+  "announced": "2024-03",
+  "what_was_built": "A feature for $20-per-month Copilot Pro subscribers, launched around March 2024, to build custom 'Copilot GPTs' with their own instructions, mirroring OpenAI's custom GPTs.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "Microsoft retired the feature after roughly three months: the last day to build new GPTs was 10 July 2024, and GPTs and their data were removed by 14 July 2024 (PCWorld, read, citing Microsoft's support document). Microsoft's statement as quoted by PCWorld: 'We are continuing to evaluate our strategy for consumer Copilot extensibility and are prioritizing core product experiences, while remaining committed to developer opportunities. To this end, we are shifting our focus on GPTs to Commercial and Enterprise scenarios and are stopping GPT efforts in consumer Copilot.' Microsoft's own retirement notice now redirects to a generic Copilot help page.",
+  "change_driver": "organisational",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://support.microsoft.com/fr-fr/microsoft-copilot/gpt-builder-has-been-retired",
+    "publisher": "Microsoft Support",
+    "date": "2024-07",
+    "supports": "Retirement notice; URL now redirects to a generic Copilot help page, so the notice text was not read.",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://venturebeat.com/ai/microsoft-kills-off-copilot-gpt-builder-after-just-3-months",
+    "publisher": "VentureBeat",
+    "date": "2024-06",
+    "supports": "Coverage of retirement (HTTP 429; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://redmondmag.com/Articles/2024/06/12/Microsoft-Killing-GPT-Builder.aspx",
+    "publisher": "Redmond Magazine",
+    "date": "2024-06-12",
+    "supports": "Timeline coverage (HTTP 403; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://www.pcworld.com/article/2364236/microsoft-is-killing-a-huge-ai-feature-in-copilot-pro.html",
+    "publisher": "PCWorld",
+    "date": "2024-06-11",
+    "supports": "Dates and Microsoft statement.",
+    "access": "fetched_and_read",
+    "quote": "The last day to build new GPTs will be July 10."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Dates and Microsoft's statement read in PCWorld (new source). The three first-pass sources could not be read: Microsoft's support notice now redirects to a generic help page; VentureBeat (429) and Redmond Magazine (403) were blocked. Launch month is approximate; adoption figures were never published.",
+  "in_window": true,
+  "change_type": "shutdown",
+  "lifespan_months": 4,
+  "lifespan_note": "About 2024-03 (launch month approximate, not verified on a page read) to 2024-07 (GPTs and data removed by 14 July 2024).",
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Consumer builder for custom Copilot GPTs with user instructions.",
+    "fate": "removed",
+    "fate_date": "2024-07",
+    "stated_reason": "Microsoft: shifting GPT focus to Commercial and Enterprise scenarios and stopping GPT efforts in consumer Copilot.",
+    "evidence_url": "https://www.pcworld.com/article/2364236/microsoft-is-killing-a-huge-ai-feature-in-copilot-pro.html"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "Customer-created GPTs and associated data.",
+    "fate": "removed",
+    "fate_date": "2024-07",
+    "stated_reason": "Deleted with the feature.",
+    "evidence_url": "https://www.pcworld.com/article/2364236/microsoft-is-killing-a-huge-ai-feature-in-copilot-pro.html"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Other Copilot Pro benefits (priority model access, Copilot in Office apps).",
+    "fate": "kept",
+    "fate_date": "2024-07",
+    "stated_reason": null,
+    "evidence_url": "https://www.pcworld.com/article/2364236/microsoft-is-killing-a-huge-ai-feature-in-copilot-pro.html"
+   }
+  ]
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "AutoGen and Semantic Kernel, succeeded by Microsoft Agent Framework",
+  "announced": "2023-09",
+  "what_was_built": "Two open-source agent/orchestration frameworks: Semantic Kernel (an SDK for integrating LLMs into apps via plugins and planners) and AutoGen (Microsoft Research, 25 September 2023; multi-agent conversation framework).",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Microsoft announced Microsoft Agent Framework in October 2025 as the unified successor; the AutoGen maintainer wrote (2 October 2025) that AutoGen 'will still be maintained' with critical bug fixes and security patches but no significant new features. Agent Framework 1.0 is dated 3 April 2026 on Microsoft's own blog (release candidate in February 2026), described as the production-ready release with stable APIs and long-term support, shipping migration assistants for both predecessors. Semantic Kernel's current status: its README now opens 'Semantic Kernel is now Microsoft Agent Framework!'; Microsoft's October 2025 FAQ says Semantic Kernel will get critical bug and security fixes and some features taken to GA, with most new features built for Agent Framework, and support continuing while a substantial number of developers use it 'and for a least one year after Microsoft Agent Framework leaves Preview and is Generally Available' - i.e. at least until about April 2027. No fixed end-of-support date for either predecessor was found. AutoGen's orchestration patterns (sequential, concurrent, handoff, group chat, Magentic-One) are carried into Agent Framework 1.0.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": "AutoGen launch post claimed 3x-10x fewer manual interactions and more than 4x less coding effort in example applications (Sept 2023). No comparable Agent Framework figures found.",
+  "sources": [
+   {
+    "url": "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications",
+    "publisher": "Microsoft Research",
+    "date": "2023-09-25",
+    "supports": "AutoGen introduction.",
+    "access": "fetched_and_read",
+    "quote": "Using AutoGen leads to more than a 4x reduction in coding effort.",
+    "resolved_url": "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications/"
+   },
+   {
+    "url": "https://github.com/microsoft/autogen/discussions/7066",
+    "publisher": "Microsoft (GitHub discussion, AutoGen maintainer)",
+    "date": "2025-10-02",
+    "supports": "Merger statement and AutoGen maintenance stance.",
+    "access": "fetched_and_read",
+    "quote": "AutoGen and Semantic Kernel are merging into a single, unified framework under the name Microsoft Agent Framework"
+   },
+   {
+    "url": "https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/",
+    "publisher": "Microsoft",
+    "date": "2025-10-07",
+    "supports": "Semantic Kernel support FAQ.",
+    "access": "fetched_and_read",
+    "quote": "Microsoft Agent Framework is the successor to Semantic Kernel for building AI agents."
+   },
+   {
+    "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/",
+    "publisher": "Microsoft",
+    "date": "2026-04-03",
+    "supports": "Agent Framework 1.0 release.",
+    "access": "fetched_and_read",
+    "quote": "This is the production-ready release: stable APIs, and a commitment to long-term support."
+   },
+   {
+    "url": "https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx",
+    "publisher": "Visual Studio Magazine",
+    "date": "2026-04-06",
+    "supports": "1.0 coverage (HTTP 403; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/semantic-kernel/main/README.md",
+    "publisher": "Microsoft (GitHub)",
+    "date": "2026",
+    "supports": "Semantic Kernel README successor notice.",
+    "access": "fetched_and_read",
+    "quote": "Microsoft Agent Framework (MAF) is the enterprise‑ready successor to Semantic Kernel."
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Microsoft's 1.0 post, Semantic Kernel FAQ post, Semantic Kernel README, AutoGen launch post and the AutoGen discussion read (the discussion via the fetch tool's extraction rather than raw text). Visual Studio Magazine was blocked. The 1.0 date is 3 April 2026 on Microsoft's blog; Semantic Kernel's own launch date remains unsourced.",
+  "in_window": true,
+  "change_type": "true_rebuild",
+  "lifespan_months": null,
+  "lifespan_note": "Successor announced 2025-10 (about 24 months after AutoGen launch); no end-of-support date announced for either predecessor.",
+  "components": [
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "AutoGen multi-agent conversation framework.",
+    "fate": "replaced",
+    "fate_date": "2025-10",
+    "stated_reason": "Merged into Microsoft Agent Framework; AutoGen kept on critical fixes only.",
+    "evidence_url": "https://github.com/microsoft/autogen/discussions/7066"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "AutoGen orchestration patterns (sequential, concurrent, handoff, group chat, Magentic-One).",
+    "fate": "kept",
+    "fate_date": "2026-04",
+    "stated_reason": "Carried into Agent Framework 1.0 as stable orchestrations.",
+    "evidence_url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Semantic Kernel SDK (plugins, connectors, enterprise foundations).",
+    "fate": "replaced",
+    "fate_date": "2025-10",
+    "stated_reason": "Agent Framework is the successor; Semantic Kernel v1.x supported for at least a year after Agent Framework GA.",
+    "evidence_url": "https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Cross-runtime interoperability via A2A and MCP in Agent Framework.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": null,
+    "evidence_url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Migration assistants and guides from Semantic Kernel and AutoGen.",
+    "fate": "extended",
+    "fate_date": "2026-04",
+    "stated_reason": null,
+    "evidence_url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/"
+   }
+  ]
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: share of Microsoft code written by AI",
+  "announced": "2025-04",
+  "what_was_built": "Satya Nadella said at Meta's LlamaCon (29 April 2025) that maybe 20-30% of the code in Microsoft's repositories was written by software, with internal acceptance rates of AI suggestions around 30-40%.",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "No 2026 update to this figure and no published Microsoft account of how its own engineering practice or harness tooling changed was found. Recorded as no public follow-up rather than inferring a trend.",
+  "change_driver": "not_applicable",
+  "reported_results": "'Maybe 20%, 30% of the code that is inside of our repos today' (Nadella, April 2025; a rough estimate by his own framing).",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2025/04/29/microsoft-ceo-says-up-to-30-of-the-companys-code-was-written-by-ai/embed/",
+    "publisher": "TechCrunch",
+    "date": "2025-04-29",
+    "supports": "Nadella 20-30% statement (embed card read, not the full article).",
+    "access": "fetched_and_read",
+    "quote": "During a fireside chat with Meta CEO Mark Zuckerberg at Meta’s LlamaCon conference on Tuesday, Microsoft CEO Satya Nadella said that 20% to 30% of code inside the company’s repositories was “written by software” — meaning AI."
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-microsoft-meta-code-written-by-ai/",
+    "publisher": "TechRepublic",
+    "date": "2025-04",
+    "supports": "Corroboration and acceptance-rate detail (HTTP 403; not read).",
+    "access": "fetch_failed"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Only TechCrunch's embed card for the article could be read (it carries the headline claim); TechRepublic was blocked, so the 30-40% acceptance-rate detail is unverified. Single CEO estimate; absence of follow-up reflects limited searching.",
+  "in_window": false,
+  "change_type": "none_evident",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "AI-written code inside Microsoft repositories (20-30% by Nadella estimate, April 2025).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://techcrunch.com/2025/04/29/microsoft-ceo-says-up-to-30-of-the-companys-code-was-written-by-ai/embed/"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Internal engineering practice around AI code suggestions.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://techcrunch.com/2025/04/29/microsoft-ceo-says-up-to-30-of-the-companys-code-was-written-by-ai/embed/"
+   }
+  ]
+ },
+ {
+  "company": "Meta",
+  "industry": "frontier_lab",
+  "initiative": "Celebrity AI personas (28 AI characters)",
+  "announced": "2023-09",
+  "what_was_built": "At Connect on 27 September 2023 Meta launched 28 AI characters in US beta on WhatsApp, Messenger and Instagram, many using the likenesses of celebrities such as Snoop Dogg, Tom Brady, Kendall Jenner, Paris Hilton and MrBeast.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "vendor_product_adoption",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "When: the celebrity bots were removed in late July 2024. Social Media Today (31 July 2024, citing The Information) reported Meta 'has decided to quietly retire its celebrity AI chatbots, with several of them going offline in recent days'; NBC News states 'In July 2024, Meta scrapped its celebrity AI characters and launched AI Studio' (Meta's AI Studio post is dated 29 July 2024). Meta statement: none giving a reason for the celebrity retirement was found; the 'nobody wants to talk to bot versions of celebrities' explanation is Social Media Today's commentary. The non-celebrity AI character accounts from the same 2023 launch stayed up until 3 January 2025, when Meta pulled them after criticism; Meta's statement to NBC: 'The accounts referenced are from a test we launched at Connect in 2023 ... We identified the bug that was impacting the ability for people to block those AIs and are removing those accounts to fix the issue.' AI Studio in turn was frozen on 10 August 2026: Meta's own post says people can no longer create or edit AI characters 'as we focus our AI efforts on the next generation of experiences powered by Muse Spark', while existing characters and chats remain active.",
+  "change_driver": "unknown",
+  "reported_results": "Press reports (not confirmed by Meta) of payments of up to $5 million to celebrities for likeness rights.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/09/27/meta-mr-beast-paris-hilton-celebrity-ais-llama-2",
+    "publisher": "TechCrunch",
+    "date": "2023-09-27",
+    "supports": "Launch of 28 celebrity-based AI characters, built on Llama 2.",
+    "access": "fetched_and_read",
+    "quote": "Meta filmed Mr Beast, Paris Hilton and 26 more to build celebrity AIs based on Llama 2"
+   },
+   {
+    "url": "https://www.socialmediatoday.com/news/meta-retires-its-celebrity-styled-ai-bots/722974/",
+    "publisher": "Social Media Today",
+    "date": "2024-07-31",
+    "supports": "Celebrity bots retired (citing The Information).",
+    "access": "fetched_and_read",
+    "quote": "Less than a year after launch, Meta has decided to quietly retire its celebrity AI chatbots."
+   },
+   {
+    "url": "https://www.nbcnews.com/tech/social-media/meta-ai-insta-shuts-character-instagram-fb-accounts-user-outcry-rcna186177",
+    "publisher": "NBC News",
+    "date": "2025-01-03",
+    "supports": "Remaining AI character accounts removed; Meta statement.",
+    "access": "fetched_and_read",
+    "quote": "In its statement, Meta said that it removed the AI characters because a bug prevented some people from being able to block them."
+   },
+   {
+    "url": "https://about.fb.com/news/2024/07/create-your-own-custom-ai-with-ai-studio/amp/",
+    "publisher": "Meta",
+    "date": "2026-08-10",
+    "supports": "AI Studio post with 10 August 2026 update.",
+    "access": "fetched_and_read",
+    "quote": "As we focus our AI efforts on the next generation of experiences powered by Muse Spark, people will no longer be able to create new AI characters or edit existing ones as part of AI Studio."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "All four pages read. Correction: change_driver moved from 'low_adoption' to 'unknown' because weak engagement is press commentary and no Meta statement of reason for the July 2024 retirement was found; Meta's only on-record reason (a blocking bug) concerns the January 2025 removal of the remaining non-celebrity accounts. The first-pass conflict over when profiles were deleted is resolved: celebrity bots July 2024, remaining Meta-made accounts January 2025.",
+  "in_window": true,
+  "change_type": "shutdown",
+  "lifespan_months": 10,
+  "lifespan_note": "2023-09 (Connect launch) to 2024-07 (celebrity characters retired). The non-celebrity Meta-made profiles lasted until January 2025 (16 months).",
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Celebrity-likeness AI characters (licensed personas such as Snoop Dogg, Kendall Jenner, MrBeast).",
+    "fate": "removed",
+    "fate_date": "2024-07",
+    "stated_reason": null,
+    "evidence_url": "https://www.nbcnews.com/tech/social-media/meta-ai-insta-shuts-character-instagram-fb-accounts-user-outcry-rcna186177"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Non-celebrity Meta-made AI character accounts from the same 2023 launch.",
+    "fate": "removed",
+    "fate_date": "2025-01",
+    "stated_reason": "Meta: removing the accounts to fix a bug that stopped people blocking them.",
+    "evidence_url": "https://www.nbcnews.com/tech/social-media/meta-ai-insta-shuts-character-instagram-fb-accounts-user-outcry-rcna186177"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Llama 2-based character models.",
+    "fate": "replaced",
+    "fate_date": "2024-07",
+    "stated_reason": "AI Studio launched on Llama 3.1.",
+    "evidence_url": "https://about.fb.com/news/2024/07/create-your-own-custom-ai-with-ai-studio/amp/"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "AI Studio user-built characters (successor product).",
+    "fate": "kept",
+    "fate_date": "2026-08",
+    "stated_reason": "Existing characters and chats remain active; creation and editing ended as Meta focuses on Muse Spark experiences.",
+    "evidence_url": "https://about.fb.com/news/2024/07/create-your-own-custom-ai-with-ai-studio/amp/"
+   }
+  ]
+ },
+ {
+  "company": "Meta",
+  "industry": "frontier_lab",
+  "initiative": "Llama open-weights model strategy",
+  "announced": "2023-07",
+  "what_was_built": "Meta released successive Llama models with openly downloadable weights as its core generative-AI strategy through 2023-24, positioning itself as the leading open-model provider. (Start date approximate; the Llama 2 open release was not separately sourced in this run.)",
+  "layers": [
+   "custom_or_finetuned_model",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 8 April 2026 Meta Superintelligence Labs launched Muse Spark as a closed model, widely reported as a break from the Llama approach; Alexandr Wang said Meta had 'rebuilt our AI stack from scratch'. Meta's open-weights position as of December 2026, from press coverage read directly (no Meta primary page was found): at launch Meta said it hoped to open-source future versions; on 10 August 2026 it released Muse Glimmer, an open-weight model family for local use, alongside a Zuckerberg essay arguing for American open-source AI, and said it planned to open the weights of Muse Spark 1.2; on 15 October 2026 it released 'Muse Spark Open', open weights for the model that 'had been proprietary since its April debut', under Meta's own licence according to search results. So Meta returned to releasing open weights under the Muse name after roughly six months closed; whether its most capable models stay open and what happens to the Llama line itself (maintained, frozen or superseded) is not stated in anything read.",
+  "change_driver": "unknown",
+  "reported_results": "Secondary sources cite about 1.2 billion Llama downloads by early 2026 (not verified). Meta claims, via The Batch and TNW, that Muse Spark matches Llama 4 Maverick with over an order of magnitude less training compute.",
+  "sources": [
+   {
+    "url": "https://www.deeplearning.ai/the-batch/with-muse-spark-meta-pivots-away-from-its-open-weights-llama-strategy",
+    "publisher": "DeepLearning.AI The Batch",
+    "date": "2026-04-17",
+    "supports": "Muse Spark as a pivot away from open-weights Llama.",
+    "access": "fetched_and_read",
+    "quote": "The proprietary release has raised concerns among developers, many of whom have built projects on open-weights Llama models."
+   },
+   {
+    "url": "https://thenextweb.com/news/meta-muse-spark-msl-first-model",
+    "publisher": "The Next Web",
+    "date": "2026-04-08",
+    "supports": "Muse Spark launch; closed source.",
+    "access": "fetched_and_read",
+    "quote": "In a break from Meta’s Llama heritage, it is closed source."
+   },
+   {
+    "url": "https://rits.shanghai.nyu.edu/ai/meta-hasnt-given-up-on-open-source-muse-spark-launches-as-open-weight-plans-continue",
+    "publisher": "NYU Shanghai RITS",
+    "date": "2026-04-09",
+    "supports": "Counter-view: open-weight plans continue.",
+    "access": "fetched_and_read",
+    "quote": "Meta says it “hopes to open-source future versions” of the Muse series itself."
+   },
+   {
+    "url": "https://fortune.com/2026/08/10/meta-brandishes-open-source-ai-models-again-as-zuckerberg-media-blitz-emphasizes-battle-against-chinese-rivals/?rand=8593",
+    "publisher": "Fortune",
+    "date": "2026-08-10",
+    "supports": "Muse Glimmer open-weight release and Zuckerberg essay.",
+    "access": "fetched_and_read",
+    "quote": "Meta launched its newest family of AI models—Muse Glimmer, a group of open-source models designed to run on a laptop—on Monday, alongside a 6,500-word essay from Mark Zuckerberg making the argument for American open-source AI."
+   },
+   {
+    "url": "https://gcn.com/meta-opens-muse-glimmer-billion-parameter/21144/",
+    "publisher": "GCN",
+    "date": "2026-08-27",
+    "supports": "Muse Glimmer weights opened 10 August; Muse Spark 1.2 pledge.",
+    "access": "fetched_and_read",
+    "quote": "Muse Glimmer is an open-weight model designed to power AI agents locally on consumer hardware."
+   },
+   {
+    "url": "https://siliconangle.com/2026/10/15/meta-releases-816b-parameter-muse-spark-open-for-coding-and-agent-work/",
+    "publisher": "SiliconANGLE",
+    "date": "2026-10-15",
+    "supports": "Muse Spark Open weights released.",
+    "access": "fetched_and_read",
+    "quote": "Meta Platforms Inc. today released open weights for its Muse Spark artificial intelligence model, which had been proprietary since its April debut ."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Six press articles read directly, including the August and October 2026 open-weight releases that the first pass missed; confidence raised from low to medium. Still no Meta primary source: Axios and eWeek were blocked and no about.fb.com or ai.meta.com page surfaced. Licence terms and the status of Llama are unverified. Llama 2's July 2023 release is still not separately sourced.",
+  "in_window": true,
+  "change_type": "vendor_or_model_swap",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Llama model family as Meta flagship line.",
+    "fate": "replaced",
+    "fate_date": "2026-04",
+    "stated_reason": "Muse Spark built on a stack Meta says it rebuilt from scratch; status of Llama itself not stated.",
+    "evidence_url": "https://thenextweb.com/news/meta-muse-spark-msl-first-model"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Policy of releasing flagship weights openly.",
+    "fate": "replaced",
+    "fate_date": "2026-04",
+    "stated_reason": "Muse Spark launched closed; no Meta reason found in sources read.",
+    "evidence_url": "https://thenextweb.com/news/meta-muse-spark-msl-first-model"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Open-weight releases under the Muse name (Muse Glimmer; Muse Spark Open).",
+    "fate": "extended",
+    "fate_date": "2026-10",
+    "stated_reason": "Zuckerberg essay: goal for American open-source models to be the best globally.",
+    "evidence_url": "https://siliconangle.com/2026/10/15/meta-releases-816b-parameter-muse-spark-open-for-coding-and-agent-work/"
+   }
+  ]
+ },
+ {
+  "company": "Cohere",
+  "industry": "frontier_lab",
+  "initiative": "Strategy shift from larger foundation models to customised models and the North platform",
+  "announced": "2024-12",
+  "what_was_built": "In a letter to investors reported by Reuters (5 December 2024), Cohere said it would focus on tailored models for enterprise users over larger foundation models, with co-founder Nick Frosst giving the reasons in an interview; on 9 January 2025 it opened an early access programme for North, an AI workspace platform combining LLMs, search and agents.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "governance_and_controls",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The pivot held through 2026 on the evidence read: TechCrunch (February 2026) reports Cohere told investors it reached $240 million ARR in 2025; SiliconANGLE (16 September 2026) reports Cohere and Aleph Alpha signed a merger agreement formalising a plan first announced in April 2026, so the two dates in the first pass are both correct. Reasons given in 2024 (Frosst, via Reuters): customers 'need models that are actually built for their specific use cases', bigger models do not always yield better results, and customisation could make Cohere more capital-efficient. Not re-verified in this pass: North general availability, North becoming model-agnostic, the October 2026 'North 2' announcement (HPCwire blocked) and the 85% private-deployment revenue share.",
+  "change_driver": "cost",
+  "reported_results": "$240 million annual recurring revenue for 2025 with quarter-over-quarter growth above 50% (Cohere memo, per CNBC via TechCrunch). The 85% private-deployment share and the 165% ARR growth figure are unverified.",
+  "sources": [
+   {
+    "url": "https://www.thestar.com.my/tech/tech-news/2024/12/05/ai-startup-cohere-to-prioritize-customized-over-larger-models-in-enterprise-push",
+    "publisher": "Reuters via The Star",
+    "date": "2024-12-05",
+    "supports": "Strategy shift and stated reasons.",
+    "access": "fetched_and_read",
+    "quote": "Canadian AI startup Cohere, last valued at $5.5 billion, will focus on building tailored models for enterprise users over larger foundation models, the company told Reuters."
+   },
+   {
+    "url": "https://www.techtarget.com/searchEnterpriseAI/news/366617900/Cohere-makes-enterprise-play-with-AI-workspace-platform",
+    "publisher": "TechTarget",
+    "date": "2025-01-10",
+    "supports": "North early access launched 9 January 2025.",
+    "access": "fetched_and_read",
+    "quote": "AI foundation model provider Cohere is looking to be an alternative to Microsoft and Google in the enterprise.",
+    "resolved_url": "https://www.techtarget.com/news/Cohere-makes-enterprise-play-with-AI-workspace-platform/834540/"
+   },
+   {
+    "url": "https://www.techcrunch.com/2026/02/13/coheres-240m-year-sets-stage-for-ipo/",
+    "publisher": "TechCrunch",
+    "date": "2026-02-13",
+    "supports": "$240M ARR in 2025.",
+    "access": "fetched_and_read",
+    "quote": "The startup told investors in a memo that it surpassed its $200 million annual recurring revenue target in 2025, hitting $240 million with quarter-over-quarter growth of more than 50% throughout the year, per CNBC ."
+   },
+   {
+    "url": "https://hpcwire.com/aiwire/2026/10/05/cohere-introduces-north-2-with-expanded-enterprise-ai-agent-capabilities",
+    "publisher": "HPCwire",
+    "date": "2026-10-05",
+    "supports": "North 2 announcement (HTTP 403; not read).",
+    "access": "fetch_failed"
+   },
+   {
+    "url": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/",
+    "publisher": "SiliconANGLE",
+    "date": "2026-09-16",
+    "supports": "Cohere and Aleph Alpha merger agreement.",
+    "access": "fetched_and_read",
+    "quote": "The contract formalizes a plan that was first announced in April."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Reuters (via The Star), TechTarget, TechCrunch and SiliconANGLE read; HPCwire blocked. Corrections: the 2024 statements are from a company letter and co-founder Nick Frosst, not attributed to CEO Aidan Gomez on the page read; $240M is ARR, not revenue; the Aleph Alpha April and September dates are two stages, not a conflict. 'cost' simplifies three stated reasons. No Cohere primary source was read.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "components": [
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Customised model deployment for enterprise customers in place of ever-larger foundation models.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Frosst: bigger models do not always yield better results; customisation is more capital-efficient.",
+    "evidence_url": "https://www.thestar.com.my/tech/tech-news/2024/12/05/ai-startup-cohere-to-prioritize-customized-over-larger-models-in-enterprise-push"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Continued development of own foundation models using other training techniques rather than size.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.thestar.com.my/tech/tech-news/2024/12/05/ai-startup-cohere-to-prioritize-customized-over-larger-models-in-enterprise-push"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "North agent workspace (LLMs, search, agents).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.techtarget.com/searchEnterpriseAI/news/366617900/Cohere-makes-enterprise-play-with-AI-workspace-platform"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Private / on-premises deployment option.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://www.techtarget.com/searchEnterpriseAI/news/366617900/Cohere-makes-enterprise-play-with-AI-workspace-platform"
+   },
+   {
+    "layer": "process_or_org_redesign",
+    "description": "Corporate combination with Aleph Alpha.",
+    "fate": "extended",
+    "fate_date": "2026-09",
+    "stated_reason": "Merger agreement signed 16 September 2026.",
+    "evidence_url": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Function calling and JSON mode, extended into Structured Outputs",
+  "announced": "2023-06",
+  "what_was_built": "Function calling on the Chat Completions API let developers describe functions with JSON Schema for the model to call (June 2023; that date is from general knowledge and was not sourced in this pass). JSON mode followed at DevDay in November 2023. On 6 August 2024 OpenAI introduced Structured Outputs: strict: true on function definitions and a json_schema response format, using constrained decoding so outputs adhere to the supplied schema.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The mechanism endured. OpenAI's current developer docs (read December 2026) still document function calling and describe Structured Outputs as 'the evolution of JSON mode', with both supported across the Responses and Chat Completions APIs; older models 'may use JSON mode instead'. Nothing read shows function calling or Structured Outputs being deprecated; the Assistants API that also exposed them was sunset in August 2026 (separate case).",
+  "change_driver": "not_applicable",
+  "reported_results": "OpenAI (Aug 2024): gpt-4o-2024-08-06 with Structured Outputs 'scores a perfect 100%' on its evals of complex JSON schema following, versus less than 40% for gpt-4-0613. Company self-report.",
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "added_in_v2": true,
+  "confidence": "medium",
+  "confidence_note": "The August 2024 announcement and the current docs guide were read directly. The June 2023 function-calling launch date is not sourced here, and the current function-calling guide itself was not opened (only its presence in the docs navigation and cross-references).",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+    "publisher": "OpenAI",
+    "date": "2024-08-06",
+    "supports": "Structured Outputs announcement.",
+    "access": "fetched_and_read",
+    "quote": "Today we’re introducing Structured Outputs in the API, a new feature designed to ensure model-generated outputs will exactly match JSON Schemas provided by developers."
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "publisher": "OpenAI",
+    "date": "2026",
+    "supports": "Current Structured Outputs guide.",
+    "access": "fetched_and_read",
+    "quote": "While both ensure valid JSON is produced, only Structured Outputs ensure schema adherence."
+   }
+  ],
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Function calling with developer-supplied JSON Schema definitions.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://developers.openai.com/api/docs/guides/structured-outputs"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "JSON mode (valid JSON without schema guarantee).",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": "Still supported; Structured Outputs described as its evolution.",
+    "evidence_url": "https://developers.openai.com/api/docs/guides/structured-outputs"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Strict schema adherence via constrained decoding (strict: true, json_schema response format).",
+    "fate": "extended",
+    "fate_date": "2024-08",
+    "stated_reason": "JSON mode did not guarantee conformance to a particular schema.",
+    "evidence_url": "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+   }
+  ]
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Code Interpreter (later Advanced Data Analysis / data analysis in ChatGPT)",
+  "announced": "2023-03",
+  "what_was_built": "A sandboxed Python execution tool for ChatGPT, first announced on 23 March 2023 as one of two OpenAI-hosted plugins (alongside a web browser) in the plugins alpha, with data analysis, visualisation and file conversion as early use cases.",
+  "layers": [
+   "tool_and_system_integration",
+   "data_and_context_access",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The capability outlived the plugin system it launched in. OpenAI's help article at the old 'code interpreter plugin capabilities' address now redirects to 'Data analysis with ChatGPT' (read December 2026), which says ChatGPT 'writes and runs Python code in a stateful Jupyter notebook environment' for some data-analysis tasks and can attach files from connected sources when plugins (the 2026 construct) are available. On the API side, OpenAI staff said code interpreter was folded from the Assistants API into the Responses API. The intermediate renames (to 'Advanced Data Analysis' in 2023 and to plain 'data analysis' in 2024) are from secondary sources seen only in search results; no OpenAI page read states those dates.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "added_in_v2": true,
+  "confidence": "medium",
+  "confidence_note": "Launch post and current help article read directly; continuity is inferred from the redirect and current wording. Rename dates and the mid-2023 rollout to all Plus users are not verified against a primary source.",
+  "sources": [
+   {
+    "url": "https://openai.com/index/chatgpt-plugins/?authuser=0",
+    "publisher": "OpenAI",
+    "date": "2023-03-23",
+    "supports": "Plugins launch post naming code interpreter as an OpenAI-hosted plugin.",
+    "access": "fetched_and_read",
+    "quote": "We invite users to try the code interpreter integration and discover other useful tasks."
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities",
+    "publisher": "OpenAI Help Center",
+    "date": "2026-12",
+    "supports": "Current data analysis article (old code-interpreter URL redirects here).",
+    "access": "fetched_and_read",
+    "quote": "For some data-analysis tasks, ChatGPT writes and runs Python code in a stateful Jupyter notebook environment.",
+    "resolved_url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+   },
+   {
+    "url": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666",
+    "publisher": "OpenAI Developer Community (OpenAI staff post)",
+    "date": "2025-08-26",
+    "supports": "Code interpreter carried from Assistants into Responses.",
+    "access": "fetched_and_read",
+    "quote": "Based on your feedback, we’ve folded the best parts of Assistants into Responses, including code interpreter and persistent conversations."
+   }
+  ],
+  "components": [
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Sandboxed Python execution inside ChatGPT.",
+    "fate": "kept",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities"
+   },
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Code Interpreter name and plugin packaging.",
+    "fate": "replaced",
+    "fate_date": null,
+    "stated_reason": "Now presented as data analysis with ChatGPT; rename dates not verified.",
+    "evidence_url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "File upload for analysis, extended to files from connected sources.",
+    "fate": "extended",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://help.openai.com/en/articles/8437071-chatgpt-code-interpreter-plugin-capabilities"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Code interpreter as a hosted API tool (Assistants API).",
+    "fate": "replaced",
+    "fate_date": "2026-08",
+    "stated_reason": "Folded into the Responses API when Assistants was sunset.",
+    "evidence_url": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666"
+   }
+  ]
+ },
+ {
+  "company": "Mistral AI",
+  "industry": "frontier_lab",
+  "initiative": "Le Chat assistant, renamed Vibe",
+  "announced": "2024-02",
+  "what_was_built": "A conversational assistant launched in beta on 26 February 2024 as 'le Chat Mistral', described by Mistral as a first demonstration of what can be built with its models, offering Mistral Large, Small and a prototype model, with an enterprise version planned.",
+  "layers": [
+   "vendor_product_adoption",
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access",
+   "custom_or_finetuned_model"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 28 May 2026 Mistral launched Vibe, 'our unified agent across Work, Code, and Chat' (release notes), and its help centre states 'Le Chat is now Vibe': Vibe Work (the productivity mode from le Chat), Vibe Code (CLI, VS Code extension, web) and Vibe Chat (the turn-based experience, still available), with the same URL and login and accounts, plans and conversations carried over. The 2024 launch post now carries a banner to the same effect. Mistral's docs navigation also lists a 'Fine-tuning API (legacy)' under 'Deprecated features'; the details of that deprecation were not read.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "in_window": true,
+  "change_type": "rebrand_or_repackage",
+  "lifespan_months": null,
+  "added_in_v2": true,
+  "confidence": "medium",
+  "confidence_note": "Mistral's launch post, help-centre article, release notes and TechCrunch's launch report read directly. Mistral gives no reason for the rename beyond unifying work and code under one agent and licence. Whether Chat mode is scheduled to sunset (a third-party claim in search results) is unverified.",
+  "sources": [
+   {
+    "url": "https://mistral.ai/news/le-chat-mistral/",
+    "publisher": "Mistral AI",
+    "date": "2024-02-26",
+    "supports": "Le Chat launch post, now with a Vibe banner.",
+    "access": "fetched_and_read",
+    "quote": "Today, we release our new conversational assistant, le Chat Mistral, a first demonstration of what you can build with Mistral models and what you can deploy in your business environment."
+   },
+   {
+    "url": "https://techcrunch.com/2024/02/26/mistral-ai-releases-new-model-to-rival-gpt-4-and-its-own-chat-assistant/",
+    "publisher": "TechCrunch",
+    "date": "2024-02-26",
+    "supports": "Launch coverage: beta chat assistant.",
+    "access": "fetched_and_read",
+    "quote": "This chat assistant is currently available in beta."
+   },
+   {
+    "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
+    "publisher": "Mistral Help Center",
+    "date": "2026-08-12",
+    "supports": "Le Chat is now Vibe: modes and what carries over.",
+    "access": "fetched_and_read",
+    "quote": "Vibe is the new name for what you knew as le Chat, with a broader set of capabilities."
+   },
+   {
+    "url": "https://docs.mistral.ai/getting-started/changelog",
+    "publisher": "Mistral AI",
+    "date": "2026",
+    "supports": "Release notes: 28 May 2026 Vibe launch; deprecated-features navigation.",
+    "access": "fetched_and_read",
+    "quote": "Launching Vibe: our unified agent across Work, Code, and Chat",
+    "resolved_url": "https://docs.mistral.ai/resources/release-notes"
+   }
+  ],
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Le Chat brand.",
+    "fate": "replaced",
+    "fate_date": "2026-05",
+    "stated_reason": "Renamed Vibe: one agent and one licence across work and code.",
+    "evidence_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+   },
+   {
+    "layer": "scaffolding_rag_orchestration_prompting",
+    "description": "Turn-based chat experience.",
+    "fate": "kept",
+    "fate_date": "2026-05",
+    "stated_reason": "Still available as Vibe Chat.",
+    "evidence_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Agentic productivity mode across apps and tools (Vibe Work) and coding mode (Vibe Code).",
+    "fate": "extended",
+    "fate_date": "2026-05",
+    "stated_reason": null,
+    "evidence_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+   },
+   {
+    "layer": "data_and_context_access",
+    "description": "User accounts, plans, conversations and saved content.",
+    "fate": "kept",
+    "fate_date": "2026-05",
+    "stated_reason": "All move with the user.",
+    "evidence_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Mistral fine-tuning API.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://docs.mistral.ai/getting-started/changelog"
+   }
+  ]
+ },
+ {
+  "company": "xAI",
+  "industry": "frontier_lab",
+  "initiative": "xAI API (Grok models for developers)",
+  "announced": "2024-10",
+  "what_was_built": "A public developer API launched on 21 October 2024, described by TechCrunch as 'a bit bare-bones', with a single model, grok-beta, priced at $5 per million input tokens and $15 per million output tokens.",
+  "layers": [
+   "vendor_product_adoption",
+   "tool_and_system_integration",
+   "custom_or_finetuned_model",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The API was still operating and being extended in late 2026. Its documentation (docs.x.ai now redirects to docs.grok.com and is branded 'SpaceXSI Docs') shows release notes through November 2026: new models (Grok 4.7), a Responses API alongside Chat Completions with a 'Migrating to Responses API' guide and a 'Chat Completions (Legacy)' section, voice and image models, custom moderation controls and a safety_identifier field. Model retirements are frequent: eight earlier models, including grok-3 and grok-4-0709, were retired on 15 May 2026 with requests redirected to grok-4.3. What happened to the original grok-beta model, and when the Responses API and corporate rebranding were introduced, was not established from the pages read.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "in_window": true,
+  "change_type": "expansion_only",
+  "lifespan_months": null,
+  "added_in_v2": true,
+  "confidence": "medium",
+  "confidence_note": "TechCrunch launch report, current release notes and the May 2026 migration guide read directly. No source read covers 2025; the SpaceXSI branding and Responses API are recorded as observed in the docs, without dates or stated reasons.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2024/10/21/xai-elon-musks-ai-startup-launches-an-api",
+    "publisher": "TechCrunch",
+    "date": "2024-10-21",
+    "supports": "API launch with a single grok-beta model.",
+    "access": "fetched_and_read",
+    "quote": "Now, that API has arrived — albeit a bit bare-bones at the moment."
+   },
+   {
+    "url": "https://docs.x.ai/developers/release-notes.md",
+    "publisher": "xAI / SpaceXSI docs",
+    "date": "2026-11",
+    "supports": "Release notes through November 2026.",
+    "access": "fetched_and_read",
+    "quote": "`grok-build-0.1` reached end of life on November 19, 2026 and is no longer served on the API.",
+    "resolved_url": "https://docs.grok.com/developers/release-notes.md"
+   },
+   {
+    "url": "https://docs.x.ai/developers/migration/may-15-retirement",
+    "publisher": "xAI / SpaceXSI docs",
+    "date": "2026-05",
+    "supports": "15 May 2026 model retirement guide.",
+    "access": "fetched_and_read",
+    "quote": "As we continue advancing Grok, we are retiring several earlier models to focus fully on our newest generation.",
+    "resolved_url": "https://docs.grok.com/developers/migration/may-15-retirement"
+   }
+  ],
+  "components": [
+   {
+    "layer": "vendor_product_adoption",
+    "description": "Public developer API for Grok models.",
+    "fate": "extended",
+    "fate_date": "2026-11",
+    "stated_reason": "New models and features still being added.",
+    "evidence_url": "https://docs.x.ai/developers/release-notes.md"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Launch model grok-beta.",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://techcrunch.com/2024/10/21/xai-elon-musks-ai-startup-launches-an-api"
+   },
+   {
+    "layer": "custom_or_finetuned_model",
+    "description": "Earlier model generations (grok-3, grok-4-0709, grok-4 fast variants, grok-code-fast-1).",
+    "fate": "replaced",
+    "fate_date": "2026-05",
+    "stated_reason": "xAI: retiring earlier models to focus on the newest generation; requests redirect to grok-4.3.",
+    "evidence_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+   },
+   {
+    "layer": "tool_and_system_integration",
+    "description": "Chat Completions endpoint (now labelled legacy in docs navigation, alongside a Responses API).",
+    "fate": "unknown",
+    "fate_date": null,
+    "stated_reason": null,
+    "evidence_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+   },
+   {
+    "layer": "governance_and_controls",
+    "description": "Custom moderation controls and end-user safety identifiers.",
+    "fate": "extended",
+    "fate_date": "2026-10",
+    "stated_reason": null,
+    "evidence_url": "https://docs.x.ai/developers/release-notes.md"
+   }
+  ]
+ }
+]

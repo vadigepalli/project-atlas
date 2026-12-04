@@ -2,7 +2,7 @@
 
 Atlas Industries is a **fictional** offshore drilling contractor (not a real company): 12 rigs, about 3,200 people, about $1.3B revenue. It exists so that applied enterprise AI questions can be tested against one coherent company instead of disconnected demos.
 
-The working question: **if you set out to transform a company with AI, what actually has to be true for it to work?**
+The working question: **what makes one enterprise structurally better than another at turning AI into economic value?**
 
 ## How it works
 

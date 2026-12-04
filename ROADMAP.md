@@ -1,31 +1,27 @@
 # Roadmap
 
-## December 2026 pilot: one thin slice, one experiment
+## Direction
 
-Private, about 10 hours a week. The enterprise grows only as far as each experiment needs.
+One standalone long-form piece, working title "The Enterprise Is the Agent's Harness", backed by an experiment on Atlas. Background and constraints: `private/enterprise-ai-thesis/CONTEXT.md`.
 
-**Likely first process (confirmed in week 1):** a critical part fails on a rig. Engineering raises a work order, procurement has a slow cheap supplier and a fast expensive one, finance has a budget, the contract sets what downtime costs, and someone with the right authority has to approve.
+## What exists
 
-| Week | Dates | Focus | Done when |
-| --- | --- | --- | --- |
-| 1 | Nov 30 – Dec 6 | Define the company, then map where AI could matter | `company/atlas-profile.md` is approved (functions, processes, P&L, leadership), and the processes are ranked by money at stake and feasibility, with the first one chosen |
-| 2 | Dec 7 – 13 | Build the chosen process with no AI | It runs end to end from a seed, produces connected records, and integrity checks pass |
-| 3 | Dec 14 – 20 | Context experiment | 50 scenarios with simulation-computed answers run across four context levels on the same model, with a results table |
-| 4 | Dec 21 – 27 | Write up and decide what is next | A private draft post of the finding, a retrospective, and a January backlog |
+| Item | Where | Role in the new direction |
+| --- | --- | --- |
+| Atlas company profile | `company/atlas-profile.md` | The fixed company shared by all three operating models |
+| AI opportunity map (draft) | `company/ai-opportunity-map.md` | Source of the pilot workflow and of the dollar value of downtime |
+| Thesis context, prior art, evidence dataset | `private/enterprise-ai-thesis/` | Argument, positioning and supporting evidence |
 
-Dec 28 – 31 is buffer.
+## Proposed pilot (not yet approved)
 
-### The context experiment
+- One workflow: emergency procurement after an equipment failure.
+- About 20 scenarios, with correct answers computed by rule and scored in dollars as well as right or wrong.
+- Three model tiers.
+- Conditions: the digitally mature baseline, the machine-operable variant, and the baseline plus one harness layer at a time.
+- Hypotheses written down before the first run.
 
-Same model, same scenarios, four levels of context:
+Headline question: does the advantage from the organisation shrink or grow as models improve?
 
-- A: company documents only
-- B: A plus who is asking (role, authority, budget)
-- C: B plus how the workflow actually runs
-- D: C plus past decisions and what is happening right now
+## After the pilot
 
-Scenarios include cases where extra context is stale, irrelevant, or should not change the answer. Measured: decision accuracy, policy compliance, cost and latency.
-
-## 2027
-
-Weekly cadence of one question, one build, one number, one takeaway, all against Atlas. The backlog of 52 tool ideas and the 96-process catalog in `private/PROJECT_GENESIS.md` are sources of ideas, not commitments. January's plan is set in week 4.
+Decided from the pilot's result: scale to the three workflows and five business events in the thesis context, or revise the design. The planned sprint for the manuscript runs 7 December to 3 January.

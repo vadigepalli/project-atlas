@@ -1,0 +1,3190 @@
+[
+ {
+  "company": "Walmart",
+  "industry": "Retail",
+  "initiative": "My Assistant (gen-AI assistant for corporate associates)",
+  "announced": "2023-08",
+  "what_was_built": "Internal gen-AI assistant inside the Me@Campus employee app, given to roughly 50,000 US non-store associates. It combined Walmart corporate data with third-party LLMs; Walmart declined to name the model vendor. In January 2024 Walmart said it would extend it to 11 countries.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "In 2025 Walmart announced it was consolidating its AI tools into four 'super agents', one of them an associate agent meant to bring schedules, sales data, benefits and workforce insights into one entry point. UNVERIFIED: no source found states by name whether My Assistant was folded into the associate agent, kept alongside it, or retired; the classification rests on the consolidation announcement.",
+  "change_driver": "organisational",
+  "reported_results": "Reported 2025: 900,000 associates asking about 3 million questions per week of Walmart's conversational AI tool (not confirmed to be My Assistant specifically). Jan 2024: plan to add 25,000 international associates.",
+  "sources": [
+   {
+    "url": "https://axios.com/2023/08/30/walmart-generative-ai-app",
+    "publisher": "Axios",
+    "date": "2023-08-30",
+    "supports": "Launch to ~50,000 non-store employees; third-party LLMs, vendor undisclosed."
+   },
+   {
+    "url": "https://corporate.walmart.com/news/2024/01/09/walmarts-expanding-one-of-a-kind-associate-genai-tool-to-11-countries-in-2024",
+    "publisher": "Walmart (corporate newsroom)",
+    "date": "2024-01-09",
+    "supports": "Expansion to 11 countries; 25,000 more associates projected."
+   },
+   {
+    "url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/all-in-on-agents.html",
+    "publisher": "Walmart Global Tech blog",
+    "date": "2025 (exact date not confirmed)",
+    "supports": "Four super agents; associate agent to 'bring everything into one place'."
+   },
+   {
+    "url": "https://www.retaildive.com/news/walmart-artificial-intelligence-ai-super-agents-retail-associates/753996/",
+    "publisher": "Retail Dive",
+    "date": "2025-07 (est.)",
+    "supports": "900,000 associates / 3 million questions per week; move to consolidate AI capabilities."
+   },
+   {
+    "url": "https://corporate.walmart.com/news/2025/06/24/walmart-unveils-new-ai-powered-tools-to-empower-1-5-million-associates/",
+    "publisher": "Walmart (corporate newsroom)",
+    "date": "2025-06-24",
+    "supports": "New AI tools for 1.5 million associates (title only seen in results)."
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "Launch well sourced; the fate of My Assistant by name after the 2025 super-agent consolidation is not confirmed, and the change driver is inferred. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Walmart",
+  "industry": "Retail",
+  "initiative": "Wallaby retail-specific LLMs and the customer shopping assistant (became Sparky)",
+  "announced": "2024-10 (estimate; announcement date not confirmed in sources seen)",
+  "what_was_built": "Wallaby was described as a family of retail-specific LLMs trained on decades of Walmart data, in internal testing with associates, with customer experiences planned by end of 2025. The customer-facing result was Sparky, a gen-AI shopping assistant in the Walmart app unveiled in June 2025 and described as trained with retail-specific LLMs.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Sparky became the customer 'super agent' and Walmart reports wide use, with expansion beyond the US being prepared. UNVERIFIED: nothing found says whether Wallaby models still power it in 2026; one outlet says Walmart has not disclosed Sparky's underlying model.",
+  "change_driver": "not_applicable",
+  "reported_results": "About half of Walmart app users have interacted with Sparky; average order value about 35% higher for Sparky users than non-users (company figures as reported by Retail Dive, 2026; exact period not confirmed).",
+  "sources": [
+   {
+    "url": "https://digiday.com/media/ai-briefing-why-walmart-is-developing-its-own-retail-specific-ai-models",
+    "publisher": "Digiday",
+    "date": null,
+    "supports": "Wallaby described as retail-specific LLMs trained on Walmart data."
+   },
+   {
+    "url": "https://www.retaildive.com/news/walmart-launches-generative-ai-assistant-sparky/750300/?sub4=FirstGlance",
+    "publisher": "Retail Dive",
+    "date": "2025-06 (est.)",
+    "supports": "Sparky launch as gen-AI shopping assistant."
+   },
+   {
+    "url": "https://www.retaildive.com/news/walmart-sees-speed-convenience-boosting-trust-ai-agent/813111/",
+    "publisher": "Retail Dive",
+    "date": "2026 (exact date not confirmed)",
+    "supports": "Half of app users have used Sparky; ~35% higher average order value."
+   },
+   {
+    "url": "https://www.eweek.com/news/walmart-ai-chatbot-sparky-boosts-sales/",
+    "publisher": "eWeek",
+    "date": null,
+    "supports": "Walmart has not disclosed which LLM underpins Sparky."
+   },
+   {
+    "url": "https://diginomica.com/sparks-fly-walmarts-ai-shopping-assistant-gets-ready-go-global.md",
+    "publisher": "Diginomica",
+    "date": "2026 (exact date not confirmed)",
+    "supports": "Sparky being prepared for international expansion."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Sparky scale is company-reported via trade press; the Wallaby-to-Sparky model link and Wallaby announcement date are unverified. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Target",
+  "industry": "Retail",
+  "initiative": "Store Companion (gen-AI chatbot for store team members)",
+  "announced": "2024-06",
+  "what_was_built": "Gen-AI chatbot app on store handhelds that answers process questions and coaches new or seasonal staff. Built in-house in about six months from store FAQs and process documents; piloted in about 400 stores, then rolled to nearly 2,000 by August 2024. Underlying model vendor not stated in sources seen.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "running_as_built",
+  "what_changed": "No rebuild or replacement reported. A 2026 interview summary has Target's chief information and product officer still gathering associate input to improve Store Companion; Target's October 2025 tech article describes broader gen-AI and agent use but mentions Store Companion only indirectly.",
+  "change_driver": "not_applicable",
+  "reported_results": "Used more than 50,000 times by team members since rollout (reported shortly after the 2024 chainwide rollout; exact date not confirmed). No later usage figure found.",
+  "sources": [
+   {
+    "url": "https://corporate.target.com/press/release/2024/06/target-to-roll-out-transformative-genai-technology-to-its-store-team-members-chainwide",
+    "publisher": "Target (press release)",
+    "date": "2024-06-20",
+    "supports": "Chatbot 'can answer on-the-job process questions, coach new team members'; 400-store pilot, chainwide by August."
+   },
+   {
+    "url": "https://www.retaildive.com/news/target-AI-boost-worker-efficiency/725099/",
+    "publisher": "Retail Dive",
+    "date": "2024-08 (est.)",
+    "supports": "Rollout complete; 50,000+ uses; Fiddelke says tool will be refined."
+   },
+   {
+    "url": "https://corporate.target.com/news-features/article/2025/10/technology-powering-growth",
+    "publisher": "Target (corporate article)",
+    "date": "2025-10",
+    "supports": "Team members using GenAI in daily workflows; AI agents in merchandising, inventory, marketing."
+   },
+   {
+    "url": "https://finance.yahoo.com/news/ai-reshaping-americans-shop-target-171035508.html",
+    "publisher": "Yahoo Finance",
+    "date": "2026 (exact date not confirmed)",
+    "supports": "Tech chief continues gathering associate input to improve Store Companion."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Launch from primary release; 2026 'still running' rests on one secondary interview summary with an unconfirmed date. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "JPMorgan Chase",
+  "industry": "Banking",
+  "initiative": "LLM Suite (internal gen-AI platform)",
+  "announced": "2024-07 (internal rollout reported; ~60,000 employees at that point)",
+  "what_was_built": "In-house, model-agnostic portal giving employees access to third-party LLMs with the bank's own controls; reported to use OpenAI and Anthropic models. Custom platform around bought models rather than a proprietary model.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "governance_and_controls",
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Access widened from about 60,000 employees in 2024 to more than 200,000 by 2025, with about 150,000 weekly users reported in February 2026. No vendor change or rebuild reported; the multi-model design remains.",
+  "change_driver": "not_applicable",
+  "reported_results": "Feb 2026 company update: about 150,000 employees use LLM Suite weekly and self-estimate about four hours saved; Dimon said those hours are not in an NPV and not seen as reduced headcount. About $600 million in efficiencies cited by Zacks (attribution not verified).",
+  "sources": [
+   {
+    "url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045",
+    "publisher": "NBC News / CNBC",
+    "date": "2024-08",
+    "supports": "Rollout of an OpenAI-powered assistant to employees."
+   },
+   {
+    "url": "https://fortune.com/2024/07/26/jpmorgan-chatbot-research-analyst-llm-suite-openai-chatgpt-asset-wealth-managemnet-jamie-dimon/",
+    "publisher": "Fortune",
+    "date": "2024-07-26",
+    "supports": "LLM Suite introduced in asset and wealth management."
+   },
+   {
+    "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-chairman-ceo-transcript.pdf",
+    "publisher": "JPMorgan Chase (company update transcript)",
+    "date": "2026-02-23",
+    "supports": "150,000 weekly users; four hours self-reported, not counted in NPV or headcount."
+   },
+   {
+    "url": "https://www.zacks.com/stock/news/3001953/jpmorgan-tops-ai-rankings-again-can-its-spending-boost-returns",
+    "publisher": "Zacks",
+    "date": "2026",
+    "supports": "Repeats 150,000 / four hours; ~$600M efficiencies."
+   },
+   {
+    "url": "https://www.americanbanker.com/news/how-jpmorganchase-democratized-employee-access-to-gen-ai",
+    "publisher": "American Banker",
+    "date": null,
+    "supports": "Platform described as model agnostic; access above 200,000 by 2025."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Figures are from the bank's own transcript as summarised by search; transcript PDF not opened. An 'updated every eight weeks' claim could not be confirmed. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "JPMorgan Chase",
+  "industry": "Banking",
+  "initiative": "IndexGPT (thematic investment baskets built with GPT-4)",
+  "announced": "2024-05 (trademark filed 2023-05)",
+  "what_was_built": "A range of thematic index baskets for institutional clients within JPMorgan's Quest framework. GPT-4 generates keywords for a theme, which feed a separate NLP model that scans news to find relevant companies. Described as the firm's first client-facing LLM offering.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "No public follow-up found for 2025 or 2026 in two searches; all coverage dates from the 2023 trademark filing and the May 2024 launch. A JPMorgan product page for IndexGPT appeared in results but could not be opened, so whether it is current is unknown.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.bloomberg.com/news/articles/2024-05-03/jpmorgan-unveils-indexgpt-in-next-wall-street-bid-to-tap-ai-boom",
+    "publisher": "Bloomberg",
+    "date": "2024-05-03",
+    "supports": "IndexGPT is thematic baskets 'created with the help of OpenAI's GPT-4 model'."
+   },
+   {
+    "url": "https://www.cnbc.com/2023/05/25/jpmorgan-develops-ai-investment-advisor.html",
+    "publisher": "CNBC",
+    "date": "2023-05-25",
+    "supports": "Trademark filing for IndexGPT."
+   },
+   {
+    "url": "https://jpmorgan.com/insights/markets/indices/indexgpt",
+    "publisher": "J.P. Morgan (product page)",
+    "date": null,
+    "supports": "Deployed within Quest framework; first client-facing LLM offering (page not opened; date unknown)."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Absence of follow-up is based on search only; the product may still be offered without publicity. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Morgan Stanley",
+  "industry": "Banking / wealth management",
+  "initiative": "AI @ Morgan Stanley Assistant and Debrief",
+  "announced": "2023-09 (Assistant); 2024-06 (Debrief)",
+  "what_was_built": "Assistant is an OpenAI-powered internal chatbot giving advisors retrieval over about 100,000 research reports and documents; Debrief generates client-meeting notes and action items with client consent and integrates with Outlook, Zoom and Salesforce. Built with OpenAI, with an evaluation framework applied to each use case before deployment.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "evals_and_testing",
+   "governance_and_controls",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Adoption reported above 98% of advisor teams; in July 2025 the tools were extended from advisors to other wealth employees. In 2026 trade press reports advisors have built nearly 50,000 agents with mixed results, and that the firm is opening a wealth channel to outside AI agents. No vendor switch reported.",
+  "change_driver": "not_applicable",
+  "reported_results": "Over 98% of advisor teams actively use the Assistant (OpenAI case study, undated; repeated by Zacks in 2026). Debrief available to about 15,000 advisors (Celent). Nearly 50,000 advisor-built agents, 'mixed results' (Financial Planning, 2026).",
+  "sources": [
+   {
+    "url": "https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch",
+    "publisher": "Morgan Stanley (press release)",
+    "date": "2024-06",
+    "supports": "Debrief launch; notes generated with client consent."
+   },
+   {
+    "url": "https://openai.com/index/morgan-stanley/",
+    "publisher": "OpenAI (customer story)",
+    "date": null,
+    "supports": "'over 98% of advisor teams actively use' the Assistant; eval framework."
+   },
+   {
+    "url": "https://fortune.com/2023/09/20/morgan-stanley-ai-assistant-answer-investing-personal-finance-queries/",
+    "publisher": "Fortune",
+    "date": "2023-09-20",
+    "supports": "Assistant launch; ~100,000 documents."
+   },
+   {
+    "url": "https://www.investmentnews.com/fintech/morgan-stanley-rolls-out-ai-tools-throughout-its-wealth-management-division/261418",
+    "publisher": "InvestmentNews",
+    "date": "2025-07",
+    "supports": "Tools extended to other wealth employees."
+   },
+   {
+    "url": "https://www.financial-planning.com/news/why-morgan-stanley-is-turning-advisors-loose-to-build-their-own-ai-agents",
+    "publisher": "Financial Planning",
+    "date": "2026 (exact date not confirmed)",
+    "supports": "Advisors have 'curated' nearly 50,000 agents; mixed results."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Adoption figure is vendor/company-sourced and undated; the GPT-4 and Whisper detail for Debrief was only seen in a non-English version of the OpenAI page. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Goldman Sachs",
+  "industry": "Banking",
+  "initiative": "GS AI Assistant",
+  "announced": "2024 (developers); 2025-01 (about 10,000 employees)",
+  "what_was_built": "Proprietary internal assistant that fronts several third-party LLMs (reported: OpenAI GPT-4o, Google Gemini, Anthropic Claude) for summarising, drafting and data analysis, with role-specific versions for developers, bankers, research and wealth staff. Custom platform around bought models.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "governance_and_controls",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Rolled out firmwide in June 2025 after a pilot with about 10,000 employees; use is optional. Since then Goldman's public AI news has moved to agents: Cognition's Devin in engineering, Claude-based agents for trade accounting and onboarding (Feb 2026), and the OneGS 3.0 operating-model programme.",
+  "change_driver": "not_applicable",
+  "reported_results": "Pilot of about 10,000 employees before June 2025 firmwide launch. No 2026 usage percentage found; in May 2026 the CIO said he tracks team delivery speed rather than per-employee usage.",
+  "sources": [
+   {
+    "url": "https://www.nbcnews.com/business/business-news/goldman-sachs-launches-ai-assistant-employees-artificial-intelligence-rcna188643",
+    "publisher": "NBC News / CNBC",
+    "date": "2025-01",
+    "supports": "Assistant released to about 10,000 employees."
+   },
+   {
+    "url": "https://fortune.com/2025/06/24/goldman-sachs-internal-ai-assistant/",
+    "publisher": "Fortune",
+    "date": "2025-06-24",
+    "supports": "Firmwide launch; multi-model design."
+   },
+   {
+    "url": "https://www.americanbanker.com/news/goldman-equips-ai-agents-do-trade-accounting-onboarding",
+    "publisher": "American Banker",
+    "date": "2026-02 (est.)",
+    "supports": "Claude-based agents for trade accounting and onboarding."
+   },
+   {
+    "url": "https://fortune.com/2026/05/08/goldman-sachs-cio-marco-argenti-tech-ai-future-of-work-employees/",
+    "publisher": "Fortune",
+    "date": "2026-05-08",
+    "supports": "CIO on measuring AI use and employee scepticism."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Rollout is well corroborated; there is no published 2026 adoption number, so 'scaled' reflects availability, not measured use. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Wells Fargo",
+  "industry": "Banking",
+  "initiative": "Fargo (customer virtual assistant in the mobile app)",
+  "announced": "2022-10 (launched early 2023)",
+  "what_was_built": "Customer-facing assistant built on Google Cloud's Dialogflow conversational platform. A 2025 report says an LLM (Gemini Flash 2.0) is called to extract intent and entities while no sensitive data reaches the model.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "governance_and_controls",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Usage grew from 21.3 million interactions in 2023 to 245.4 million in 2024 and past 1 billion cumulative by March 2026. The move from Dialogflow intent handling to Gemini Flash for intent extraction is reported by one outlet only and is UNVERIFIED against a Wells Fargo or Google statement.",
+  "change_driver": "not_applicable",
+  "reported_results": "More than 1 billion cumulative interactions; over 3 million Spanish-speaking customers and 160 million Spanish interactions (Wells Fargo release, 2026-03-26). 245.4 million interactions in 2024 vs 21.3 million in 2023 (VentureBeat).",
+  "sources": [
+   {
+    "url": "https://www.businesswire.com/news/home/20221024005103/en/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI",
+    "publisher": "Wells Fargo / Business Wire",
+    "date": "2022-10-24",
+    "supports": "Fargo to be built on Google Dialogflow."
+   },
+   {
+    "url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm",
+    "publisher": "VentureBeat",
+    "date": "2025",
+    "supports": "245.4M interactions in 2024; Gemini Flash 2.0 for intent; no PII to the LLM."
+   },
+   {
+    "url": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx",
+    "publisher": "Wells Fargo (newsroom)",
+    "date": "2026-03-26",
+    "supports": "Fargo 'has now supported customers through more than 1 billion interactions'."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Usage numbers are primary; note Fargo predates the 2023-24 window (announced 2022) and is only partly generative. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Commonwealth Bank of Australia",
+  "industry": "Banking",
+  "initiative": "Gen-AI customer chatbot and inbound-call voice bot",
+  "announced": "2024-11 (gen-AI messaging chatbot); 2025-06 (voice bot)",
+  "what_was_built": "CBA migrated nearly 700 chatbot topics into Microsoft Copilot Studio and launched a gen-AI banking chatbot in November 2024. In June 2025 it put an AI voice bot on its inbound enquiries line to identify callers' issues and route them.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "process_or_org_redesign",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "In July 2025 CBA said the voice bot had cut calls by 2,000 a week and moved to cut 45 roles; in August 2025 it reversed that after the union disputed the figures, apologised and said its assessment should have been more thorough. The technology itself continued: in 2026 a Microsoft-built platform was reported handling over two million conversations a month and replacing legacy systems.",
+  "change_driver": "organisational",
+  "reported_results": "Claimed 2,000 fewer calls per week (July 2025; disputed by the Finance Sector Union, which said volumes were rising). More than two million conversations per month across voice and messaging (Microsoft case study, 2026).",
+  "sources": [
+   {
+    "url": "https://www.itnews.com.au/news/cba-ai-voice-bot-deployment-linked-to-review-of-45-roles-619088",
+    "publisher": "iTnews",
+    "date": "2025-07 (est.)",
+    "supports": "Voice bot deployment linked to review of 45 roles."
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2025-08-21/commonwealth-bank-reverses-job-cuts-decision-over-ai-chatbots",
+    "publisher": "Bloomberg",
+    "date": "2025-08-21",
+    "supports": "Bank reversed the 45 job cuts after union pressure."
+   },
+   {
+    "url": "https://www.itnews.com.au/news/cba-to-keep-roles-it-had-reviewed-after-installing-ai-bot-619751",
+    "publisher": "iTnews",
+    "date": "2025-08-22",
+    "supports": "CBA keeps the roles and acknowledges its assessment fell short."
+   },
+   {
+    "url": "https://news.microsoft.com/source/asia/features/how-commonwealth-bank-and-microsoft-are-reimagining-the-future-of-customer-service",
+    "publisher": "Microsoft (Source Asia)",
+    "date": "2026",
+    "supports": "Nov 2024 gen-AI chatbot on Copilot Studio; 2M+ conversations a month."
+   },
+   {
+    "url": "https://itbrief.com.au/story/commbank-rolls-out-microsoft-built-customer-service-ai",
+    "publisher": "IT Brief Australia",
+    "date": "2026-07 (est.)",
+    "supports": "Microsoft-built customer service platform rolled out; legacy chatbot phased out."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The reversal is widely corroborated; status reflects the technology continuing, while the workforce decision tied to it was reversed. Whether the bot underperformed or the bank misjudged demand is not established. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Moderna",
+  "industry": "Pharma / biotech",
+  "initiative": "mChat, then ChatGPT Enterprise and custom GPTs",
+  "announced": "2023 (mChat, early 2023); 2024-04 (ChatGPT Enterprise case study, estimate)",
+  "what_was_built": "mChat was an internal chatbot Moderna built on OpenAI's API in early 2023, reaching more than 80% of employees. Moderna then deployed OpenAI's off-the-shelf ChatGPT Enterprise company-wide, with employees building custom GPTs such as Dose ID and a contract summariser.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Moderna tested its custom mChat, Copilot and ChatGPT Enterprise side by side and moved to ChatGPT Enterprise, which staff preferred. GPT count grew from about 750 to more than 3,000 by mid-2025, when Moderna also merged HR and IT under one chief people and digital technology officer. No 2026 update found.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": "750+ GPTs within two months of adoption; 40% of weekly active users created GPTs; 120 conversations per user per week (OpenAI case study, undated, likely 2024). More than 3,000 GPTs (May-June 2025).",
+  "sources": [
+   {
+    "url": "https://openai.com/index/moderna",
+    "publisher": "OpenAI (customer story)",
+    "date": null,
+    "supports": "mChat built on OpenAI API; ChatGPT Enterprise 'by far the company-favorite solution'; 750 GPTs."
+   },
+   {
+    "url": "https://www.unleash.ai/artificial-intelligence/why-moderna-merged-hr-and-it-to-better-architect-the-flow-of-work/",
+    "publisher": "UNLEASH",
+    "date": "2025-06-27",
+    "supports": "HR and IT merged; more than 3,000 custom GPTs."
+   },
+   {
+    "url": "https://dataconomy.com/2025/05/13/moderna-leverages-openai-to-transform-hr-and-tech-operations/",
+    "publisher": "Dataconomy (summarising WSJ)",
+    "date": "2025-05-13",
+    "supports": "Over 3,000 GPTs; HR/tech merger."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Custom-to-bought switch is from a vendor case study; latest evidence is mid-2025, nothing found for 2026. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Procter & Gamble",
+  "industry": "Consumer goods",
+  "initiative": "chatPG (internal gen-AI assistant)",
+  "announced": "2023 (reported mid-2023)",
+  "what_was_built": "Internal gen-AI tool built on OpenAI models, designed so P&G could switch between models rather than lock into one platform. Employees must pass governance training before use. Sister tools ImagePG, AskPG and InsightsPG are reported by a third party.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "governance_and_controls",
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "User base grew past 30,000 by January 2025 per P&G's own blog. No dated 2026 primary evidence specific to chatPG was found; 2026 material is CIO remarks on embedding AI and a third-party index citing 20,000+ employees trained.",
+  "change_driver": "not_applicable",
+  "reported_results": "Over 30,000 chatPG users (P&G blog, January 2025). Harvard/P&G experiment with 776 employees: teams with gen AI about 12% faster (2024).",
+  "sources": [
+   {
+    "url": "https://www.ciodive.com/news/procter-gamble-PG-chatgp-AI-openAI/697067/",
+    "publisher": "CIO Dive",
+    "date": "2023",
+    "supports": "chatPG built on OpenAI; governance training required."
+   },
+   {
+    "url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business",
+    "publisher": "Consumer Goods Technology",
+    "date": "2023",
+    "supports": "P&G avoided locking into a single gen-AI platform."
+   },
+   {
+    "url": "https://us.pg.com/blogs/how-ai-supplements-teamwork-and-innovation/",
+    "publisher": "P&G (blog)",
+    "date": "2025-01",
+    "supports": "Adoption 'has grown to over 30,000 users to date'."
+   },
+   {
+    "url": "https://us.pg.com/blogs/seth-cohen-humanx-accelerating-ai-adoption/",
+    "publisher": "P&G (blog)",
+    "date": "2026",
+    "supports": "CIO remarks on AI adoption; no new usage numbers."
+   },
+   {
+    "url": "https://www.leadwithai.co/ai-strategy/procter-and-gamble",
+    "publisher": "Lead with AI (third-party index)",
+    "date": "2026-11",
+    "supports": "20,000+ trained via Formula AI; lists ChatPG with sister tools."
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "Last hard number is January 2025; 2026 status of chatPG specifically is not confirmed by a primary source. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Coca-Cola",
+  "industry": "Consumer goods / beverages",
+  "initiative": "Create Real Magic gen-AI platform and gen-AI holiday advertising",
+  "announced": "2023-03",
+  "what_was_built": "Create Real Magic was a consumer creative platform built for Coca-Cola by OpenAI and Bain, combining GPT-4 and DALL-E. It was reused for a 2023 holiday card generator, and Coca-Cola then made gen-AI versions of its 'Holidays Are Coming' ad in 2024 and 2025 with outside AI studios.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "Scope of this status: the gen-AI holiday advertising only. After AI-made holiday ads in 2024 and 2025 drew public backlash, the 2026 holiday campaign was reported as made without generative AI. Coca-Cola gave no direct reason in sources seen, and nothing found says the Create Real Magic platform or other AI marketing work has ended.",
+  "change_driver": "unknown",
+  "reported_results": "About 120,000 submissions to the March 2023 contest (one report). 2025 AI ad scored 5.9 stars in System1 testing; Marketing Dive says the AI ads exceeded internal benchmarks but proved divisive.",
+  "sources": [
+   {
+    "url": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform",
+    "publisher": "The Coca-Cola Company (media centre)",
+    "date": "2023-03",
+    "supports": "Platform built by OpenAI and Bain using GPT-4 and DALL-E."
+   },
+   {
+    "url": "https://www.marketingdive.com/news/why-coca-cola-keeps-pushing-limits-generative-ai-despite-backlash/804739/",
+    "publisher": "Marketing Dive",
+    "date": "2025-11 (est.)",
+    "supports": "Coca-Cola continued AI holiday ads in 2025 despite backlash."
+   },
+   {
+    "url": "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/",
+    "publisher": "Adweek",
+    "date": "2026-11 (est.)",
+    "supports": "2026 holiday ad made without AI."
+   },
+   {
+    "url": "https://marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215",
+    "publisher": "Marketing Dive",
+    "date": "2026-11 (est.)",
+    "supports": "New spots 'pivot away from using generative artificial intelligence'."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The 2026 pivot is reported by two trade outlets; the reason is inferred by press, not stated by the company, and coverage differs on the campaign's name. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "McDonald's",
+  "industry": "Restaurants (QSR)",
+  "initiative": "Automated Order Taker: drive-thru voice ordering with IBM",
+  "announced": "2021-10 (IBM partnership; pilot ran through 2024)",
+  "what_was_built": "AI voice ordering at the drive-thru, developed with IBM after McDonald's sold its McD Tech Labs unit to IBM, tested at roughly 100 US restaurants. Vendor-built speech and ordering system integrated with restaurant ordering.",
+  "layers": [
+   "tool_and_system_integration",
+   "vendor_product_adoption",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "McDonald's ended the IBM test in June-July 2024 and said it would decide on a future voice-ordering solution by year end; press cited accuracy in the low-80% range against a 95% target (a 2022 analyst figure, not a McDonald's statement). In June 2026 it began a new five-restaurant pilot of 'Archy', part of its ArchIQ platform built with Google Cloud, with rollout described as starting 2027.",
+  "change_driver": "quality_or_safety_failure",
+  "reported_results": "IBM test: about 100 restaurants; accuracy reported in low-80% range (BTIG, 2022). 2026 Google pilot: five US locations; 'over 90% accurate' is a reported company claim, and a franchisee claim of over 1 million transactions traces only to an X account (unverified).",
+  "sources": [
+   {
+    "url": "https://www.nrn.com/quick-service/mcdonald-s-is-ending-its-ai-drive-thru-test-with-ibm",
+    "publisher": "Nation's Restaurant News",
+    "date": "2024-06",
+    "supports": "IBM test ending; shut off no later than July 26."
+   },
+   {
+    "url": "https://www.nbcnews.com/business/business-news/mcdonalds-end-ai-drive-test-ibm-rcna157603",
+    "publisher": "NBC News / CNBC",
+    "date": "2024-06-17",
+    "supports": "Test ends; decision on future voice ordering by end of year."
+   },
+   {
+    "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcd-google-cloud-announce-partnership.html",
+    "publisher": "McDonald's (corporate)",
+    "date": "2023-12-06",
+    "supports": "Multi-year Google Cloud partnership for restaurant edge and gen AI."
+   },
+   {
+    "url": "https://www.restaurantbusinessonline.com/financing/mcdonalds-gives-drive-thru-voice-ai-another-shot",
+    "publisher": "Restaurant Business",
+    "date": "2026-06",
+    "supports": "McDonald's returns to drive-thru voice AI."
+   },
+   {
+    "url": "https://www.washingtontimes.com/news/2026/jun/5/mcdonalds-test-ai-drive-thru-system-five-locations/",
+    "publisher": "Washington Times",
+    "date": "2026-06-05",
+    "supports": "ArchIQ drive-thru test at five locations."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Ending and restart are widely corroborated, but this pilot predates 2023 and was not LLM-era gen AI; McDonald's never publicly gave accuracy as the reason, so the driver is press-reported. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Wendy's",
+  "industry": "Restaurants (QSR)",
+  "initiative": "FreshAI (gen-AI drive-thru ordering with Google Cloud)",
+  "announced": "2023-05",
+  "what_was_built": "Voice ordering at the drive-thru powered by Google Cloud's large language models, started in one Columbus, Ohio restaurant in 2023. Vendor model with Wendy's menu and ordering integration; a Spanish-language version was piloted at 28 restaurants.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Grew from one restaurant (2023) to 36 company restaurants (Oct 2024) to over 160 (early 2025), with a stated target of 500+ by end of 2025. UNVERIFIED for 2026: no primary store count found; low-quality secondary sources say the Feb 2026 call cited 'continued rollout' with no number and that later 2026 calls did not mention it, and one regional article says the pilot was opened to franchisees.",
+  "change_driver": "not_applicable",
+  "reported_results": "36 company restaurants (Oct 2024); 160+ restaurants (early 2025); target of 500+ by end of 2025 (CEO, earnings call). No verified 2026 count.",
+  "sources": [
+   {
+    "url": "https://www.wendys.com/blog/wendysr-square-deal-blog/transforming-ordering-experience-wendys-freshai-update",
+    "publisher": "Wendy's (blog)",
+    "date": null,
+    "supports": "FreshAI update from the company (page not opened)."
+   },
+   {
+    "url": "https://fortune.com/2024/10/15/wendy-google-ai-drive-thru-expansion",
+    "publisher": "Fortune",
+    "date": "2024-10-15",
+    "supports": "Expanded from one to 36 company-operated restaurants."
+   },
+   {
+    "url": "https://www.restaurantdive.com/news/wendys-deploy-digital-menu-boards-drive-thru-ai-500-restaurants-2025/746977/",
+    "publisher": "Restaurant Dive",
+    "date": "2025",
+    "supports": "160+ restaurants; target of 500+ by end of 2025."
+   },
+   {
+    "url": "https://columbusregion.com/content-hub-article/columbus-is-where-fast-foods-future-is-already-on-the-menu/",
+    "publisher": "Columbus Region (economic development site)",
+    "date": "2026-05",
+    "supports": "Pilot opened to franchisees nationally (single source)."
+   },
+   {
+    "url": "https://tabletransfers.com/blog/posts/inside-wendys-freshai-year-two-the-first-brand-to-stick-with-drive-thru-voice/",
+    "publisher": "TableTransfers (blog; low reliability)",
+    "date": "2026",
+    "supports": "Feb 2026 call cited continued rollout without a count."
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "Growth through 2025 is solid; whether the 500+ target was met and the 2026 state are unverified, and Wendy's had a CEO change in the period. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Yum Brands / Taco Bell",
+  "industry": "Restaurants (QSR)",
+  "initiative": "Drive-thru Voice AI",
+  "announced": "2023 (rollout began); 2024-07 (expansion to hundreds of US stores announced)",
+  "what_was_built": "AI voice ordering at Taco Bell drive-thrus, using vendor Omilia (partner since 2023) alongside Yum's in-house Byte by Yum platform. In March 2025 Yum also announced an Nvidia partnership for drive-thru voice AI.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "After reaching about 500 restaurants, Taco Bell slowed deployment in August 2025 to rethink where voice AI should be used, following complaints and trolling such as an 18,000-cup water order. It then resumed: 890+ US restaurants in 38 states by July 2026, with 1,500 targeted by end of 2026.",
+  "change_driver": "not_applicable",
+  "reported_results": "890+ US restaurants in 38 states (July 2026). Company-stated: about 6% gain in drive-thru satisfaction, about 1.5% sales lift, better team retention (2026, not independently audited). Target of 1,500 by end of 2026.",
+  "sources": [
+   {
+    "url": "https://www.bloomberg.com/news/articles/2024-07-31/taco-bell-yum-to-expand-ai-drive-thru-to-hundreds-of-us-restaurants",
+    "publisher": "Bloomberg",
+    "date": "2024-07-31",
+    "supports": "Expansion to hundreds of US restaurants."
+   },
+   {
+    "url": "https://www.restaurantdive.com/news/taco-bell-omilia-drive-thru-ai-deployment/824564/",
+    "publisher": "Restaurant Dive",
+    "date": "2026-07 (est.)",
+    "supports": "August 2025 slowdown and rethink; Nvidia partnership; recommitment."
+   },
+   {
+    "url": "https://www.nrn.com/quick-service/taco-bell-s-drive-thru-voice-ai-expands-to-nearly-900-restaurants",
+    "publisher": "Nation's Restaurant News",
+    "date": "2026-07",
+    "supports": "890+ stores in 38 states; Omilia one of several Byte by Yum partners."
+   },
+   {
+    "url": "https://www.restaurantbusinessonline.com/technology/taco-bell-doubles-down-voice-ai",
+    "publisher": "Restaurant Business",
+    "date": "2026",
+    "supports": "Satisfaction, sales-lift and retention claims."
+   },
+   {
+    "url": "https://www.pymnts.com/?p=2978357",
+    "publisher": "PYMNTS",
+    "date": "2025",
+    "supports": "Taco Bell reconsidering which tasks voice AI should handle."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Store counts are company-sourced via trade press; sources are unclear on whether the ~500-store system slowed in 2025 was Omilia's or the Nvidia-based build. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Bloomberg",
+  "industry": "Financial data / media",
+  "initiative": "BloombergGPT (50-billion-parameter finance LLM)",
+  "announced": "2023-03",
+  "what_was_built": "A 50-billion-parameter LLM trained in-house on Bloomberg's financial data plus general text, presented in a research paper and press release. Bloomberg said it beat similarly sized open models on financial tasks.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "data_and_context_access",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "The model was never released or put into a product; secondary reports quote a Bloomberg product head in April 2026 saying it 'was a research model' not used in any product, and the CTO citing hallucination and safety questions. Bloomberg's shipped AI (Document Insights in 2025, ASKB agentic interface in 2026) is described as using a mix of commercial and open-weight models grounded in Bloomberg data. UNVERIFIED: the 2026 executive quote comes via low-quality secondary sites.",
+  "change_driver": "unknown",
+  "reported_results": "No usage figures. A 2023 academic study found ChatGPT and GPT-4 beat BloombergGPT on many, not all, financial text tasks.",
+  "sources": [
+   {
+    "url": "https://www.bloomberg.com/company/press/bloomberggpt-50-billion-parameter-llm",
+    "publisher": "Bloomberg (press release)",
+    "date": "2023-03-30",
+    "supports": "Launch of the 50-billion-parameter model."
+   },
+   {
+    "url": "https://arxiv.org/html/2305.05862v2",
+    "publisher": "arXiv (academic paper)",
+    "date": "2023",
+    "supports": "ChatGPT and GPT-4 outperform BloombergGPT on several financial tasks."
+   },
+   {
+    "url": "https://www.cio.com/podcast/1296626/cto-shawn-edwards-on-bloombergs-evolving-data-and-ai-approaches.html",
+    "publisher": "CIO.com (podcast)",
+    "date": null,
+    "supports": "CTO on the model not being released; hallucination and safety."
+   },
+   {
+    "url": "https://belitsoft.com/bloomberggpt",
+    "publisher": "Belitsoft (vendor blog; low reliability)",
+    "date": "2026",
+    "supports": "Quotes product head: research model 'not used at all in any of our products'."
+   },
+   {
+    "url": "https://www.marketsmedia.com/bloomberg-introduces-agentic-ai-to-the-terminal/",
+    "publisher": "Markets Media",
+    "date": "2026-02 (est.)",
+    "supports": "ASKB built on commercial and open-weight LLMs."
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "That BloombergGPT is not in products is consistent across sources, but the key statements were not seen on a Bloomberg page and the reason is not stated by the company. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Thomson Reuters",
+  "industry": "Professional information / legal",
+  "initiative": "CoCounsel (via $650M Casetext acquisition)",
+  "announced": "2023-06 (deal signed; closed 2023-08)",
+  "what_was_built": "Thomson Reuters bought Casetext, whose CoCounsel legal assistant was built on GPT-4 with early access from OpenAI, for document review, research memos, deposition prep and contract analysis. Bought rather than built, then integrated with Westlaw and Practical Law content.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "vendor_product_adoption",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "In 2026 Thomson Reuters rebuilt CoCounsel Legal on Anthropic's Claude Agent SDK (beta April, launch August 20), describing a shift to a system that plans, selects tools and retrieves content mid-workflow. It now describes a multi-model setup with Claude, GPT and Gemini plus proprietary technology, and added an MCP connection between Claude and CoCounsel Legal.",
+  "change_driver": "model_improvement",
+  "reported_results": "Casetext had 10,000+ law firm and legal department customers at acquisition (2023). 'One million professionals' using CoCounsel per a February 2026 Thomson Reuters release title.",
+  "sources": [
+   {
+    "url": "https://www.thomsonreuters.com/en/press-releases/2023/june/thomson-reuters-corporation-signs-definitive-agreement-to-acquire-casetext.html",
+    "publisher": "Thomson Reuters (press release)",
+    "date": "2023-06-26",
+    "supports": "$650M cash deal; CoCounsel 'powered by GPT-4'."
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/",
+    "publisher": "Thomson Reuters (innovation blog)",
+    "date": "2026",
+    "supports": "Rebuilt on Anthropic's Claude Agent SDK."
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-launches-next-generation-of-cocounsel-legal-the-ai-ecosystem-built-for-legal-professionals",
+    "publisher": "Thomson Reuters (press release)",
+    "date": "2026-08-20",
+    "supports": "Next-generation CoCounsel Legal launch; multi-model statement."
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en/press-releases/2026/may/thomson-reuters-and-anthropic-expand-partnership-to-connect-claude-with-cocounsel-legal",
+    "publisher": "Thomson Reuters (press release)",
+    "date": "2026-05-12",
+    "supports": "MCP integration connecting Claude with CoCounsel Legal."
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en/press-releases/2026/february/one-million-professionals-turn-to-cocounsel-as-thomson-reuters-scales-ai-for-regulated-industries",
+    "publisher": "Thomson Reuters (press release)",
+    "date": "2026-02",
+    "supports": "One million professionals using CoCounsel (title)."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "All primary press releases, but none opened; 'model_improvement' is my reading of the stated agent-era rationale, and a vendor-mix shift is equally visible. A product sold to customers, not an internal tool. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Mercedes-Benz",
+  "industry": "Automotive",
+  "initiative": "ChatGPT in the MBUX voice assistant",
+  "announced": "2023-06",
+  "what_was_built": "Optional US beta from 16 June 2023 adding ChatGPT, through Microsoft's Azure OpenAI Service, to the 'Hey Mercedes' voice assistant in over 900,000 MBUX vehicles. Vendor model integrated into the existing in-car assistant.",
+  "layers": [
+   "tool_and_system_integration",
+   "vendor_product_adoption",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The beta became a general feature and a new MBUX Virtual Assistant on the in-house MB.OS, first in the new CLA. In January 2025 Mercedes added Google Cloud's Gemini-based Automotive AI Agent for navigation and place search alongside ChatGPT and Bing for general knowledge, making the stack multi-vendor. UNVERIFIED: a fleet figure of about 3 million updated vehicles comes from single non-English press reports.",
+  "change_driver": "not_applicable",
+  "reported_results": "Over 900,000 US vehicles eligible for the 2023 beta. About 3 million vehicles updated with ChatGPT worldwide (single-source press reports, date unclear).",
+  "sources": [
+   {
+    "url": "https://group.mercedes-benz.com/innovation/digitalisation/connectivity/car-voice-control-with-chatgpt.html",
+    "publisher": "Mercedes-Benz Group",
+    "date": "2023-06",
+    "supports": "ChatGPT integrated 'through Azure OpenAI Service'; US beta."
+   },
+   {
+    "url": "https://techcrunch.com/2023/06/15/mercedes-is-adding-chatgpt-to-its-infotainment-system-for-some-reason",
+    "publisher": "TechCrunch",
+    "date": "2023-06-15",
+    "supports": "Beta announcement coverage."
+   },
+   {
+    "url": "https://group.mercedes-benz.com/innovations/product-innovation/technology/ai-powered-conversational-search.html",
+    "publisher": "Mercedes-Benz Group",
+    "date": "2025-01",
+    "supports": "Google Cloud Automotive AI Agent for MBUX Virtual Assistant."
+   },
+   {
+    "url": "https://insideevs.com/news/782831/mercedes-cla-ai-assistant-review/about:blank",
+    "publisher": "InsideEVs",
+    "date": "2026 (est.)",
+    "supports": "CLA assistant stacks ChatGPT-4o, Bing and Google's agent."
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Launch and Google addition are from Mercedes pages; the exact model names and fleet count in 2026 are from secondary coverage only. No page could be opened in this session (all fetches network-blocked); claims and quotes are as rendered in search-result summaries.",
+  "cohort": "brownfield"
+ },
+ {
+  "company": "Klarna",
+  "industry": "Fintech / payments",
+  "initiative": "OpenAI-powered customer service AI assistant, with associated headcount-reduction claims",
+  "announced": "2024-02",
+  "what_was_built": "A customer-service chat assistant built on OpenAI models, live globally for one month when announced. Klarna said it handled two-thirds of service chats and did the work of 700 full-time agents; customers could still choose a live agent.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "process_or_org_redesign",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The assistant kept running and its reported workload grew, but in May 2025 the CEO said AI-driven cost cutting in customer service had gone too far and Klarna began recruiting human agents again, positioning humans for complex and VIP cases. Cost had been, in his words, too dominant an evaluation factor and quality suffered. So the tool scaled while the humans-out staffing model was partly reversed.",
+  "change_driver": "quality_or_safety_failure",
+  "reported_results": "Feb 2024 (company): 2.3M conversations in first month, two-thirds of chats, equivalent of 700 FTE, est. $40M profit improvement in 2024. Secondary 2026 reports (company-claimed, unverified): equivalent of 850+ FTE by early 2026; ~80% of service chats in 2025. Q4 2025 release: revenue per employee $1.24M, headcount down 49% since 2022.",
+  "sources": [
+   {
+    "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+    "publisher": "Klarna (press release)",
+    "date": "2024-02-27",
+    "supports": "Original announcement: OpenAI-powered, 2.3M conversations, 700 FTE equivalent"
+   },
+   {
+    "url": "https://www.fastcompany.com/91039401/klarna-ai-employees-layoffs",
+    "publisher": "Fast Company",
+    "date": "2024",
+    "supports": "Two-thirds of chats, $40M profit estimate, live agents still available"
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service",
+    "publisher": "Bloomberg",
+    "date": "2025-05-08",
+    "supports": "CEO says cost-cutting in customer service went too far; rehiring humans"
+   },
+   {
+    "url": "https://techcrunch.com/2025/06/04/klarna-ceo-says-company-will-use-humans-to-offer-vip-customer-service",
+    "publisher": "TechCrunch",
+    "date": "2025-06-04",
+    "supports": "Humans for VIP service, AI for simple queries"
+   },
+   {
+    "url": "https://www.cmswire.com/contact-center/klarna-ceo-were-giving-ai-more-customer-service-work-not-less/",
+    "publisher": "CMSWire",
+    "date": "unknown",
+    "supports": "Klarna says AI is getting more service work, not less"
+   },
+   {
+    "url": "https://s205.q4cdn.com/644747736/files/doc_earnings/2025/q4/earnings-result/Q4-25-Klarna-Group-plc-Press-Release.pdf",
+    "publisher": "Klarna (Q4 2025 release)",
+    "date": "2026-02",
+    "supports": "Revenue per employee $1.24M; headcount down 49%"
+   },
+   {
+    "url": "https://thenextweb.com/news/klarna-q3-2026-results-revenue-1bn-us-fair-financing",
+    "publisher": "The Next Web",
+    "date": "2026-11",
+    "supports": "Q3 2026 results (no AI-assistant metrics surfaced)"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "2024 launch and 2025 partial reversal are well corroborated; 2026 assistant metrics come from secondary reports of company claims, and no Q3 2026 AI-specific disclosure was found. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Duolingo",
+  "industry": "Consumer edtech",
+  "initiative": "Duolingo Max (GPT-4 subscription tier: Roleplay, Explain My Answer, later Video Call); plus 2025 'AI-first' internal memo",
+  "announced": "2023-03",
+  "what_was_built": "A premium subscription tier above Super, launched March 2023 with GPT-4-powered features, later adding AI Video Call. In April 2025 the CEO also issued an 'AI-first' memo saying contractors would be phased out for work AI can do and headcount tied to automation limits.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Per Q3 2026 earnings coverage, Duolingo decided to sunset the Max tier: no new Max sales, existing individual Max subscribers moved to the Super family plan at the same price, and Video Call extended to all Super subscribers. Coverage attributes this to Video Call inference cost falling from about $0.30 per call to well under $0.01, mainly by moving to open-weight models. On the memo, the CEO said in August 2025 it lacked context and that no full-time employees had been laid off.",
+  "change_driver": "cost",
+  "reported_results": "Q3 2026: 13.1M paid subscribers (+14% YoY), 64.9M DAU (+29% YoY), revenue $309M. Video Call inference cost ~$0.30 -> <$0.01 per call (date of each figure not given in the snippets).",
+  "sources": [
+   {
+    "url": "https://www.ghacks.net/2023/03/21/duolingo-max-vs-super-gpt-4-powered-difference/",
+    "publisher": "gHacks",
+    "date": "2023-03-21",
+    "supports": "Max launched March 2023 as GPT-4-powered tier above Super"
+   },
+   {
+    "url": "https://www.theregister.com/2025/04/29/duolingo_ceo_ai_first_shift",
+    "publisher": "The Register",
+    "date": "2025-04-29",
+    "supports": "AI-first memo; contractors to be phased out"
+   },
+   {
+    "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees",
+    "publisher": "Fortune",
+    "date": "2025-08-18",
+    "supports": "CEO says memo lacked context; no full-time layoffs"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm",
+    "publisher": "Duolingo (Q3 2026 shareholder letter, SEC 8-K)",
+    "date": "2026-11",
+    "supports": "Primary document for Q3 2026; surfaced in search but not opened"
+   },
+   {
+    "url": "https://www.tradingkey.com/news/transcripts/262272439-",
+    "publisher": "TradingKey (Q3 2026 call transcript)",
+    "date": "2026-11",
+    "supports": "Max sunset; Video Call cost drop via open-weight models"
+   },
+   {
+    "url": "https://finviz.com/news/414652/duolingo-reports-third-quarter-2026-results",
+    "publisher": "Finviz (press release reprint)",
+    "date": "2026-11",
+    "supports": "Q3 2026 subscriber, DAU and revenue figures"
+   },
+   {
+    "url": "https://thenextweb.com/news/duolingo-engagement-over-monetization-ai-language",
+    "publisher": "The Next Web",
+    "date": "2026",
+    "supports": "Video Call going to all Super subscribers"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Max sunset and the open-weight cost explanation appear in several Q3 2026 secondary summaries, but one follow-up search failed to corroborate and the shareholder letter's exact wording is unverified. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Shopify",
+  "industry": "E-commerce software",
+  "initiative": "Sidekick merchant AI assistant; plus March 2025 internal AI-usage memo",
+  "announced": "2023-07 (best estimate; launch date not confirmed by any source found)",
+  "what_was_built": "An in-admin AI assistant for merchants built as a single agent with tools over store data. Shopify's 2025 engineering write-up describes just-in-time instructions in place of an ever-growing system prompt, multiple LLM judges for evaluation, and GRPO-based fine-tuning. Internally, a March 2025 CEO memo made AI use a baseline expectation and required teams to show AI could not do the work before requesting headcount.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "evals_and_testing",
+   "custom_or_finetuned_model",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Shopify's Winter '26 Edition says it shipped a new Sidekick architecture during 2025, and Sidekick gained the ability to build custom apps. The engineering post advises staying single-agent and avoiding multi-agent designs early; a later 2026 talk still described sub-agents as experimental. The reason for the new architecture is not stated in anything I could read.",
+  "change_driver": "unknown",
+  "reported_results": "Q1 2026: weekly active shops using Sidekick +385%; 12,000+ custom apps built with Sidekick in the quarter. Q2 2026: ~34M merchant conversations; daily active merchant usage 3.6x YoY. Q3 2026: Sidekick AI spend cited as pressure on subscription gross margin. Company said it shipped 300+ features in 2025 with flat headcount and that AI writes over half its code.",
+  "sources": [
+   {
+    "url": "https://shopify.engineering/building-production-ready-agentic-systems",
+    "publisher": "Shopify Engineering",
+    "date": "2025",
+    "supports": "Architecture lessons: JIT instructions, LLM judges, avoid early multi-agent"
+   },
+   {
+    "url": "https://icml.cc/Expo/Conferences/2025/talk%20panel/46781",
+    "publisher": "ICML 2025 Expo",
+    "date": "2025-07",
+    "supports": "Talk title confirms LLM-based evaluation and GRPO training"
+   },
+   {
+    "url": "https://www.shopify.com/news/winter-26-edition-renaissance",
+    "publisher": "Shopify",
+    "date": "2025-12",
+    "supports": "New Sidekick architecture shipped during the year"
+   },
+   {
+    "url": "https://www.shopify.com/careers/candidate-guide/ai-usage",
+    "publisher": "Shopify",
+    "date": "2025",
+    "supports": "Memo was an all-staff email in March 2025"
+   },
+   {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/shopify-ceo-teams-must-prove-ai-cant-do-a-task-before-asking-for-new-hires-resources",
+    "publisher": "Tom's Hardware",
+    "date": "2025-04",
+    "supports": "Memo: prove AI cannot do the job before asking for headcount"
+   },
+   {
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/05/05/shopify-shop-q1-2026-earnings-transcript",
+    "publisher": "Motley Fool (Q1 2026 transcript)",
+    "date": "2026-05-05",
+    "supports": "Q1 2026 Sidekick usage figures"
+   },
+   {
+    "url": "https://www.retailtouchpoints.com/news/shopify-credits-ai-for-34-revenue-growth-in-q2-2026/620805/",
+    "publisher": "Retail TouchPoints",
+    "date": "2026-08",
+    "supports": "34M Sidekick conversations in Q2 2026"
+   },
+   {
+    "url": "https://www.zenml.io/llmops-database/building-and-evaluating-sidekick-a-production-agent-for-e-commerce-merchants",
+    "publisher": "ZenML LLMOps database",
+    "date": "2026",
+    "supports": "Sub-agent architecture described as early exploration"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Usage growth is well supported; the 'new architecture' claim rests on one Shopify snippet, and the original 2023 launch date is from my own recollection, not a source. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Intercom (Fin)",
+  "industry": "Customer service software",
+  "initiative": "Fin AI customer service agent",
+  "announced": "2023-03",
+  "what_was_built": "A support chatbot launched on OpenAI's GPT-4, combined with Intercom's existing Resolution Bot technology and grounded in customers' help content. Priced per resolution.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption",
+   "custom_or_finetuned_model",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "The core answering model was swapped twice: to Anthropic's Claude with Fin 2, then on 26 March 2026 to Fin Apex 1.0, Intercom's own model post-trained on an undisclosed open-weights base using its customer-service interaction data. Intercom says it began replacing off-the-shelf models in the surrounding system with custom ones the year before, and argues domain data beats general frontier models on resolution rate, speed and hallucinations.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": "Mar 2026 (company benchmarks, not independent): Apex 73.1% resolution vs 71.1% for GPT-5.4 and Claude Opus 4.5 and 69.6% for Claude Sonnet 4.6; 65% fewer hallucinations than Sonnet 4.6. Production average resolution reported as 67% in one source and 76% on Fin's site. Fin ARR estimates ~$100M-110M; Intercom ARR est. $400M Apr 2026 (Sacra).",
+  "sources": [
+   {
+    "url": "https://www.intercom.com/blog/announcing-fin-ai-bot/",
+    "publisher": "Intercom",
+    "date": "2023-03",
+    "supports": "Original launch: Fin built on GPT-4 plus Resolution Bot"
+   },
+   {
+    "url": "https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm",
+    "publisher": "Intercom",
+    "date": "2024-10 (date not shown in snippet)",
+    "supports": "Fin 2 runs on Anthropic's Claude"
+   },
+   {
+    "url": "https://intercom.com/blog/announcing-fin-apex-the-age-of-vertical-models-is-here",
+    "publisher": "Intercom",
+    "date": "2026-03-26",
+    "supports": "Apex replaces frontier models for core answering; history of GPT then Sonnet"
+   },
+   {
+    "url": "https://ideas.fin.ai/p/fin-apex-1-0-model-announcement",
+    "publisher": "Fin (Intercom)",
+    "date": "2026-03-26",
+    "supports": "Same announcement on Fin's blog"
+   },
+   {
+    "url": "https://venturebeat.com/technology/intercoms-new-post-trained-fin-apex-1-0-beats-gpt-5-4-and-claude-sonnet-4-6",
+    "publisher": "VentureBeat",
+    "date": "2026-03",
+    "supports": "Benchmark figures; undisclosed open-weights base"
+   },
+   {
+    "url": "https://sacra.com/research/intercom",
+    "publisher": "Sacra",
+    "date": "2026",
+    "supports": "ARR estimates"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Three-stage model history is supported by Intercom's own post titles and snippets; benchmark numbers are vendor claims; a Salesforce-acquisition claim seen on aggregator pages is unverified and excluded. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Notion",
+  "industry": "Productivity software",
+  "initiative": "Notion AI (writing assistant, later Q&A and Agents)",
+  "announced": "2023-02",
+  "what_was_built": "An in-editor AI writing assistant that reached general availability on 22 February 2023 as a paid add-on, built on models from partners including OpenAI and Anthropic. Later extended with workspace Q&A and connectors.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "evals_and_testing",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Notion 3.0 (18 September 2025) states Notion AI was rebuilt from the ground up as Agents; Custom Agents followed in February 2026 and a further release titled 'Agents, rebuilt to do more for less' is dated October 2026. Secondary accounts of a Notion interview say the harness was rebuilt four or five times, moving from custom XML formats toward Markdown, SQL-like abstractions, standard tool definitions and a much shorter system prompt, to suit reasoning models rather than retrofit older designs.",
+  "change_driver": "model_improvement",
+  "reported_results": "Feb 2026 (company): early testers created 21,000+ Custom Agents; 2,800 agents in use inside Notion. ~2M waitlist signups before Feb 2023 GA (secondary).",
+  "sources": [
+   {
+    "url": "https://latent.space/wiki/notion-ai-adfc0b84/",
+    "publisher": "Latent Space wiki",
+    "date": "2026",
+    "supports": "Feb 2023 GA date, pricing, OpenAI/Anthropic partnerships"
+   },
+   {
+    "url": "https://notion.com/releases/2025-09-18",
+    "publisher": "Notion (release notes 3.0)",
+    "date": "2025-09-18",
+    "supports": "Notion AI rebuilt from the ground up as Agents"
+   },
+   {
+    "url": "https://venturebeat.com/technology/to-scale-agentic-ai-notion-tore-down-its-tech-stack-and-started-fresh",
+    "publisher": "VentureBeat",
+    "date": "2025",
+    "supports": "Sarah Sachs on rebuilding for reasoning models"
+   },
+   {
+    "url": "https://www.latent.space/p/notion",
+    "publisher": "Latent Space",
+    "date": "2026",
+    "supports": "Multiple harness rebuilds; XML to Markdown/SQL-like abstractions"
+   },
+   {
+    "url": "https://www.notion.com/releases/2026-02-24?lid=8ediu5riDqRZyuxs",
+    "publisher": "Notion (release notes 3.3)",
+    "date": "2026-02-24",
+    "supports": "Custom Agents launch"
+   },
+   {
+    "url": "https://www.notion.com/blog/how-notion-uses-custom-agents",
+    "publisher": "Notion",
+    "date": "2026",
+    "supports": "Internal agent usage figures"
+   },
+   {
+    "url": "https://www.notion.com/ja-jp/releases",
+    "publisher": "Notion (releases index, Japanese)",
+    "date": "2026-10",
+    "supports": "October 2026 'Agents, rebuilt to do more for less' entry"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The rebuild is stated in Notion's own release notes; the count of rebuilds and what was deleted come from third-party summaries of an interview, and the October 2026 release content was seen only as a Japanese-language summary. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "GitHub (Microsoft)",
+  "industry": "Developer tools",
+  "initiative": "GitHub Copilot (chat and multi-model expansion of the code-completion product)",
+  "announced": "2023-03 (best estimate for the chat/GPT-4 expansion; not confirmed by a source found)",
+  "what_was_built": "An AI coding assistant inside editors and GitHub, originally built on OpenAI models. By 2025-26 it offered a menu of models from OpenAI, Anthropic and Google, an agent mode, and a cloud coding agent that opens pull requests.",
+  "layers": [
+   "vendor_product_adoption",
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The product stayed in market and grew, while the model layer turned over continuously: GitHub's changelog shows repeated model deprecations through 2025-26 (GPT-4o in chat, GPT-4.1, successive GPT-5.x Codex versions). Usage shifted toward agents, with usage-based billing for agentic features; one result also says new sign-ups for individual plans were paused in May 2026, which I could not confirm against a primary source.",
+  "change_driver": "not_applicable",
+  "reported_results": "Jul 2025: 20M all-time users. Jan 2026: 4.7M paid subscribers, +75% YoY. Oct 2026 (FY27 Q1 call): agent-generated PRs up 6x in six months; agents open more than a third of PRs on GitHub; agentic credit consumption more than doubled since usage-based billing.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2025/07/30/github-copilot-crosses-20-million-all-time-users/",
+    "publisher": "TechCrunch",
+    "date": "2025-07-30",
+    "supports": "20M all-time users"
+   },
+   {
+    "url": "https://techcrunch.com/2026/01/29/satya-nadella-insists-people-are-using-microsofts-copilot-ai-a-lot",
+    "publisher": "TechCrunch",
+    "date": "2026-01-29",
+    "supports": "4.7M paid subscribers, +75% YoY"
+   },
+   {
+    "url": "https://microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+    "publisher": "Microsoft Investor Relations",
+    "date": "2026-10-28",
+    "supports": "FY27 Q1 call: agent PR growth"
+   },
+   {
+    "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+    "publisher": "Futurum",
+    "date": "2026-10",
+    "supports": "Agentic credit consumption; usage-based billing"
+   },
+   {
+    "url": "https://github.blog/changelog/2025-08-06-deprecation-of-gpt-4o-in-copilot-chat/",
+    "publisher": "GitHub changelog",
+    "date": "2025-08-06",
+    "supports": "GPT-4o deprecated in Copilot Chat"
+   },
+   {
+    "url": "https://github.blog/changelog/2026-06-02-gpt-4-1-deprecated",
+    "publisher": "GitHub changelog",
+    "date": "2026-06-02",
+    "supports": "GPT-4.1 deprecated"
+   },
+   {
+    "url": "https://github.blog/changelog/2026-06-05-gpt-5-2-and-gpt-5-2-codex-deprecated",
+    "publisher": "GitHub changelog",
+    "date": "2026-06-05",
+    "supports": "GPT-5.2 and GPT-5.2-Codex deprecated"
+   },
+   {
+    "url": "https://itbrief.com.au/story/github-copilot-surges-as-agent-hq-targets-ai-ecosystem",
+    "publisher": "IT Brief",
+    "date": "2026",
+    "supports": "Agent HQ: third-party agents inside GitHub"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Growth figures come from earnings coverage; the 2023 announcement date is from my own recollection and the May 2026 sign-up pause is unverified. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Cognition",
+  "industry": "AI coding agents",
+  "initiative": "Devin autonomous software engineering agent",
+  "announced": "2024-03",
+  "what_was_built": "An autonomous coding agent introduced in March 2024 as 'the first AI software engineer', taking tasks via chat/Slack and returning pull requests from its own cloud sandbox. Underlying model vendors were not stated in what I found.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Devin 2.0 (April 2025) added an interactive cloud IDE so users can review and edit the agent's work rather than only delegate. Cognition acquired Windsurf in July 2025 and by mid-2026 had rebranded the Windsurf-based product as Devin Desktop, managing local and cloud agents together. Cognition reports the internal bottleneck moved from writing code to reviewing it.",
+  "change_driver": "not_applicable",
+  "reported_results": "Jun 2025: Devin ARR $73M; Windsurf ARR ~$82M at acquisition. Nov 2025 (company): 67% of Devin PRs merged vs 34% a year earlier; 4x faster. Feb 2026 (company): 659 Devin PRs merged into Cognition's own codebase in one week vs 154 in best 2025 week. 2026 revenue estimates conflict (Sacra ~$492M annualised May 2026; other figures unverified).",
+  "sources": [
+   {
+    "url": "https://cognition.ai/blog/devin-annual-performance-review-2025",
+    "publisher": "Cognition",
+    "date": "2025-11",
+    "supports": "67% merge rate, speed and efficiency claims"
+   },
+   {
+    "url": "https://cognition.ai/blog/how-cognition-uses-devin-to-build-devin",
+    "publisher": "Cognition",
+    "date": "2026-02",
+    "supports": "659 PRs in a week; bottleneck shifted to review"
+   },
+   {
+    "url": "https://cognition.ai/blog/windsurf",
+    "publisher": "Cognition",
+    "date": "2025-07",
+    "supports": "Windsurf acquisition"
+   },
+   {
+    "url": "https://www.techcrunch.com/2025/07/14/cognition-maker-of-the-ai-coding-agent-devin-acquires-windsurf/",
+    "publisher": "TechCrunch",
+    "date": "2025-07-14",
+    "supports": "Windsurf acquisition and ARR"
+   },
+   {
+    "url": "https://venturebeat.com/programming-development/cognition-follows-windsurf-acquisition-with-usd400m-fundraise-showing-strong",
+    "publisher": "VentureBeat",
+    "date": "2025",
+    "supports": "Devin ARR $73M June 2025"
+   },
+   {
+    "url": "https://sacra.com/research/cognition",
+    "publisher": "Sacra",
+    "date": "2026",
+    "supports": "Devin 2.0, Devin Desktop, 2026 revenue estimate"
+   },
+   {
+    "url": "https://agentmarketcap.ai/blog/2026/08/26/cognition-devin-67-percent-pr-merge-rate-vendor-production-metric",
+    "publisher": "AgentMarketCap",
+    "date": "2026-08-26",
+    "supports": "Critique: merge rate denominator is vendor-defined"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Product evolution is well documented; performance metrics are vendor-reported and 2026 revenue and valuation figures conflict across secondary sources. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Salesforce",
+  "industry": "Enterprise software (CRM)",
+  "initiative": "Einstein GPT / Einstein Copilot, later Agentforce; plus internal support-staff reduction",
+  "announced": "2024-02 (Einstein Copilot; Einstein GPT was earlier in 2023, date not confirmed by a source found)",
+  "what_was_built": "A conversational assistant embedded across Salesforce apps, grounded in customer CRM data, announced February 2024 and generally available April 2024. Vendor models sat behind Salesforce's own trust and orchestration layer.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "governance_and_controls",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Within months Einstein Copilot was folded into Agentforce and became one agent among many; Salesforce said existing implementations kept running with only labels changing. Internally, the CEO said in September 2025 that support headcount went from about 9,000 to about 5,000 as Agentforce handled roughly half of customer conversations, describing it as a rebalancing with staff redeployed. The stated reason for the product shift, beyond moving from copilots to autonomous agents, was not captured.",
+  "change_driver": "unknown",
+  "reported_results": "FY26 Q3 (Oct 2025): Agentforce ARR >$500M; 9,500 paid deals of 18,500 total. FY26 Q4 (Jan 2026): Agentforce ARR $800M, +169% YoY; 29,000+ deals since launch. Sept 2025: support headcount ~9,000 -> ~5,000; ~1.5M interactions handled by Agentforce; support cost down 17% (Dreamforce 2025). No FY27 Q3 figures found.",
+  "sources": [
+   {
+    "url": "https://www.salesforce.com/news/press-releases/2024/02/27/einstein-copilot-news",
+    "publisher": "Salesforce",
+    "date": "2024-02-27",
+    "supports": "Einstein Copilot announcement"
+   },
+   {
+    "url": "https://www.salesforce.com/news/press-releases/2024/04/25/einstein-copilot-general-availability/",
+    "publisher": "Salesforce",
+    "date": "2024-04-25",
+    "supports": "Einstein Copilot general availability"
+   },
+   {
+    "url": "https://www.cxtoday.com/crm/salesforce-bids-farewell-to-einstein-copilot-now-its-just-another-agent",
+    "publisher": "CX Today",
+    "date": "2024",
+    "supports": "Einstein Copilot absorbed into Agentforce; implementations unaffected"
+   },
+   {
+    "url": "https://www.theregister.com/2025/09/02/salesforce_4000_jobs_ai",
+    "publisher": "The Register",
+    "date": "2025-09-02",
+    "supports": "Support headcount 9,000 to 5,000"
+   },
+   {
+    "url": "https://fortune.com/2025/09/02/salesforce-ceo-billionaire-marc-benioff-ai-agents-jobs-layoffs-customer-service-sales/",
+    "publisher": "Fortune",
+    "date": "2025-09-02",
+    "supports": "Benioff quote and redeployment framing"
+   },
+   {
+    "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/",
+    "publisher": "Salesforce",
+    "date": "2026-02-25",
+    "supports": "Agentforce ARR $800M; 29,000 deals"
+   },
+   {
+    "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2026-Results-Driven-by-Agentforce--Data-360/default.aspx",
+    "publisher": "Salesforce Investor Relations",
+    "date": "2025-12-03",
+    "supports": "Agentforce ARR >$500M"
+   },
+   {
+    "url": "https://thenextweb.com/news/salesforce-is-selling-the-ai-future-harder-than-it-is-delivering-it",
+    "publisher": "The Next Web",
+    "date": "2026",
+    "supports": "Critical view: deal counts versus share-price decline"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Rename and ARR figures are from Salesforce's own releases; whether the rebrand involved a real architectural rebuild is not established, and the most recent quarter's numbers were not found. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Chegg",
+  "industry": "Consumer edtech",
+  "initiative": "CheggMate AI study companion",
+  "announced": "2023-04",
+  "what_was_built": "An AI learning companion announced 17 April 2023, built with OpenAI's GPT-4 and combined with Chegg's proprietary library of expert answers. Early access was planned for May 2023.",
+  "layers": [
+   "vendor_product_adoption",
+   "data_and_context_access",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "I found no statement on what became of the CheggMate name. By February 2025 Chegg described its AI stack as model-agnostic across Llama, Anthropic, Mistral and GPT, and shipped differently named features (Solution Scout, Create). The surrounding business shrank sharply: about 45% of staff were cut in October 2025 and the company pivoted toward workforce skilling, attributing declines to generative AI and Google search changes.",
+  "change_driver": "unknown",
+  "reported_results": "Feb 2025 (company): AI and ML cut content-creation cost by more than 70%. Oct 2025: ~388 roles cut (~45%). Q3 2026: revenue $46.5M, down 40% YoY; skilling business growing double digits.",
+  "sources": [
+   {
+    "url": "https://www.businesswire.com/news/home/20230417005324/en",
+    "publisher": "Chegg via Business Wire",
+    "date": "2023-04-17",
+    "supports": "CheggMate announcement, built with GPT-4"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20250223441916/en",
+    "publisher": "Chegg via Business Wire",
+    "date": "2025-02",
+    "supports": "Model-agnostic stack; 70% content cost reduction"
+   },
+   {
+    "url": "https://www.nasdaq.com/press-release/chegg-introduces-solution-scout-ai-powered-tool-help-students-learn-more-efficiently",
+    "publisher": "Chegg via Nasdaq",
+    "date": "2025",
+    "supports": "Solution Scout compares multiple models"
+   },
+   {
+    "url": "https://fortune.com/2025/10/28/chegg-layoffs-ceo-dan-rosensweig-poster-child-ai-slashing-staff-shares/",
+    "publisher": "Fortune",
+    "date": "2025-10-28",
+    "supports": "45% layoffs; CEO change"
+   },
+   {
+    "url": "https://www.highereddive.com/news/chegg-layoffs-strategic-alternatives-google-ai/804192/",
+    "publisher": "Higher Ed Dive",
+    "date": "2025-10",
+    "supports": "Pivot to skilling; causes cited"
+   },
+   {
+    "url": "https://globenewswire.com/news-release/2026/11/03/3394197/0/en/chegg-reports-third-quarter-2026-earnings.html",
+    "publisher": "Chegg via GlobeNewswire",
+    "date": "2026-11-03",
+    "supports": "Q3 2026 revenue and skilling growth"
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "The status is inferred from Chegg's later model-agnostic description and renamed features; no source says explicitly what happened to CheggMate, so 'no public follow-up on the brand' is an equally fair reading. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Stack Overflow",
+  "industry": "Developer community / knowledge software",
+  "initiative": "OverflowAI (semantic search, enterprise knowledge features, IDE and Slack integrations)",
+  "announced": "2023-07",
+  "what_was_built": "A set of six generative-AI features announced 27 July 2023, including semantic search on a vector database over the public Q&A corpus, enterprise search for Stack Overflow for Teams, a VS Code extension and a Slack bot. Elastic was a named search vendor.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "One reference source says the OverflowAI brand was retired in the late-2025 rebrand and its features spread across Stack Internal, AI Assist and the VS Code extension. Stack Overflow's own posts confirm Teams became Stack Internal (November 2025) and AI Assist left beta on 2 December 2025; the company has also repositioned as a data provider for AI. No stated reason for retiring the brand was found.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://stackoverflow.blog/2023/07/27/announcing-overflowai/",
+    "publisher": "Stack Overflow",
+    "date": "2023-07-27",
+    "supports": "Original OverflowAI announcement"
+   },
+   {
+    "url": "https://stackoverflow.co/company/press/archive/overflowai/",
+    "publisher": "Stack Overflow (press)",
+    "date": "2023-07-27",
+    "supports": "Six capabilities previewed at WeAreDevelopers"
+   },
+   {
+    "url": "https://www.elastic.co/customers/stack-overflow",
+    "publisher": "Elastic",
+    "date": "2023",
+    "supports": "Hybrid search plus generative AI built with Elastic"
+   },
+   {
+    "url": "https://realpython.com/ref/ai-coding-tools/overflowai/",
+    "publisher": "Real Python",
+    "date": "2026",
+    "supports": "OverflowAI brand retired; features redistributed"
+   },
+   {
+    "url": "https://stackoverflow.blog/2025/12/02/introducing-stack-overflow-ai-assist-a-tool-for-the-modern-developer/",
+    "publisher": "Stack Overflow",
+    "date": "2025-12-02",
+    "supports": "AI Assist generally available"
+   },
+   {
+    "url": "https://stackoverflow.blog/2025/11/12/2025-8-release-introduces-stack-overflow-internal-the-next-generation-of-enterprise-knowledge-intelligence/",
+    "publisher": "Stack Overflow",
+    "date": "2025-11-12",
+    "supports": "Teams becomes Stack (Overflow) Internal"
+   },
+   {
+    "url": "https://techcrunch.com/2025/11/18/stack-overflow-is-remaking-itself-into-an-ai-data-provider",
+    "publisher": "TechCrunch",
+    "date": "2025-11-18",
+    "supports": "Repositioning as AI data provider"
+   },
+   {
+    "url": "https://devclass.com/ai-ml/2026/01/05/dramatic-drop-in-stack-overflow-questions-as-devs-look-elsewhere-for-help/4079575",
+    "publisher": "DevClass",
+    "date": "2026-01-05",
+    "supports": "Context: sharp decline in question volume"
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "The brand-retirement claim comes from a single third-party page; whether the 2023 search architecture survives underneath AI Assist is unknown. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Humane",
+  "industry": "AI consumer hardware",
+  "initiative": "Ai Pin wearable assistant and CosmOS software",
+  "announced": "2023-11",
+  "what_was_built": "A screenless wearable with a cloud-dependent voice assistant running on Humane's own CosmOS software, introduced in late 2023. Which model vendors it used was not confirmed in the sources I found.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "In February 2025 HP agreed to buy most of Humane's assets for $116M, excluding the Ai Pin business, which was wound down; devices lost cloud features on 28 February 2025 and refunds were limited to recent purchases. The team became HP IQ, an internal AI lab, with CosmOS intended for HP PCs, printers and meeting rooms. Reporting attributes the failure to poor reviews (slow, unreliable, short battery life); Humane's own stated reason was not captured.",
+  "change_driver": "quality_or_safety_failure",
+  "reported_results": "Feb 2025: asset sale to HP for $116M; devices disabled 28 Feb 2025. No usage figures found.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m",
+    "publisher": "TechCrunch",
+    "date": "2025-02-18",
+    "supports": "HP deal, shutdown date, refund terms"
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2025-02-18/hp-116-million-deal-for-humane-includes-ip-but-no-ai-pin-device",
+    "publisher": "Bloomberg",
+    "date": "2025-02-18",
+    "supports": "Deal excludes the Ai Pin device business; Pin introduced late 2023"
+   },
+   {
+    "url": "https://fortune.com/2025/02/19/hp-humane-deal-ai-pin-shutting-down/",
+    "publisher": "Fortune",
+    "date": "2025-02-19",
+    "supports": "Shutdown and HP IQ"
+   },
+   {
+    "url": "https://www.macrumors.com/2025/02/18/humane-ai-pin-discontinued/",
+    "publisher": "MacRumors",
+    "date": "2025-02-18",
+    "supports": "Discontinued after less than a year on sale"
+   },
+   {
+    "url": "https://www.laptopmag.com/ai/humane-ai-pin-failed-gadget",
+    "publisher": "Laptop Mag",
+    "date": "2025",
+    "supports": "Review criticism"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Shutdown is reported consistently by several major outlets; launch price conflicts between sources ($499 vs $699) and is omitted. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Khan Academy",
+  "industry": "Education (non-profit)",
+  "initiative": "Khanmigo AI tutor and teaching assistant",
+  "announced": "2023-03",
+  "what_was_built": "An AI tutor and teacher assistant layered onto Khan Academy's content, first launched March 2023. A community post says it later ran on GPT-4.1, which is a user claim rather than an official statement.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "evals_and_testing",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Khan Academy says that in January 2025 it reviewed its data and decided to rebuild Khan Academy and Khanmigo from the ground up, so the tutor appears while students are already working and stuck rather than as a separate chat. The reimagined version was piloted with about 5,100 students in five districts in 2025-26 and rolled out to districts for back-to-school 2026, with Gemini-powered diagram and practice tools via a Google.org partnership. Sal Khan acknowledged in April 2026 that the first version did not improve learning as much as hoped and was underused, while rejecting the idea it had been abandoned.",
+  "change_driver": "quality_or_safety_failure",
+  "reported_results": "SY2024-25: 2.0M total global Khanmigo users (annual report). One report: only ~15% of students with access use it. Math-agent model switch cut response time by 0.3s across 1.35M tutoring threads over 12 days. Tennessee RCT of Khan Academy (not Khanmigo alone): +0.14 SD for two-year participants, no reliable effect in year 1.",
+  "sources": [
+   {
+    "url": "https://blog.khanacademy.org/?p=21419",
+    "publisher": "Khan Academy",
+    "date": "2026",
+    "supports": "March 2023 launch; January 2025 decision to rebuild; 5,100-student pilot"
+   },
+   {
+    "url": "https://blog.khanacademy.org/khanmigos-first-chapter-changed-how-i-think-about-ai-a-note-from-sal-khan/",
+    "publisher": "Khan Academy (Sal Khan)",
+    "date": "2026",
+    "supports": "Founder's reflection on the first version"
+   },
+   {
+    "url": "https://www.chalkbeat.org/2026/04/09/sal-khan-reflects-on-ai-in-schools-and-khanmigo/",
+    "publisher": "Chalkbeat",
+    "date": "2026-04-09",
+    "supports": "Khan says AI tutoring has not yet transformed schooling"
+   },
+   {
+    "url": "https://www.edtechinnovationhub.com/news/r5qzna95z9ubi8dbj8tikeayb1ej31",
+    "publisher": "EdTech Innovation Hub",
+    "date": "2026",
+    "supports": "Early Khanmigo fell short; not abandoned"
+   },
+   {
+    "url": "https://www.edtechinnovationhub.com/news/only-15-percent-of-students-with-access-to-khanmigo-actually-use-it-khan-academy-admits",
+    "publisher": "EdTech Innovation Hub",
+    "date": "2026",
+    "supports": "15% usage figure (headline only)"
+   },
+   {
+    "url": "https://blog.khanacademy.org/?p=21314",
+    "publisher": "Khan Academy",
+    "date": "2026",
+    "supports": "Faster math model; 1.35M threads"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/education/khan-academy-back-to-school/",
+    "publisher": "Google",
+    "date": "2026",
+    "supports": "Gemini-powered tools for back-to-school 2026"
+   },
+   {
+    "url": "https://www.annualreport.khanacademy.org/",
+    "publisher": "Khan Academy annual report",
+    "date": "2025",
+    "supports": "2.0M Khanmigo users in SY24-25"
+   },
+   {
+    "url": "https://blog.khanacademy.org/?p=22104",
+    "publisher": "Khan Academy",
+    "date": "2026",
+    "supports": "Randomised trial result"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The rebuild and its rationale come from Khan Academy's own posts; whether the core tutoring model moved from OpenAI to Google is not established, only that Gemini powers the new visual tools. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Replit",
+  "industry": "Developer tools",
+  "initiative": "Replit Agent (app-building coding agent)",
+  "announced": "2024-09 (per a third-party timeline; not confirmed by a primary source)",
+  "what_was_built": "An agent that builds and deploys applications from a prompt inside Replit's cloud environment. It began as a single ReAct-style agent and moved to a multi-agent design (manager, editor, verifier) built with LangGraph and traced in LangSmith, running on Anthropic's Claude 3.5 Sonnet.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "evals_and_testing",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The agent went through successive versions: Claude 3.7 Sonnet in February 2025, Agent 3 in September 2025 and Agent 4 in March 2026 with parallel agents and multi-hour autonomous sessions, still on Claude models. I found no primary statement that the orchestration layer was rewritten or that LangGraph was dropped or kept.",
+  "change_driver": "not_applicable",
+  "reported_results": "Third-party estimates: ~$300M annualised revenue end-2025, ~$525M April 2026; $400M raise at $9B valuation reported January 2026. Agent 4 described as 10x faster than Agent 3 (secondary).",
+  "sources": [
+   {
+    "url": "https://langchain.com/breakoutagents/replit",
+    "publisher": "LangChain (case study)",
+    "date": "2024",
+    "supports": "LangGraph/LangSmith use; gains from Claude 3.5 Sonnet"
+   },
+   {
+    "url": "https://www.zenml.io/llmops-database/building-reliable-ai-agents-for-application-development-with-multi-agent-architecture",
+    "publisher": "ZenML LLMOps database",
+    "date": "2024",
+    "supports": "Move from ReAct to manager/editor/verifier agents"
+   },
+   {
+    "url": "https://docs.replit.com/updates/2025/02/28/changelog.md",
+    "publisher": "Replit changelog",
+    "date": "2025-02-28",
+    "supports": "Claude 3.7 Sonnet powering Agent"
+   },
+   {
+    "url": "https://docs.replit.com/updates/2025/09/12/changelog",
+    "publisher": "Replit changelog",
+    "date": "2025-09-12",
+    "supports": "Agent 3 launch"
+   },
+   {
+    "url": "https://claude.com/es/customers/replit",
+    "publisher": "Anthropic (customer story)",
+    "date": "2026",
+    "supports": "Agent 4 on Claude; 6+ hour sessions"
+   },
+   {
+    "url": "https://sacra.com/research/replit",
+    "publisher": "Sacra",
+    "date": "2026",
+    "supports": "Revenue estimates"
+   },
+   {
+    "url": "https://aimagazine.com/news/replit-ai-agents-vibe-coding-and-a-us-9bn-valuation",
+    "publisher": "AI Magazine",
+    "date": "2026",
+    "supports": "Agent 4 launch March 2026; valuation"
+   },
+   {
+    "url": "https://www.taskade.com/blog/replit-ai-history.md",
+    "publisher": "Taskade",
+    "date": "2026",
+    "supports": "Timeline: Agent launched September 2024"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Version history is from Replit's changelog; revenue numbers are third-party estimates and the launch month comes from a non-primary timeline. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "LangChain",
+  "industry": "AI developer tooling",
+  "initiative": "LangChain open-source framework (chains and agent abstractions)",
+  "announced": "2023 (framework in wide use through 2023-24; exact date not sourced)",
+  "what_was_built": "An open-source library of abstractions for LLM applications: chains such as LLMChain and ConversationChain, retrievers, an indexing API, a prompt hub and a large set of community integrations.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "LangChain 1.0 and LangGraph 1.0 (October 2025) cut the core package down to essential abstractions around a single agent loop running on LangGraph. Legacy chains, the hub module, retrievers, the indexing API and community re-exports were moved to a separate langchain-classic package, and previously deprecated APIs were deleted. The stated reason was that years of accumulated abstractions had made the package unfocused; LangGraph's own prebuilt agent constructor was also deprecated in favour of the new one.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.langchain.com/blog/langchain-langgraph-1dot0",
+    "publisher": "LangChain",
+    "date": "2025-10",
+    "supports": "1.0 announcement"
+   },
+   {
+    "url": "https://docs.langchain.com/oss/python/migrate/langchain-v1",
+    "publisher": "LangChain docs",
+    "date": "2025",
+    "supports": "What moved to langchain-classic; removed deprecations"
+   },
+   {
+    "url": "https://docs.langchain.com/oss/python/releases/langchain-v1",
+    "publisher": "LangChain docs",
+    "date": "2025",
+    "supports": "Package scope reduced to essential abstractions"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/langchain-v1-is-now-generally-available/4462159",
+    "publisher": "Microsoft Tech Community",
+    "date": "2025-10",
+    "supports": "Rationale: accumulated abstractions had become fragmented"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "What was removed is documented in LangChain's migration guide; the driver is coded 'unknown' because the stated reason (accumulated complexity) fits none of the listed categories cleanly. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Harvey",
+  "industry": "Legal AI",
+  "initiative": "Custom legal models built with OpenAI (case-law model) and the Harvey assistant",
+  "announced": "2024 (custom case-law model; month not confirmed)",
+  "what_was_built": "A legal assistant for law firms built on OpenAI models. Harvey and OpenAI also trained a custom case-law model after finding API fine-tuning and RAG alone insufficient for open-ended legal research.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "evals_and_testing",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "In mid-2025 Harvey added Anthropic and Google models alongside OpenAI and began routing tasks to whichever model suits them, saying seven models, three of them non-OpenAI, now outperformed its originally benchmarked system on its own BigLaw Bench. Secondary sources describe this as abandoning the custom fine-tuned model for multi-model workflows; Harvey's post refers to 'the originally benchmarked Harvey system', so that characterisation is not confirmed. The benchmark itself was kept and expanded.",
+  "change_driver": "model_improvement",
+  "reported_results": "ARR (secondary, Sacra): ~$50M end-2024, ~$150M November 2025; a later $195M figure is undated. No 2026 primary figure found.",
+  "sources": [
+   {
+    "url": "https://openai.com/index/harvey",
+    "publisher": "OpenAI (customer story)",
+    "date": "2024",
+    "supports": "Custom case-law model; limits of fine-tuning and RAG"
+   },
+   {
+    "url": "https://www.harvey.ai/blog/expanding-harveys-model-offerings",
+    "publisher": "Harvey",
+    "date": "2025-05",
+    "supports": "Seven models outperform the originally benchmarked Harvey system"
+   },
+   {
+    "url": "https://eu.help.harvey.ai/release-notes/multi-model-support-now-available",
+    "publisher": "Harvey release notes",
+    "date": "2025-06-30",
+    "supports": "Claude and Gemini available to workspaces"
+   },
+   {
+    "url": "https://www.maginative.com/article/harvey-ai-now-offers-anthropic-and-google-models/",
+    "publisher": "Maginative",
+    "date": "2025",
+    "supports": "Automatic routing of tasks to models"
+   },
+   {
+    "url": "https://www.harvey.ai/blog/expanding-big-law-bench",
+    "publisher": "Harvey",
+    "date": "2025",
+    "supports": "BigLaw Bench expanded"
+   },
+   {
+    "url": "https://sacra.com/chat/h/7956e11e-6f35-46b5-bb7e-0428b53cf703/",
+    "publisher": "Sacra",
+    "date": "2025",
+    "supports": "Secondary claim that the fine-tuned model was outperformed; ARR figures"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The multi-model switch and its rationale are in Harvey's own post; whether the custom case-law model was actually retired is asserted only by secondary sources. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Spotify",
+  "industry": "Consumer media / streaming",
+  "initiative": "AI DJ personalised listening guide",
+  "announced": "2023-02 (per later coverage saying it launched in 2023; month not confirmed)",
+  "what_was_built": "A personalised music stream with synthetic-voice commentary for Premium subscribers, combining Spotify's recommendation system with generated speech and text. Vendor and model details were not confirmed in the sources I found.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The feature has stayed in market and been extended rather than replaced: voice requests in May 2025 across 60+ markets, more languages in 2026, and in November 2026 nine new voices plus an option for less commentary. The original voice was kept. No rebuild or vendor change has been reported.",
+  "change_driver": "not_applicable",
+  "reported_results": "Nov 2026: used by over 94M Premium listeners (TechCrunch). May 2025: voice requests live in 60+ markets.",
+  "sources": [
+   {
+    "url": "https://newsroom.spotify.com/2025-05-13/dj-voice-requests/",
+    "publisher": "Spotify",
+    "date": "2025-05-13",
+    "supports": "DJ takes voice requests"
+   },
+   {
+    "url": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/",
+    "publisher": "TechCrunch",
+    "date": "2026-11-10",
+    "supports": "New voices; 94M Premium listeners; launched 2023"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-spotify-ai-dj-voices-commentary-controls/",
+    "publisher": "TechRepublic",
+    "date": "2026-11",
+    "supports": "Nine voices; no new markets; original voice retained"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Current state is clear from November 2026 coverage; the original launch details and underlying technology were not sourced. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Zoom",
+  "industry": "Communications software",
+  "initiative": "Zoom AI Companion (meeting summaries and assistant on a 'federated' multi-model design)",
+  "announced": "2023-09",
+  "what_was_built": "A generative assistant included at no extra cost with paid accounts, rebranded from earlier features in September 2023. It used what Zoom calls a federated approach: its own language models combined dynamically with third-party models to balance quality and cost.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "The federated design carried through AI Companion 2.0 and 3.0 (December 2025), which combined Zoom's own large and small models with OpenAI and Anthropic models and added agentic workflows. In mid-2026 the AI Companion brand was retired: features now appear under functional names in Zoom Workplace, the Custom AI Companion add-on was sunset on 1 June, and a new credit-metered agentic product, ZoomMate, was introduced on 24 June 2026. No reason for retiring the brand was found.",
+  "change_driver": "unknown",
+  "reported_results": "No usage figures found for 2026. ZoomMate plan includes 2,200 credits per user per month (mid-2026).",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/09/05/zoom-rebrands-existing-and-intros-new-generative-ai-features/",
+    "publisher": "TechCrunch",
+    "date": "2023-09-05",
+    "supports": "AI Companion rebrand and launch"
+   },
+   {
+    "url": "https://investors.zoom.us/news-releases/news-release-details/zoom-introduces-zoom-ai-companion-available-no-additional-cost",
+    "publisher": "Zoom Investor Relations",
+    "date": "2023-09",
+    "supports": "Included at no additional cost"
+   },
+   {
+    "url": "https://careers.zoom.us/blogs/zoomblog/zoom-cto-deep-dive-how-our-federated-approach-to-ai-maximizes-performance-quality-and-affordability",
+    "publisher": "Zoom (CTO post)",
+    "date": "2023",
+    "supports": "Federated approach: own plus third-party models"
+   },
+   {
+    "url": "https://siliconangle.com/2025/12/15/zoom-rolls-ai-companion-3-0-browser-access-agentic-automation/",
+    "publisher": "SiliconANGLE",
+    "date": "2025-12-15",
+    "supports": "AI Companion 3.0; model mix"
+   },
+   {
+    "url": "https://www.zoom.com/en/blog/zoom-ai-companion-zoommate/",
+    "publisher": "Zoom",
+    "date": "2026-06-24",
+    "supports": "ZoomMate; features move to functional names"
+   },
+   {
+    "url": "https://developers.zoom.us/changelog/ai-companion/july-02-2026/",
+    "publisher": "Zoom developer changelog",
+    "date": "2026-07-02",
+    "supports": "AI Companion brand retired"
+   },
+   {
+    "url": "https://nojitter.com/digital-workplace/how-zoommate-succeeds-zoom-s-custom-ai-companion",
+    "publisher": "No Jitter",
+    "date": "2026",
+    "supports": "Custom AI Companion sunset 1 June"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The brand retirement is from Zoom's own changelog; whether the federated architecture continues unchanged under ZoomMate is not stated, so 'rebuilt' may overstate what is partly a repackaging. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "Instacart",
+  "industry": "Grocery delivery marketplace",
+  "initiative": "Ask Instacart (ChatGPT-powered in-app search)",
+  "announced": "2023-05",
+  "what_was_built": "An in-app search tool, reported 31 May 2023, using OpenAI's ChatGPT together with Instacart's own catalogue data to answer food and recipe questions. Instacart described it as specialised to respond only to food-related questions.",
+  "layers": [
+   "vendor_product_adoption",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "No 2025-26 source was found on whether Ask Instacart still runs in the app. The only later AI news located is a separate product: an Instacart app inside ChatGPT with in-chat checkout, launched December 2025.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/05/31/instacart-in-app-ai-search-tool-powered-by-chatgpt/",
+    "publisher": "TechCrunch",
+    "date": "2023-05-31",
+    "supports": "Original launch of Ask Instacart"
+   },
+   {
+    "url": "https://company.instacart.com/pressreleases/instacart-app-launches-in-openai-chatgpt",
+    "publisher": "Instacart",
+    "date": "2025-12",
+    "supports": "Separate Instacart app inside ChatGPT"
+   },
+   {
+    "url": "https://www.eweek.com/news/openai-instacart-grocery-shopping-chatgpt/",
+    "publisher": "eWeek",
+    "date": "2025-12",
+    "supports": "Refers to the earlier in-app tool in the past tense"
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "Based on two searches only; absence of follow-up is not evidence the feature was removed. Sourced from search-result snippets only; no page could be opened in this session.",
+  "cohort": "digital_native"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "ChatGPT plugins (beta)",
+  "announced": "2023-03",
+  "what_was_built": "Third-party plugins that let ChatGPT call external services (browsing, code interpreter and partner APIs) through a plugin store inside ChatGPT. Launched as a beta on 23 March 2023.",
+  "layers": [
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "OpenAI closed the plugin store and new plugin conversations on 19 March 2024 and ended existing conversations on 9 April 2024, saying GPTs offered a better route to ChatGPT users. Note: in 2026 OpenAI reused the word 'plugins' for a different construct that replaces custom GPTs (see GPT Store case); I could not verify how far the 2026 plugins resemble the 2023 ones.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://openai.com/index/chatgpt-plugins/?authuser=0",
+    "publisher": "OpenAI",
+    "date": "2023-03-23",
+    "supports": "Original launch post for ChatGPT plugins (date from search summary; page not opened).",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877",
+    "publisher": "OpenAI Developer Community",
+    "date": "2024-03",
+    "supports": "Quote: 'On March 19, 2024, you will no longer be able to install new plugins or create new conversations with existing plugins.' Existing chats until April 9, 2024.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/24785309335565",
+    "publisher": "Zapier",
+    "date": "2024",
+    "supports": "Third-party confirmation that plugin chats stop working on April 9, 2024.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Dates corroborated by OpenAI community notice and a partner help page, but neither page could be opened in this session (search snippets only).",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Custom GPTs and the GPT Store",
+  "announced": "2023-11",
+  "what_was_built": "User-built custom versions of ChatGPT (instructions, knowledge files, custom actions), announced at DevDay on 6 November 2023, with a public GPT Store opened in January 2024. OpenAI promised a builder revenue programme for Q1 2024.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "OpenAI's help centre says custom GPTs are being retired and replaced by plugins: instructions become a skill, knowledge files become plugin reference files, and custom actions do not migrate. Scheduled retirement is 11 December 2026 (eight days after this record was compiled), so GPTs were still nominally running on 3 December 2026; creation cut-off dates differ by source (25 Sep vs 26 Oct 2026) and Enterprise deferrals to 11 Feb 2027 are reported. I did not see a stated reason from OpenAI.",
+  "change_driver": "unknown",
+  "reported_results": "OpenAI launch post: users had created 'over 3 million custom versions of ChatGPT' (as of Jan 2024). No later official usage or builder-revenue figures found.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/11/06/everything-announced-at-openais-first-developer-event/",
+    "publisher": "TechCrunch",
+    "date": "2023-11-06",
+    "supports": "GPTs announced at DevDay on 6 Nov 2023.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://openai.com/index/introducing-the-gpt-store/?re=true",
+    "publisher": "OpenAI",
+    "date": "2024-01",
+    "supports": "GPT Store launch; 3 million GPTs figure; promise of a Q1 2024 builder revenue programme.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "publisher": "OpenAI Help Center",
+    "date": "2026",
+    "supports": "Retirement FAQ: 'Dec 11, 2026: Scheduled retirement. Custom GPTs stop running.' Plugins named as replacement. Could not open; snippet only.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/",
+    "publisher": "TechRepublic",
+    "date": "2026-10",
+    "supports": "Retirement scheduled 11 Dec 2026; migration details; custom actions do not transfer.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://campustechnology.com/articles/2026/10/05/openai-discontinuing-custom-gpts-and-moving-to-plugin-architecture.aspx",
+    "publisher": "Campus Technology",
+    "date": "2026-10-05",
+    "supports": "Enterprise creation cut-off 26 Oct 2026; deferrals to 11 Feb 2027.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://venturebeat.com/technology/openai-now-accepting-chatgpt-app-submissions-from-third-party-devs-launches",
+    "publisher": "VentureBeat",
+    "date": "2025-12",
+    "supports": "Apps SDK / app directory launched alongside the still-available GPT Store in late 2025.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Retirement plan is from OpenAI's own FAQ but I could only read search snippets; interim dates conflict across sources and the retirement had not yet happened on 3 Dec 2026. Reason for retirement not verified.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Assistants API",
+  "announced": "2023-11",
+  "what_was_built": "A stateful API (assistants, threads, runs) with built-in code interpreter, retrieval/file search and function calling, launched in beta at DevDay 2023 as OpenAI's 'first step' toward agent-like experiences in third-party apps.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "OpenAI deprecated the Assistants API in favour of the Responses API (introduced March 2025) and its docs state it was sunset on 26 August 2026 and is no longer available. The migration guide maps assistants to prompts and threads to conversations; the guide also warns that reusable prompt objects are themselves being deprecated. Azure retired its Assistants API on the same date in favour of Foundry Agents.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/11/06/everything-announced-at-openais-first-developer-event/",
+    "publisher": "TechCrunch",
+    "date": "2023-11-06",
+    "supports": "Assistants API unveiled in beta at DevDay 2023.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/assistants/migration",
+    "publisher": "OpenAI Developers",
+    "date": "2026",
+    "supports": "Docs state the Assistants API was sunset on August 26, 2026; migration path to Responses API. Could not open; snippet only.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://community.openai.com/t/assistants-api-beta-deprecation-august-26-2026-sunset/1354666",
+    "publisher": "OpenAI Developer Community",
+    "date": "2025",
+    "supports": "Deprecation notice with planned shutdown 26 Aug 2026.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/answers/a/12618532",
+    "publisher": "Microsoft Learn",
+    "date": "2026",
+    "supports": "Azure OpenAI Assistants API retired 26 Aug 2026; use Foundry Agents service.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Sunset date consistent across OpenAI docs, community notice and Microsoft; OpenAI pages were not openable in this session (snippets only). I classed it as ended; it could equally be read as replatformed onto the Responses API.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Self-serve fine-tuning API / platform",
+  "announced": "2023-08",
+  "what_was_built": "Self-serve fine-tuning of OpenAI models via API and dashboard, starting with GPT-3.5 Turbo in August 2023 and extended to GPT-4o (August 2024) and reinforcement fine-tuning on o4-mini. OpenAI said thousands of organisations had trained hundreds of thousands of models.",
+  "layers": [
+   "custom_or_finetuned_model"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "OpenAI is winding the platform down in stages: organisations that had never fine-tuned were blocked from 7 May 2026, those with no fine-tuned inference in 60 days from 2 July 2026, and the cut-off for all new self-serve jobs was moved up from 6 January 2027 to 15 December 2026. Inference on existing fine-tuned models continues until the base model is retired. Reported reason (via Tessl's account of OpenAI's developer email): newer models are capable enough that much fine-tuning is unnecessary.",
+  "change_driver": "model_improvement",
+  "reported_results": "OpenAI (April 2024 post): 'thousands of organizations have trained hundreds of thousands of models' since Aug 2023. No shutdown-era usage figures found.",
+  "sources": [
+   {
+    "url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program/?cId=cj",
+    "publisher": "OpenAI",
+    "date": "2024-04",
+    "supports": "Launch history (Aug 2023) and usage claim; page now carries a note that the platform is closed to new users.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "publisher": "OpenAI Developers",
+    "date": "2026",
+    "supports": "Wind-down timeline: 7 May 2026, 2 July 2026, final cut-off moved from 6 Jan 2027 to 15 Dec 2026. Could not open; snippet only.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://community.openai.com/t/openai-s-self-serve-fine-tuning-availability/1380481",
+    "publisher": "OpenAI Developer Community",
+    "date": "2026-05",
+    "supports": "Official availability notice thread. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://tessl.io/blog/openai-shutting-fine-tuning-signals-for-enterprise-ai",
+    "publisher": "Tessl",
+    "date": "2026-05-20",
+    "supports": "Reports OpenAI's email saying its newest models made much fine-tuning unnecessary.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Timeline is from OpenAI's deprecations page via search snippets; the stated reason rests on one secondary report of an email I did not see. A forum reply attributed to OpenAI staff reportedly says fine-tuning 'itself is not being removed' - scope of what survives (e.g. enterprise custom-model programmes) is unverified.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Swarm, succeeded by the Agents SDK",
+  "announced": "2024-10",
+  "what_was_built": "Swarm was an open-source, explicitly experimental and educational Python framework for multi-agent orchestration built around lightweight agents and handoffs, running on Chat Completions.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Swarm's README now says it is replaced by the OpenAI Agents SDK (released March 2025), described as a production-ready evolution of Swarm that OpenAI will actively maintain. The Agents SDK kept growing: an April 2026 update added native sandbox execution and a model-native harness (Python first). So the scaffolding layer was replaced by a heavier supported framework, not removed.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://raw.githubusercontent.com/openai/swarm/HEAD/README.md",
+    "publisher": "OpenAI (GitHub)",
+    "date": "2025",
+    "supports": "Quote: 'Swarm is now replaced by the OpenAI Agents SDK, which is a production-ready evolution of Swarm.'",
+    "access": "fetched"
+   },
+   {
+    "url": "https://www.simonwillison.net/2025/Mar/11/openai-agents-sdk",
+    "publisher": "Simon Willison",
+    "date": "2025-03-11",
+    "supports": "Agents SDK release date (March 2025) and relation to Swarm.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+    "publisher": "OpenAI",
+    "date": "2026-04-15",
+    "supports": "Agents SDK update adding native sandbox execution and harness capabilities. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Replacement statement read directly from the Swarm repository; 2026 SDK update from search snippet of OpenAI's post.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Operator (browser-using agent), folded into ChatGPT agent",
+  "announced": "2025-01",
+  "what_was_built": "A research-preview agent at operator.chatgpt.com that drove its own remote browser (clicking, typing, scrolling) using the Computer-Using Agent model, initially for US ChatGPT Pro users. Launched 23 January 2025, i.e. just outside the 2023-24 window; included because it was a named candidate.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 17 July 2025 OpenAI folded Operator's capabilities into ChatGPT agent and said the standalone site would be deprecated within weeks (secondary sources give 31 August 2025). In July 2026 OpenAI also announced retirement of its Atlas browser (stop date 9 August 2026), moving browser-based agentic work into ChatGPT and Codex. One low-quality source claims ChatGPT agent itself was removed in August 2026; I could not confirm that.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://openai.com/blog/introducing-operator",
+    "publisher": "OpenAI",
+    "date": "2025-01-23",
+    "supports": "Operator launch as research preview; later update on integration into ChatGPT agent. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes",
+    "publisher": "OpenAI Help Center",
+    "date": "2025",
+    "supports": "Operator functionality integrated into ChatGPT agent; operator.chatgpt.com to be deprecated. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+    "publisher": "TechCrunch",
+    "date": "2026-07-09",
+    "supports": "Atlas browser shutdown; agent browsing moved into ChatGPT desktop app, cloud agent and Chrome extension.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://help.openai.com/ro-ro/articles/20001371-chatgpt-atlas-retirement",
+    "publisher": "OpenAI Help Center",
+    "date": "2026",
+    "supports": "Atlas retirement notice (stop date 9 Aug 2026). Could not open.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Operator-to-agent transition is well documented; the exact Operator shutdown date and the current (late 2026) state of ChatGPT agent mode are unverified.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "OpenAI",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: 'harness engineering' with Codex",
+  "announced": "2026-02",
+  "what_was_built": "An OpenAI engineering post (Ryan Lopopolo, 11 Feb 2026) describes an internal team that built and shipped an internal beta product with zero manually written lines of code, all generated by Codex, starting from a first commit in late August 2025. Engineers' work shifted to designing environments, specifying intent, structuring repository documentation and building feedback loops for agents.",
+  "layers": [
+   "process_or_org_redesign",
+   "scaffolding_rag_orchestration_prompting",
+   "evals_and_testing"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "This is an account of a practice rather than a product, and it describes harness and tooling work that remained necessary (structured indexed docs instead of one giant instruction file, agent-to-agent review, feedback loops) rather than scaffolding being deleted. I found no later public update on the experiment. I did not find a first-hand OpenAI statement about deleting Codex harness code as models improved; the January 2026 'Unrolling the Codex agent loop' post describes the harness but, per search summaries, not such cuts.",
+  "change_driver": "not_applicable",
+  "reported_results": "Self-reported by OpenAI (Feb 2026): roughly a million lines of code in about five months, built in an estimated 1/10th of the time of hand-writing. Not independently verified.",
+  "sources": [
+   {
+    "url": "https://openai.com/blog/harness-engineering",
+    "publisher": "OpenAI",
+    "date": "2026-02-11",
+    "supports": "Quote: 'the primary job of our engineering team became enabling the agents to do useful work.' Not opened; snippet only.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://openai.com/index/unrolling-the-codex-agent-loop",
+    "publisher": "OpenAI",
+    "date": "2026-01-23",
+    "supports": "Michael Bolin's description of the Codex harness and agent loop. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Both OpenAI posts were visible only as search snippets (openai.com not reachable); figures are company self-reports.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Tool use (function calling) on the Claude API",
+  "announced": "2024-05",
+  "what_was_built": "Tool use let developers define tools that Claude can call through the Messages API; it reached general availability across Claude 3 models on the Anthropic API, Amazon Bedrock and Vertex AI at the end of May 2024 after a beta.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The core mechanism endured and was extended. In November 2025 Anthropic added 'advanced tool use' betas (tool search tool, programmatic tool calling, tool use examples); the tool reference now lists the tool search tool as GA, and 2026 release notes show programmatic tool calling via code execution without a beta header plus MCP toolsets through the MCP connector.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/tool-use-ga",
+    "publisher": "Anthropic",
+    "date": "2024-05-30",
+    "supports": "Tool use generally available across Claude 3 models (date 30 or 31 May 2024 depending on source). Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://anthropic.com/engineering/advanced-tool-use",
+    "publisher": "Anthropic Engineering",
+    "date": "2025-11-24",
+    "supports": "Three beta features letting Claude discover, learn and execute tools dynamically. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference.md",
+    "publisher": "Claude Platform Docs",
+    "date": "2026",
+    "supports": "Tool search tool listed as GA. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Claude Platform Docs",
+    "date": "2026",
+    "supports": "June-Sept 2026 entries on programmatic tool calling SDK support and MCP toolsets.",
+    "access": "fetched"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Launch and extensions are in Anthropic's own posts and docs; GA date differs by one day between sources.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Computer use tool",
+  "announced": "2024-10",
+  "what_was_built": "A public-beta API tool, launched 22 October 2024 with the upgraded Claude 3.5 Sonnet, that lets Claude operate a computer by viewing screenshots and issuing mouse and keyboard actions. Anthropic called it experimental and at times error-prone at launch.",
+  "layers": [
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "It stayed in beta for almost two years with successive tool versions, then left beta on the Claude API on 19 August 2026 as the computer_toolset_20260801 toolset (no beta header, batched actions), alongside a new browser use tool. A computer-use preview also shipped in the Claude desktop app in March 2026. Some Anthropic doc pages surfaced in search still describe it as beta, which I read as stale or localised copies.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+    "publisher": "Anthropic",
+    "date": "2024-10-22",
+    "supports": "Launch of computer use in public beta; described as experimental. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Claude Platform Docs",
+    "date": "2026-08-19",
+    "supports": "Quote: 'The computer use tool is out of beta on the Claude API as the computer_toolset_20260801 toolset'.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://siliconangle.com/2026/03/23/anthropics-claude-gets-computer-use-capabilities/",
+    "publisher": "SiliconANGLE",
+    "date": "2026-03-23",
+    "supports": "Computer use preview in the Claude desktop app.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Out-of-beta date read directly from Anthropic's release notes; other doc pages seen in search snippets still say beta (conflict noted).",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Model Context Protocol (MCP)",
+  "announced": "2024-11",
+  "what_was_built": "An open protocol, released 25 November 2024 with a spec, SDKs, local server support in Claude Desktop and a repository of pre-built servers, for connecting AI assistants to data sources and tools.",
+  "layers": [
+   "tool_and_system_integration",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "MCP was adopted by competing products (Anthropic lists ChatGPT, Cursor, Gemini, Microsoft Copilot, VS Code) and on 9 December 2025 Anthropic donated it to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI. Secondary reporting describes continued spec revisions through 2026; OpenAI's Apps SDK is reported to build on MCP.",
+  "change_driver": "not_applicable",
+  "reported_results": "Anthropic (Dec 2025): more than 10,000 active public MCP servers and over 97 million monthly SDK downloads across Python and TypeScript.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "publisher": "Anthropic",
+    "date": "2024-11-25",
+    "supports": "Quote: 'a new standard for connecting AI assistants to the systems where data lives'.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+    "publisher": "Anthropic",
+    "date": "2025-12-09",
+    "supports": "Donation to the Agentic AI Foundation; adoption figures and adopter list.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://www.oreilly.com/radar/the-interfaces-are-arriving/",
+    "publisher": "O'Reilly Radar",
+    "date": "2026",
+    "supports": "Secondary account of 2026 spec revisions and vendor GA support. Not opened; details unverified.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Launch and donation read directly from Anthropic posts; adoption figures are Anthropic's own as of Dec 2025, no official 2026 figure found.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Artifacts in Claude",
+  "announced": "2024-06",
+  "what_was_built": "A side-panel workspace in Claude.ai, previewed in June 2024 and made generally available on free and paid plans in August 2024, where Claude renders code, documents, diagrams and small interactive apps next to the conversation.",
+  "layers": [
+   "tool_and_system_integration",
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Artifacts grew from static outputs to shareable AI-powered apps (June 2025) and in 2026 spread to other surfaces: live artifacts in Claude Cowork (April 2026) and artifacts in Claude Code for Team and Enterprise (beta, 18 June 2026). Anthropic's support page says Cowork 'live artifacts' made before 19 August 2026 are a legacy type and newer ones work like standard artifacts.",
+  "change_driver": "not_applicable",
+  "reported_results": "'Tens of millions' of artifacts between June preview and August 2024 GA (press reports); 'over half a billion artifacts' created by June 2025 (Anthropic blog).",
+  "sources": [
+   {
+    "url": "https://venturebeat.com/ai/anthropic-launches-claude-artifacts-generally-for-all-users-mobile",
+    "publisher": "VentureBeat",
+    "date": "2024-08",
+    "supports": "General availability on free and paid plans; tens of millions of artifacts since the June preview.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://claude.com/blog/build-artifacts",
+    "publisher": "Anthropic (Claude blog)",
+    "date": "2025-06-25",
+    "supports": "Quote: 'millions of users have created over half a billion artifacts.' Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://claude.com/resources/articles/artifacts-in-claude-code",
+    "publisher": "Anthropic (Claude)",
+    "date": "2026-06-18",
+    "supports": "Artifacts in Claude Code, beta for Team and Enterprise.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork",
+    "publisher": "Anthropic Support",
+    "date": "2026",
+    "supports": "Live artifacts in Cowork; pre-19 Aug 2026 type distinguished from standard artifacts. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Anthropic's original GA post (anthropic.com/news/artifacts) redirected to a 404 so the 2024 figures rest on press coverage.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Published guidance: 'Building effective agents'",
+  "announced": "2024-12",
+  "what_was_built": "An engineering essay (19 December 2024, Erik S. and Barry Zhang) distilling customer work into a taxonomy of workflows versus agents and advising simple, composable patterns over complex frameworks.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "The post remains online but now carries a note that much of the tooling landscape it describes has changed since December 2024, pointing readers to newer material on Claude Managed Agents. Anthropic followed it with further guidance (context engineering, writing tools for agents, harness design) and with productised scaffolding: Managed Agents gained scheduled deployments, self-hosting and Bedrock availability during 2026. The 'keep it simple' principle is restated in the later posts; the specific tooling advice was superseded.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "publisher": "Anthropic Engineering",
+    "date": "2024-12-19",
+    "supports": "Quote: 'Note: Much of the tooling landscape described in this post has changed since December 2024.'",
+    "access": "fetched"
+   },
+   {
+    "url": "https://anthropic.com/engineering/managed-agents",
+    "publisher": "Anthropic Engineering",
+    "date": "2026-04-08",
+    "supports": "Managed Agents design post that the note points to.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "publisher": "Anthropic Engineering",
+    "date": "2025",
+    "supports": "Follow-up guidance on context engineering. Not opened; date not confirmed.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "publisher": "Claude Platform Docs",
+    "date": "2026",
+    "supports": "Managed Agents entries June-Dec 2026 (scheduled deployments, self-hosted, Bedrock beta).",
+    "access": "fetched"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The editor's note is verified; classifying guidance as 'rebuilt' is my judgement, and the change driver is an interpretation (Anthropic gives no reason beyond 'the landscape has changed').",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: pruning harness and prompt scaffolding as models improved",
+  "announced": "2025-09",
+  "what_was_built": "First-hand accounts by Anthropic staff of agent harnesses for long-running coding and app-building work (context resets, sprint decomposition, planner and evaluator agents) and of Claude Code's system prompt, and of what was removed as newer models arrived. Start date is approximate: the scaffolding described was built around Sonnet 4.5-era models.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "evals_and_testing",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Prithvi Rajasekaran (24 March 2026) reports dropping context resets with Opus 4.5 and the sprint construct with Opus 4.6, while keeping the planner and evaluator because they still added value; the Managed Agents post (8 April 2026) says the resets 'had become dead weight'. A 24 July 2026 Anthropic post says the team removed over 80% of Claude Code's system prompt for newer models, with press reporting no measurable eval loss but also some targeted constraints added back. Counter-evidence in the same sources: harness work shifted rather than vanished, and a May 2026 postmortem committed to per-model evals for every system-prompt change.",
+  "change_driver": "model_improvement",
+  "reported_results": "Over 80% of Claude Code's system prompt removed (Anthropic, July 2026); no prompt diff, eval set or scores were published according to press coverage.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "publisher": "Anthropic Engineering",
+    "date": "2026-03-24",
+    "supports": "Quote: 'every component in a harness encodes an assumption about what the model can't do on its own.' Also: 'I kept both the planner and evaluator'.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://anthropic.com/engineering/managed-agents",
+    "publisher": "Anthropic Engineering",
+    "date": "2026-04-08",
+    "supports": "Quote: 'the resets had become dead weight.'",
+    "access": "fetched"
+   },
+   {
+    "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+    "publisher": "Anthropic (Claude blog)",
+    "date": "2026-07-24",
+    "supports": "Team removed over 80% of Claude Code's system prompt for more advanced models. Redirected to a host I could not reach; snippet only.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/",
+    "publisher": "The Decoder",
+    "date": "2026-07",
+    "supports": "Secondary coverage of the 80% cut and its caveats.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://anthropic.com/engineering/april-23-postmortem",
+    "publisher": "Anthropic Engineering",
+    "date": "2026-05",
+    "supports": "Postmortem committing to per-model evals for Claude Code system prompt changes. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Two of the three primary posts were read directly; the 80% system-prompt claim is from a search snippet of Anthropic's post plus press. Which models the cut applied to is reported inconsistently in secondary coverage.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Anthropic",
+  "industry": "frontier_lab",
+  "initiative": "Internal adoption of Claude / Claude Code by Anthropic staff",
+  "announced": "2025-02",
+  "what_was_built": "Anthropic's own engineers and researchers adopted Claude and Claude Code for daily work; Anthropic published a study (survey of 132 staff in August 2025, 53 interviews, usage data) and a later employment report on the effects. Start date approximate (Claude Code's public research preview).",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "Usage deepened sharply between the two reports. The December 2025 study reported Claude used in about 59% of work with self-reported productivity gains of about 50%; the October 2026 employment report says agent hours overtook human hours in March 2026 and reached 6 to 1 for employee-directed interactive sessions by August, with a falling junior share of technical employment and hiring.",
+  "change_driver": "not_applicable",
+  "reported_results": "Aug 2025 survey: Claude used in 59% of work (up from 28%), +50% self-reported productivity, 27% of assisted work would not otherwise have been done, 67% more merged PRs per engineer per day. Oct 2026 report: commits per engineer 5x in six months (through spring 2026); junior share of technical employment 21% to 14% since early 2025.",
+  "sources": [
+   {
+    "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+    "publisher": "Anthropic",
+    "date": "2025-12-02",
+    "supports": "Quote: 'We surveyed 132 Anthropic engineers and researchers'; usage and productivity figures.",
+    "access": "fetched"
+   },
+   {
+    "url": "https://anthropic.com/research/employment-at-anthropic",
+    "publisher": "Anthropic",
+    "date": "2026-10-16",
+    "supports": "Quote: 'Agent hours worked outnumber human hours 6 to 1.' Employment-mix figures.",
+    "access": "fetched"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Both reports read directly; all figures are Anthropic's own and largely self-reported or internal telemetry.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Bard, renamed Gemini (consumer assistant)",
+  "announced": "2023-03",
+  "what_was_built": "Google's consumer chatbot Bard, launched in 2023, was renamed Gemini on 8 February 2024 with a mobile app and a paid Gemini Advanced tier on Ultra 1.0. (Bard's original March 2023 launch date is from general knowledge, not sourced in this run.)",
+  "layers": [
+   "vendor_product_adoption",
+   "custom_or_finetuned_model"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The product continued under the Gemini name and grew into Google's fastest-growing product by its own account: 400 million monthly users in May 2025, 750 million by Q4 2025 results, 900 million at I/O in May 2026 and over 1 billion announced on 11 August 2026. Google has not published how it defines a monthly active user.",
+  "change_driver": "not_applicable",
+  "reported_results": "Gemini app: over 1 billion monthly active users (Google, 11 Aug 2026); 400M in May 2025.",
+  "sources": [
+   {
+    "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/",
+    "publisher": "Google",
+    "date": "2024-02-08",
+    "supports": "'Bard becomes Gemini' rename, Ultra 1.0 and mobile app. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/",
+    "publisher": "Google",
+    "date": "2026-08-11",
+    "supports": "Gemini app passes 1 billion monthly users. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/23/google-closes-in-on-another-billion-user-product-with-gemini/",
+    "publisher": "TechCrunch",
+    "date": "2026-07-23",
+    "supports": "950 million MAU at Q2 2026 earnings; growth path.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Rename and user milestones are from Google's own posts (seen in search results; blog.google not reachable for fetch).",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Bard Extensions (connections to Gmail, Docs, Drive, Maps, YouTube)",
+  "announced": "2023-09",
+  "what_was_built": "Launched 19 September 2023 in English, Extensions let Bard pull information from Gmail, Docs, Drive, Maps, YouTube and Google Flights/hotels into a conversation, with Workspace extensions opt-in.",
+  "layers": [
+   "data_and_context_access",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The feature survived the Bard-to-Gemini rename, was renamed from 'Extensions' to 'apps' in March 2025 (Google said functionality was unchanged) and later 'Connected Apps'. Google was still adding connected apps and services in August 2026.",
+  "change_driver": "not_applicable",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://blog.google/products/gemini/google-bard-new-features-update-sept-2023/",
+    "publisher": "Google",
+    "date": "2023-09-19",
+    "supports": "Bard Extensions launch. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://9to5google.com/2025/03/03/gemini-apps-extensions-rename/",
+    "publisher": "9to5Google",
+    "date": "2025-03-03",
+    "supports": "Extensions renamed 'apps'.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026/",
+    "publisher": "Google",
+    "date": "2026-08",
+    "supports": "New connected apps and services added to Gemini. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Continuity is clear from naming history; no usage figures, and I did not read the August 2026 post's content.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Duet AI for Google Workspace, later Gemini for Workspace",
+  "announced": "2023-08",
+  "what_was_built": "A paid generative-AI add-on for Workspace (writing in Gmail and Docs, meeting summaries, Sheets and Slides help) that went generally available on 29 August 2023 at $30 per user per month for enterprises.",
+  "layers": [
+   "vendor_product_adoption",
+   "data_and_context_access"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "Rebranded Gemini for Google Workspace on 21 February 2024 with Business ($20) and Enterprise ($30) add-ons. In January 2025 Google stopped selling the add-ons and bundled the AI features into Workspace Business and Enterprise plans with a roughly $2 per user price rise (new customers from 16 Jan 2025). Google framed this as expanding AI to more customers; PCWorld characterised it as Google being unable to sell the add-on. The motive is therefore contested and I record the driver as unknown.",
+  "change_driver": "unknown",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://www.cnbc.com/2023/08/29/google-will-charge-enterprises-30-a-month-for-duet-ai-in-workspace.html",
+    "publisher": "CNBC",
+    "date": "2023-08-29",
+    "supports": "Duet AI GA and $30 per user per month enterprise pricing.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://9to5google.com/2024/02/21/google-workspace-gemini/",
+    "publisher": "9to5Google",
+    "date": "2024-02-21",
+    "supports": "Duet AI rebranded as Gemini for Workspace; Business and Enterprise add-ons.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html?m=1",
+    "publisher": "Google Workspace Updates",
+    "date": "2025-01-15",
+    "supports": "AI included in Business and Enterprise plans 'without the need to purchase an add-on'; pricing adjustments.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.pcworld.com/article/2578255/google-couldnt-sell-ai-for-workspace-so-it-upped-the-price-and-bundled.html",
+    "publisher": "PCWorld",
+    "date": "2025-01",
+    "supports": "Critical reading: bundling followed weak add-on sales (interpretation, not a Google statement).",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Sequence of events well sourced; the reason for the packaging change differs between Google and press, and I found no seat or usage figures.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "NotebookLM (Project Tailwind), now Gemini Notebook",
+  "announced": "2023-05",
+  "what_was_built": "A source-grounded research notebook introduced at Google I/O 2023 as Project Tailwind: users upload documents and query, summarise and transform them. Audio Overviews were added in September 2024 and an enterprise version in December 2024.",
+  "layers": [
+   "data_and_context_access",
+   "scaffolding_rag_orchestration_prompting",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The product kept expanding (NotebookLM Plus in Workspace, video overviews and reports in March 2026, notebooks usable inside the Gemini app) and was renamed Gemini Notebook on 16 July 2026, remaining a standalone product with cross-app syncing. Google says it will also bring notebooks into AI Mode in Search.",
+  "change_driver": "not_applicable",
+  "reported_results": "Google (July 2026): more than 30 million people and over 600,000 organisations using it.",
+  "sources": [
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?authuser=0",
+    "publisher": "Google",
+    "date": "2026-07-16",
+    "supports": "'NotebookLM is now Gemini Notebook'; origin as Project Tailwind at I/O 2023; user and organisation counts. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://techcrunch.com/2024/12/13/google-debuts-notebooklm-for-enterprise",
+    "publisher": "TechCrunch",
+    "date": "2024-12-13",
+    "supports": "NotebookLM for enterprise launch.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html",
+    "publisher": "Google Workspace Updates",
+    "date": "2026-03-20",
+    "supports": "March 2026 feature expansion (audio/video overviews and reports from chat).",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Rename and usage figures are from Google's own post as shown in search results (not fetched).",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Vertex AI Agent Builder",
+  "announced": "2024-04",
+  "what_was_built": "Announced 9 April 2024 at Cloud Next, Agent Builder combined Vertex AI Search and Conversation with no-code and code-first tools for building grounded generative-AI agents on Google Cloud.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "At Cloud Next on 22 April 2026 Google folded Vertex AI and Agent Builder into the 'Gemini Enterprise Agent Platform'; the Agent Builder docs now say it 'has transitioned to become part of' that platform, with redirects for old links, and Agentspace was absorbed into Gemini Enterprise. This reads as consolidation and rebranding of agent tooling rather than removal; how much underlying functionality changed is not something I verified.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/build-generative-ai-experiences-with-vertex-ai-agent-builder",
+    "publisher": "Google Cloud",
+    "date": "2024-04-09",
+    "supports": "Launch announcement of Vertex AI Agent Builder. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://docs.cloud.google.com/agent-builder?hl=en",
+    "publisher": "Google Cloud Docs",
+    "date": "2026",
+    "supports": "Quote: 'Agent Builder has transitioned to become part of Gemini Enterprise Agent Platform.' Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform",
+    "publisher": "Google Cloud",
+    "date": "2026-04-22",
+    "supports": "Introduction of Gemini Enterprise Agent Platform. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://campustechnology.com/articles/2026/05/04/google-intros-new-gemini-enterprise-agent-platform.aspx",
+    "publisher": "Campus Technology",
+    "date": "2026-05-04",
+    "supports": "Secondary coverage describing it as an evolution of Vertex AI.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Renaming is documented by Google; I could not open the release notes, so product-level detail (e.g. Vertex AI Search renaming) is unverified.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Google / Google DeepMind",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: AI-generated code at Google",
+  "announced": "2024-10",
+  "what_was_built": "Google engineers use internal AI coding tools, with output reviewed and accepted by engineers; Sundar Pichai first quantified this on the Q3 2024 earnings call as more than a quarter of all new code.",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The disclosed share rose from over 25% (October 2024) to over 30% (April 2025), about 50% (autumn 2025) and 75% of new code 'AI-generated and approved by engineers' (April 2026), with Pichai describing a shift to agentic workflows. On the Q3 2026 call the code-share figure was not repeated; Pichai instead cited teams using an internal model ('Argon') to ship more code with fewer errors.",
+  "change_driver": "not_applicable",
+  "reported_results": "75% of new code AI-generated and engineer-approved (Pichai, April 2026), up from >25% (Oct 2024). Q3 2026: reported 35% more code with 30% fewer errors for teams using 'Argon' (per search summary of transcript; not opened). Google has not disclosed rejection or rewrite rates.",
+  "sources": [
+   {
+    "url": "https://fortune.com/2024/10/30/googles-code-ai-sundar-pichai/",
+    "publisher": "Fortune",
+    "date": "2024-10-30",
+    "supports": "More than a quarter of new code at Google generated by AI, reviewed by engineers.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated",
+    "publisher": "Semafor",
+    "date": "2026-04-24",
+    "supports": "Quote: '75% of all new code at Google is now AI-generated and approved by engineers, up from 50% last fall'.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+    "publisher": "Google",
+    "date": "2026-10-28",
+    "supports": "Q3 2026 CEO remarks on teams using Argon to write and optimise code. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Headline percentages are CEO statements relayed by press; the metric's definition is not public and the Q3 2026 detail comes from a search summary only.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Bing Chat, rebranded Microsoft Copilot (consumer)",
+  "announced": "2023-02",
+  "what_was_built": "The GPT-4-based chat assistant launched in Bing in early 2023 was renamed Copilot at Ignite on 15 November 2023, with Bing Chat Enterprise also folded under the Copilot name and general availability from 1 December 2023.",
+  "layers": [
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "The consumer Copilot continued but was repeatedly reorganised. On 17 March 2026 Microsoft unified consumer and commercial Copilot under Jacob Andreou and narrowed Mustafa Suleyman's role to models and superintelligence; in August 2026 Fortune reported Microsoft beginning to merge the consumer and enterprise Copilot apps. Third-party estimates put consumer usage far behind ChatGPT and Gemini, while Microsoft cites its own, differently defined growth metrics.",
+  "change_driver": "organisational",
+  "reported_results": "Sensor Tower estimate reported by Fortune: about 6 million daily active users for the Copilot app in Feb 2026 (vs 440M ChatGPT, 82M Gemini). Microsoft (Jan 2026 earnings call): Copilot app daily users up nearly 3x year on year. These are not comparable measures.",
+  "sources": [
+   {
+    "url": "https://www.engadget.com/microsoft-rebrands-its-ai-powered-bing-chat-as-copilot-160027250.html",
+    "publisher": "Engadget",
+    "date": "2023-11-15",
+    "supports": "Bing Chat rebranded as Copilot at Ignite 2023.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update",
+    "publisher": "Microsoft",
+    "date": "2026-03-17",
+    "supports": "Copilot leadership update unifying consumer and commercial efforts. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://fortune.com/2026/05/21/microsoft-copilot-ai-openai-satya-nadella-gemini-claude/",
+    "publisher": "Fortune",
+    "date": "2026-05-21",
+    "supports": "Usage estimates and context on Copilot's position.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://fortune.com/2026/08/13/microsoft-begins-merge-consumer-and-enterprise-copilot-ai-apps/",
+    "publisher": "Fortune",
+    "date": "2026-08-13",
+    "supports": "Microsoft begins merging consumer and enterprise Copilot apps.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Rebrand and reorganisation are well reported; usage numbers conflict by source and definition, and the 'organisational' driver is my reading of the reorganisation coverage.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Copilot GPT Builder (consumer Copilot Pro)",
+  "announced": "2024-03",
+  "what_was_built": "A feature for $20-per-month Copilot Pro subscribers, launched around March 2024, to build custom 'Copilot GPTs' with their own instructions, mirroring OpenAI's custom GPTs.",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "Microsoft retired it after roughly three months: creation was removed from 10 July 2024 and all GPTs, Microsoft's and customers', were deleted with their data by 14 July 2024. Microsoft's stated reason was a shift of GPT work to commercial and enterprise scenarios and a stop to GPT efforts in consumer Copilot.",
+  "change_driver": "organisational",
+  "reported_results": null,
+  "sources": [
+   {
+    "url": "https://support.microsoft.com/fr-fr/microsoft-copilot/gpt-builder-has-been-retired",
+    "publisher": "Microsoft Support",
+    "date": "2024-07",
+    "supports": "Retirement notice: GPT creation and use removed with associated data on 14 July 2024. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://venturebeat.com/ai/microsoft-kills-off-copilot-gpt-builder-after-just-3-months",
+    "publisher": "VentureBeat",
+    "date": "2024-06",
+    "supports": "Quote: 'we are shifting our focus on GPTs to Commercial and Enterprise scenarios and are stopping GPT efforts in consumer Copilot.'",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://redmondmag.com/Articles/2024/06/12/Microsoft-Killing-GPT-Builder.aspx",
+    "publisher": "Redmond Magazine",
+    "date": "2024-06-12",
+    "supports": "Timeline: creation ends 10 July, deletion 10-14 July 2024.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Consistent across Microsoft's support notice and multiple outlets; exact launch month is approximate. Driver is Microsoft's stated strategic refocus; adoption figures were never published.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "AutoGen and Semantic Kernel, succeeded by Microsoft Agent Framework",
+  "announced": "2023-09",
+  "what_was_built": "Two open-source agent/orchestration frameworks: Semantic Kernel (an SDK for integrating LLMs into apps via plugins and planners) and AutoGen (Microsoft Research, 25 September 2023; multi-agent conversation framework).",
+  "layers": [
+   "scaffolding_rag_orchestration_prompting",
+   "tool_and_system_integration"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 1-2 October 2025 Microsoft announced Microsoft Agent Framework as the unified successor; AutoGen's maintainer said it keeps receiving critical fixes but no significant new features. Agent Framework reached 1.0 GA on 3 April 2026 (some outlets say 2 April) for .NET and Python with migration guides; Microsoft says Semantic Kernel v1.x remains supported. No end-of-support date for either predecessor was found.",
+  "change_driver": "vendor_or_product_switch",
+  "reported_results": "AutoGen launch post claimed 3x-10x fewer manual interactions and more than 4x less coding effort in example applications (Sept 2023). No comparable Agent Framework figures found.",
+  "sources": [
+   {
+    "url": "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications",
+    "publisher": "Microsoft Research",
+    "date": "2023-09-25",
+    "supports": "AutoGen introduction. Not opened.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://github.com/microsoft/autogen/discussions/7066",
+    "publisher": "Microsoft AutoGen (GitHub)",
+    "date": "2025-10-02",
+    "supports": "Quote: 'AutoGen and Semantic Kernel are merging into a single, unified framework under the name Microsoft Agent Framework.'",
+    "access": "fetched"
+   },
+   {
+    "url": "https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/",
+    "publisher": "Microsoft DevBlogs",
+    "date": "2025-10",
+    "supports": "Agent Framework as successor to Semantic Kernel; SK v1.x support continues. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/",
+    "publisher": "Microsoft DevBlogs",
+    "date": "2026-04-03",
+    "supports": "Agent Framework 1.0 release. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://visualstudiomagazine.com/articles/2026/04/06/microsoft-ships-production-ready-agent-framework-1-0-for-net-and-python.aspx",
+    "publisher": "Visual Studio Magazine",
+    "date": "2026-04-06",
+    "supports": "1.0 release coverage; status of AutoGen and Semantic Kernel.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "high",
+  "confidence_note": "Merger statement read directly from the AutoGen repository; secondary sources differ on whether Semantic Kernel is 'active' or 'maintenance mode'. Semantic Kernel's own launch date was not sourced.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Microsoft",
+  "industry": "frontier_lab",
+  "initiative": "Internal practice: share of Microsoft code written by AI",
+  "announced": "2025-04",
+  "what_was_built": "Satya Nadella said at Meta's LlamaCon (29 April 2025) that maybe 20-30% of the code in Microsoft's repositories was written by software, with internal acceptance rates of AI suggestions around 30-40%.",
+  "layers": [
+   "vendor_product_adoption",
+   "process_or_org_redesign"
+  ],
+  "status_late_2026": "no_public_followup",
+  "what_changed": "I found no 2026 update to this figure and no published Microsoft account of how its own engineering practice or harness tooling changed. Recorded as no public follow-up rather than inferring a trend.",
+  "change_driver": "not_applicable",
+  "reported_results": "'Maybe 20%, 30% of the code that is inside of our repos today' (Nadella, April 2025; a rough estimate by his own framing).",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2025/04/29/microsoft-ceo-says-up-to-30-of-the-companys-code-was-written-by-ai/embed/",
+    "publisher": "TechCrunch",
+    "date": "2025-04-29",
+    "supports": "Nadella's 20-30% statement.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-microsoft-meta-code-written-by-ai/",
+    "publisher": "TechRepublic",
+    "date": "2025-04",
+    "supports": "Corroboration and acceptance-rate detail.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Single CEO estimate; absence of follow-up reflects two searches, not an exhaustive review.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Meta",
+  "industry": "frontier_lab",
+  "initiative": "Celebrity AI personas (28 AI characters)",
+  "announced": "2023-09",
+  "what_was_built": "At Connect on 27 September 2023 Meta launched 28 AI characters in US beta on WhatsApp, Messenger and Instagram, many using the likenesses of celebrities such as Snoop Dogg, Tom Brady, Kendall Jenner, Paris Hilton and MrBeast.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "vendor_product_adoption"
+  ],
+  "status_late_2026": "ended_or_dropped",
+  "what_changed": "Meta retired the celebrity bots in mid-2024, under a year after launch, and pointed users to AI Studio for building custom characters; remaining Meta-made AI profiles were removed in January 2025 after user criticism. AI Studio in turn stopped accepting new or edited characters per a 10 August 2026 update to Meta's own post, citing a focus on experiences powered by Muse Spark. Press attributed the 2024 retirement to weak engagement; I did not see a Meta statement giving that reason.",
+  "change_driver": "low_adoption",
+  "reported_results": "Press reports (not confirmed by Meta) of payments of up to $5 million to celebrities for likeness rights.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/09/27/meta-mr-beast-paris-hilton-celebrity-ais-llama-2",
+    "publisher": "TechCrunch",
+    "date": "2023-09-27",
+    "supports": "Launch of 28 celebrity-based AI characters at Connect 2023.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.socialmediatoday.com/news/meta-retires-its-celebrity-styled-ai-bots/722974/",
+    "publisher": "Social Media Today",
+    "date": "2024-07",
+    "supports": "Celebrity bots retired; replaced by AI Studio.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.nbcnews.com/tech/social-media/meta-ai-insta-shuts-character-instagram-fb-accounts-user-outcry-rcna186177",
+    "publisher": "NBC News",
+    "date": "2025-01",
+    "supports": "Remaining AI character accounts removed after user outcry.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://about.fb.com/news/2024/07/create-your-own-custom-ai-with-ai-studio/amp/",
+    "publisher": "Meta",
+    "date": "2026-08-10",
+    "supports": "Update: new AI Studio characters can no longer be created or edited; focus on Muse Spark. Not opened.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Shutdown is well reported, but 'low adoption' is press characterisation and sources differ on whether all 28 profiles were deleted in 2024 or only in January 2025.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Meta",
+  "industry": "frontier_lab",
+  "initiative": "Llama open-weights model strategy",
+  "announced": "2023-07",
+  "what_was_built": "Meta released successive Llama models with openly downloadable weights as its core generative-AI strategy through 2023-24, positioning itself as the leading open-model provider. (Start date approximate; the Llama 2 open release was not separately sourced in this run.)",
+  "layers": [
+   "custom_or_finetuned_model"
+  ],
+  "status_late_2026": "rebuilt_or_replatformed",
+  "what_changed": "On 8 April 2026 Meta Superintelligence Labs launched Muse Spark as a closed model available via private API preview, widely reported as a break from the Llama approach. Meta is reported to have said it hopes to release future versions openly and is developing open-weight models, with no timeline; commentators disagree on whether the closure is temporary. Reasons offered in coverage (competitive liability, Llama performance) are outside commentary, not Meta statements.",
+  "change_driver": "unknown",
+  "reported_results": "Secondary sources cite about 1.2 billion Llama downloads by early 2026 (not verified against a Meta source).",
+  "sources": [
+   {
+    "url": "https://www.deeplearning.ai/the-batch/with-muse-spark-meta-pivots-away-from-its-open-weights-llama-strategy",
+    "publisher": "DeepLearning.AI The Batch",
+    "date": "2026-04",
+    "supports": "Muse Spark as a pivot away from open-weights Llama strategy.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://thenextweb.com/news/meta-muse-spark-msl-first-model",
+    "publisher": "The Next Web",
+    "date": "2026-04-08",
+    "supports": "Muse Spark launch by Meta Superintelligence Labs.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://rits.shanghai.nyu.edu/ai/meta-hasnt-given-up-on-open-source-muse-spark-launches-as-open-weight-plans-continue",
+    "publisher": "NYU Shanghai RITS",
+    "date": "2026",
+    "supports": "Counter-view: Meta says open-weight plans continue.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "low",
+  "confidence_note": "No Meta primary source was reachable; status of Llama itself (maintained, frozen or superseded) and Meta's reasons are unverified and contested.",
+  "cohort": "frontier_lab"
+ },
+ {
+  "company": "Cohere",
+  "industry": "frontier_lab",
+  "initiative": "Strategy shift from larger foundation models to customised models and the North platform",
+  "announced": "2024-12",
+  "what_was_built": "In a year-end 2024 investor memo reported by Reuters (5 December 2024), CEO Aidan Gomez said Cohere would prioritise tailored models for enterprise customers over ever-larger foundation models; on 9 January 2025 it opened early access to North, a secure agent workspace deployable in a customer's cloud or on-premises.",
+  "layers": [
+   "custom_or_finetuned_model",
+   "scaffolding_rag_orchestration_prompting",
+   "data_and_context_access",
+   "governance_and_controls"
+  ],
+  "status_late_2026": "scaled",
+  "what_changed": "The pivot held and expanded: North went generally available, became model-agnostic, and a rebuilt North 2 was announced in October 2026. Reuters-syndicated coverage says about 85% of revenue comes from private deployments; in 2026 Cohere agreed to combine with Aleph Alpha (partnership announced April 2026, merger agreement reported 16 September 2026). Reasons given in 2024: bigger models do not always yield better results, and the approach is more capital-efficient.",
+  "change_driver": "cost",
+  "reported_results": "About $240M revenue for 2025 (TechCrunch, Feb 2026); ~85% of business from private deployments (company, via Reuters). A 165% ARR growth figure for Q3 2026 appears in aggregator sources only and is unverified.",
+  "sources": [
+   {
+    "url": "https://www.thestar.com.my/tech/tech-news/2024/12/05/ai-startup-cohere-to-prioritize-customized-over-larger-models-in-enterprise-push",
+    "publisher": "Reuters via The Star",
+    "date": "2024-12-05",
+    "supports": "Cohere to prioritise customised over larger models; reasons given.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.techtarget.com/searchEnterpriseAI/news/366617900/Cohere-makes-enterprise-play-with-AI-workspace-platform",
+    "publisher": "TechTarget",
+    "date": "2025-01",
+    "supports": "North early access launched 9 January 2025.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://www.techcrunch.com/2026/02/13/coheres-240m-year-sets-stage-for-ipo/",
+    "publisher": "TechCrunch",
+    "date": "2026-02-13",
+    "supports": "$240M 2025 revenue. Could not open.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://hpcwire.com/aiwire/2026/10/05/cohere-introduces-north-2-with-expanded-enterprise-ai-agent-capabilities",
+    "publisher": "HPCwire AIwire",
+    "date": "2026-10-05",
+    "supports": "North 2 announcement.",
+    "access": "search_result_only"
+   },
+   {
+    "url": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/",
+    "publisher": "SiliconANGLE",
+    "date": "2026-09-16",
+    "supports": "Cohere and Aleph Alpha merger agreement.",
+    "access": "search_result_only"
+   }
+  ],
+  "confidence": "medium",
+  "confidence_note": "No Cohere primary source was read; the change driver ('cost') simplifies two stated reasons (capital efficiency and diminishing returns from model size). Aleph Alpha deal dates differ by source (April vs September 2026).",
+  "cohort": "frontier_lab"
+ }
+]

@@ -11,10 +11,13 @@
 | 2026-11-30 | December stays private: no posting, no external users | Pilot first |
 | 2026-11-30 | Company first: a one-document profile (four functions, their processes, P&L, leadership), then an AI opportunity map, then build | The company is the fixed stage for 52 weeks of problems; the profile stays at scaffold depth |
 | 2026-11-30 | The project doubles as a published playbook for AI transformation, told through Atlas | Readers get the method and the builds together; realism and stated limits keep it credible |
+| 2026-12-04 | Direction changed to a standalone long-form piece on the enterprise as the agent's harness, with Atlas as the experiment; the weekly-tools plan, the playbook framing and the book-sequel idea are dropped | The owner's separate working thread reached this through several rejected alternatives; it has the clearest open contribution |
+| 2026-12-04 | The piece is solo, is not a sequel to the earlier book, and avoids that book's vocabulary | Avoids ownership conflict |
 
 ## Proposed, not yet decided
 
 | Topic | Proposal |
 | --- | --- |
-| Stack for the slice | Python with SQLite and plain scripts; add a web UI only when an experiment needs one |
+| Stack for the pilot | Python with SQLite and plain scripts; add a web UI only when an experiment needs one |
+| Pilot | One workflow, about 20 scenarios, three model tiers, layers tested one at a time; see `ROADMAP.md` |
 | Agent team | Three roles: researcher (public sources into Atlas facts), builder, and a skeptic that checks integrity and challenges results |

@@ -17,15 +17,18 @@ Do not build ahead of the roadmap or add scope that was not asked for.
 - Atlas must work with all AI removed. AI is added on top and measured against that baseline.
 - This is applied work, not academic research. Prefer a working result with a number over a survey.
 
-## The public lens
+## The current direction
 
-Everything here is also raw material for published writing (Substack, LinkedIn, X) from 2027. The through-line is a **playbook for running an AI transformation, shown on one fictional company**: here is the company, its people and its problems, and here is how AI would be applied to it step by step.
+The project now serves one standalone long-form piece: **the enterprise is the agent's harness**. Its question is what makes one enterprise structurally better than another at turning AI into economic value. Atlas is the experimental environment for it: the same company in three operating models (traditional, digitally mature, machine-operable), given identical business events, measured with the same models.
 
-- Two kinds of output feed the writing: **playbook steps** (how to choose where AI goes, size it, win over leadership, measure it) and **builds** (one use case or tool at a time, with a result).
-- The reader is both the leader deciding where to invest and the builder doing the work. Explain the reasoning behind each choice, not just the choice.
-- Keep Atlas as realistic as a real company of its kind. When something is easy only because Atlas is fictional (clean data, invented numbers, no politics), say so and note what would be harder in reality.
+- The full working context, prior art, evidence dataset and standing constraints are in `private/enterprise-ai-thesis/`. Read `CONTEXT.md` there first, then `updates.md`.
+- The experiment is the centre of the piece. Organisational architecture is the variable; the company, its events and the model are held fixed.
+- Guard against a baked-in result: the digitally mature variant is the fair baseline, each harness layer is tested separately, correct answers are computed by rule, and hypotheses are written down before any run.
+- The piece is solo and is not a sequel to the author's earlier book. Do not use that book's frameworks or vocabulary; the terms to avoid are listed in section 2 of `private/enterprise-ai-thesis/CONTEXT.md`.
+- The reader is the enterprise AI leader. Explain the reasoning behind each choice, and when something is easy only because Atlas is fictional, say so.
 - The owner wants to be challenged. Push back on weak reasoning before agreeing.
-- Capture what was learned and what was surprising as the work happens; those notes become the articles.
+- In web searches and briefs to other agents, never include the author's name, employer, book or this project's name.
+- Nothing is posted until the owner says so. The first reader is a named reviewer, for reaction.
 
 ## The privacy boundary
 

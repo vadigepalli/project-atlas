@@ -1,0 +1,1926 @@
+[
+  {
+    "company": "Walmart",
+    "industry": "Retail",
+    "initiative": "My Assistant (gen-AI assistant for corporate associates)",
+    "announced": "2023-08",
+    "in_window": true,
+    "what_was_built": "Internal gen-AI assistant for US campus (corporate) associates, introduced to 50,000 of them in 2023 and 'loaded with Walmart-specific knowledge'; Walmart says its first gen-AI associate tool went 'from vision to viable in about 60 days' and that all its AI tools run on its proprietary Element machine-learning platform. Not verified from a page: that it sits in the Me@Campus app and uses third-party LLMs from an undisclosed vendor (Axios, blocked).",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Assistant for drafting, summarising and ideation for campus associates.",
+        "fate": "extended",
+        "fate_date": "2024-01",
+        "stated_reason": "Walmart: gen AI can 'power productivity' across the global business",
+        "evidence_url": "https://corporate.walmart.com/news/2024/01/09/walmarts-expanding-one-of-a-kind-associate-genai-tool-to-11-countries-in-2024"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Walmart-specific knowledge loaded into the tool, with native-language use in new markets.",
+        "fate": "kept",
+        "fate_date": "2024-01",
+        "stated_reason": null,
+        "evidence_url": "https://corporate.walmart.com/news/2024/01/09/walmarts-expanding-one-of-a-kind-associate-genai-tool-to-11-countries-in-2024"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Third-party LLMs behind the assistant (vendor not named).",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://axios.com/2023/08/30/walmart-generative-ai-app"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Element, Walmart's proprietary ML platform on which its AI tools are deployed.",
+        "fate": "kept",
+        "fate_date": "2025-06",
+        "stated_reason": null,
+        "evidence_url": "https://corporate.walmart.com/news/2025/06/24/walmart-unveils-new-ai-powered-tools-to-empower-1-5-million-associates/"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Consolidation of associate AI tools under an 'associate agent' super agent.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Kumar: multiple agents 'can quickly become overwhelming and confusing' (says nothing about My Assistant by name)",
+        "evidence_url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/all-in-on-agents.html"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "January 2024: access extended to associates in further countries (11 in total), in their native languages. June 2025: Walmart's own release still lists MyAssistant as its 'AI-powered creative partner for corporate associates'. July 2025: Walmart announced four super agents; Retail Dive describes the associate agent as store-centric, with a benefits sub-agent and a workforce-data sub-agent. No page read says My Assistant was folded into the associate agent or retired; a January 2026 trade article (search result only) still describes My Assistant as a tool in use. First-pass status 'rebuilt_or_replatformed' was not supported and is changed.",
+    "change_driver": "not_applicable",
+    "reported_results": "50,000 US campus associates (2023); 25,000 international associates expected to gain access in 2024 (Walmart). The '900,000 users / 3 million questions' figure belongs to a different, older conversational AI tool for store associates, not My Assistant; Walmart's release says 'over 3 million queries per day', Retail Dive says 3 million per week.",
+    "sources": [
+      {
+        "url": "https://axios.com/2023/08/30/walmart-generative-ai-app",
+        "publisher": "Axios",
+        "date": "2023-08-30",
+        "supports": "Launch to ~50,000 non-store employees; third-party LLMs, vendor undisclosed.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://corporate.walmart.com/news/2024/01/09/walmarts-expanding-one-of-a-kind-associate-genai-tool-to-11-countries-in-2024",
+        "publisher": "Walmart (corporate newsroom)",
+        "date": "2024-01-09",
+        "supports": "My Assistant first given to 50,000 US campus associates in 2023; extended to more countries; 25,000 international associates expected.",
+        "access": "fetched_and_read",
+        "quote": "We first introduced this tool, known as My Assistant, to 50,000 campus associates in the U.S. last year."
+      },
+      {
+        "url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/all-in-on-agents.html",
+        "publisher": "Walmart Global Tech blog (Suresh Kumar)",
+        "date": "2025-07-24",
+        "supports": "Four super agents; associate agent brings schedules and sales data into one place.",
+        "access": "fetched_and_read",
+        "quote": "Our associate agent brings everything into one place—from schedules to sales data—saving time and letting teams focus on what matters most."
+      },
+      {
+        "url": "https://www.retaildive.com/news/walmart-artificial-intelligence-ai-super-agents-retail-associates/753996/",
+        "publisher": "Retail Dive",
+        "date": "2025-07-25",
+        "supports": "Associate super agent described as store-centric; 900,000 associates / 3 million questions per week on the conversational AI tool.",
+        "access": "fetched_and_read",
+        "quote": "With 900,000 associates already asking 3 million questions per week using the company’s conversational AI tool, Walmart is now aiming to consolidate its AI capabilities."
+      },
+      {
+        "url": "https://corporate.walmart.com/news/2025/06/24/walmart-unveils-new-ai-powered-tools-to-empower-1-5-million-associates/",
+        "publisher": "Walmart (corporate newsroom)",
+        "date": "2025-06-24",
+        "supports": "Store-associate AI tools; conversational AI with 900,000 weekly users and 3 million queries per day; MyAssistant still listed as the corporate-associate tool; Element platform.",
+        "access": "fetched_and_read",
+        "quote": "With more than 900,000 weekly users and over 3 million queries per day, Walmart’s conversational AI has become an essential resource for associates."
+      },
+      {
+        "url": "https://www.digitalcommerce360.com/2026/01/08/how-walmart-is-using-ai/",
+        "publisher": "Digital Commerce 360",
+        "date": "2026-01-08",
+        "supports": "Describes My Assistant as a tool associates use (per search-result summary).",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Walmart's own pages were read and confirm launch scale, the 2024 expansion and that MyAssistant was still a named tool in June 2025. Its state after January 2026 and any relation to the associate super agent are not confirmed by any page read. Axios launch details not re-verified (blocked)."
+  },
+  {
+    "company": "Walmart",
+    "industry": "Retail",
+    "initiative": "Wallaby retail-specific LLMs and the customer shopping assistant (became Sparky)",
+    "announced": "2024-10 (Wallaby debuted 9 October 2024); Sparky introduced 2025-06-06",
+    "in_window": true,
+    "what_was_built": "Wallaby: a set of retail-specific LLMs trained on decades of Walmart data, tested internally in October 2024, with customer experiences planned for the US by end of 2025 and use by Walmart International for recommendations in Canada and Mexico; Walmart said it would combine Wallaby with other models per application. Sparky: customer gen-AI shopping assistant in the Walmart app, introduced June 2025, described as trained with retail-specific LLMs that drive task agents whose results Sparky stitches together.",
+    "layers": [
+      "custom_or_finetuned_model",
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "tool_and_system_integration"
+    ],
+    "components": [
+      {
+        "layer": "custom_or_finetuned_model",
+        "description": "Wallaby family of retail-specific LLMs trained on Walmart data.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Walmart has not disclosed which LLM underpins Sparky (eWeek)",
+        "evidence_url": "https://www.eweek.com/news/walmart-ai-chatbot-sparky-boosts-sales/"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Task agents (item comparison, personalisation, journey completion) whose outputs Sparky combines.",
+        "fate": "extended",
+        "fate_date": "2025-07",
+        "stated_reason": "Made the customer 'super agent' in Walmart's unified agent framework",
+        "evidence_url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/all-in-on-agents.html"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Walmart product, customer and terminology data used for training and grounding.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/media/ai-briefing-why-walmart-is-developing-its-own-retail-specific-ai-models"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Link from Sparky-built baskets to delivery, pickup and in-store fulfilment.",
+        "fate": "extended",
+        "fate_date": "2026-02",
+        "stated_reason": "Furner: 'build once, scale globally'",
+        "evidence_url": "https://diginomica.com/sparks-fly-walmarts-ai-shopping-assistant-gets-ready-go-global"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Sparky became Walmart's customer super agent (July 2025) and Walmart reported wide use on its Q4 FY2026 call (February 2026); the CEO said Sparky would go beyond the US and into voice, in-store and services. Not resolved: no page read names Wallaby as the model behind Sparky. eWeek (2026) says Walmart has not disclosed the underlying LLM; an October 2026 Walmart release (search result only) is summarised as mentioning multi-model features without naming models.",
+    "change_driver": "not_applicable",
+    "reported_results": "About half of Walmart app users have interacted with Sparky; average order value about 35% higher for Sparky users than non-users (Q4 FY2026 earnings call, February 2026; Retail Dive attributes the remarks to Walmart U.S. CEO David Guggina, eWeek to CFO John David Rainey).",
+    "sources": [
+      {
+        "url": "https://digiday.com/media/ai-briefing-why-walmart-is-developing-its-own-retail-specific-ai-models",
+        "publisher": "Digiday",
+        "date": "2024-10-11",
+        "supports": "Wallaby debut, training data, internal testing, planned customer use by end of 2025.",
+        "access": "fetched_and_read",
+        "quote": "The plan is to release new Wallaby-enabled customer experiences in the U.S. by the end of 2025."
+      },
+      {
+        "url": "https://www.retaildive.com/news/walmart-launches-generative-ai-assistant-sparky/750300/?sub4=FirstGlance",
+        "publisher": "Retail Dive",
+        "date": "2025-06-10",
+        "supports": "Sparky introduced; trained with retail-specific LLMs; task agents.",
+        "access": "fetched_and_read",
+        "quote": "Sparky stitches together the results from those tasks to solve complex queries."
+      },
+      {
+        "url": "https://www.retaildive.com/news/walmart-sees-speed-convenience-boosting-trust-ai-agent/813111/",
+        "publisher": "Retail Dive",
+        "date": "2026-02-26",
+        "supports": "Half of app users have used Sparky; ~35% higher average order value.",
+        "access": "fetched_and_read",
+        "quote": "About half of Walmart app users have interacted with Sparky, according to President and CEO of Walmart U.S. David Guggina."
+      },
+      {
+        "url": "https://www.eweek.com/news/walmart-ai-chatbot-sparky-boosts-sales/",
+        "publisher": "eWeek",
+        "date": "2026 (after the February earnings call; exact date not captured)",
+        "supports": "Walmart has not disclosed which LLM underpins Sparky.",
+        "access": "fetched_and_read",
+        "quote": "Walmart has not disclosed which large language model underpins Sparky."
+      },
+      {
+        "url": "https://diginomica.com/sparks-fly-walmarts-ai-shopping-assistant-gets-ready-go-global",
+        "publisher": "Diginomica",
+        "date": "2026-02-19",
+        "supports": "Earnings-call quotes from CEO John Furner; Sparky to expand beyond the US.",
+        "access": "fetched_and_read",
+        "quote": "And currently US-only Sparky is set to go global:"
+      },
+      {
+        "url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/all-in-on-agents.html",
+        "publisher": "Walmart Global Tech blog (Suresh Kumar)",
+        "date": "2025-07-24",
+        "supports": "Sparky named as the customer super agent.",
+        "access": "fetched_and_read",
+        "quote": "Sparky, our customer shopping agent, is already live in the Walmart app, helping customers find what they need quickly and intuitively."
+      },
+      {
+        "url": "https://corporate.walmart.com/news/2026/10/sparky-shopping-assistant-expansion",
+        "publisher": "Walmart (corporate newsroom)",
+        "date": "2026-10",
+        "supports": "Sparky expansion and multi-model features (per search-result summary; page not opened).",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Wallaby date and description, Sparky launch and the usage figures were read on the cited pages (trade press quoting executives; no Walmart transcript opened). Whether Wallaby models power Sparky remains unverified."
+  },
+  {
+    "company": "Target",
+    "industry": "Retail",
+    "initiative": "Store Companion (gen-AI chatbot for store team members)",
+    "announced": "2024-06",
+    "in_window": true,
+    "what_was_built": "Gen-AI chatbot app on store handhelds that answers process questions and coaches new or seasonal staff. Designed by Target's in-house technology team from store FAQs and process documents; taken from initial testing to planned rollout in six months; piloted in about 400 stores, with rollout to nearly 2,000 stores planned by August 2024. Model vendor not stated.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Chatbot app on store handheld devices answering process and procedure questions.",
+        "fate": "kept",
+        "fate_date": "2025-11",
+        "stated_reason": null,
+        "evidence_url": "https://finance.yahoo.com/news/ai-reshaping-americans-shop-target-171035508.html"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Store FAQs and process documents used as the knowledge base.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://corporate.target.com/press/release/2024/06/target-to-roll-out-transformative-genai-technology-to-its-store-team-members-chainwide"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Use as an on-the-job coach, with store-team feedback driving improvements.",
+        "fate": "kept",
+        "fate_date": "2025-11",
+        "stated_reason": null,
+        "evidence_url": "https://finance.yahoo.com/news/ai-reshaping-americans-shop-target-171035508.html"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Underlying model or vendor (not disclosed).",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://corporate.target.com/press/release/2024/06/target-to-roll-out-transformative-genai-technology-to-its-store-team-members-chainwide"
+      }
+    ],
+    "status_late_2026": "running_as_built",
+    "change_type": "none_evident",
+    "what_changed": "No rebuild or replacement reported. Target's October 2025 technology article names Store Companion among tools in current use, and a November 2025 Fortune interview (via Yahoo) has the chief information and product officer still taking associate input to improve it. No 2026 data point was verified: an October 2026 Target article on store-team tools appeared in search but was not opened.",
+    "change_driver": "not_applicable",
+    "reported_results": "Used more than 50,000 times by team members since rollout (COO/CFO Michael Fiddelke, reported 23 August 2024). No later usage figure found.",
+    "sources": [
+      {
+        "url": "https://corporate.target.com/press/release/2024/06/target-to-roll-out-transformative-genai-technology-to-its-store-team-members-chainwide",
+        "publisher": "Target (press release)",
+        "date": "2024-06-20",
+        "supports": "Chatbot designed by Target; 400-store pilot; chainwide by August; built in six months from FAQs and process documents.",
+        "access": "fetched_and_read",
+        "quote": "Target is currently piloting the tool at about 400 stores, using the teams' feedback to improve the experience ahead of the chainwide rollout."
+      },
+      {
+        "url": "https://www.retaildive.com/news/target-AI-boost-worker-efficiency/725099/",
+        "publisher": "Retail Dive",
+        "date": "2024-08-23",
+        "supports": "50,000+ uses since rollout.",
+        "access": "fetched_and_read",
+        "quote": "The technology, which has been integrated into handheld devices in Target stores, has been leveraged more than 50,000 times by team members since the roll out, which began earlier this year, according to Fiddelke."
+      },
+      {
+        "url": "https://corporate.target.com/news-features/article/2025/10/technology-powering-growth",
+        "publisher": "Target (corporate article)",
+        "date": "2025-10-16",
+        "supports": "Store Companion named among gen-AI tools in daily use.",
+        "access": "fetched_and_read",
+        "quote": "Tools such as Agent Assist and Store Companion help teams serve guests with care, while our software developers use ThinkTank to collaborate and test new ideas."
+      },
+      {
+        "url": "https://finance.yahoo.com/news/ai-reshaping-americans-shop-target-171035508.html",
+        "publisher": "Fortune via Yahoo Finance",
+        "date": "2025-11-26",
+        "supports": "Tech chief continues gathering associate input to improve Store Companion.",
+        "access": "fetched_and_read",
+        "quote": "Vemana says he's continuing to field input from associates to make improvements to Store Companion."
+      },
+      {
+        "url": "https://corporate.target.com/news-features/article/2026/10/store-team-tech-tools",
+        "publisher": "Target (corporate article)",
+        "date": "2026-10",
+        "supports": "Store-team tools article (myDay app); not opened, so whether it mentions Store Companion is unknown.",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Launch read on the primary release; continued operation confirmed on Target's own October 2025 page and a November 2025 executive interview. Nothing read for 2026."
+  },
+  {
+    "company": "JPMorgan Chase",
+    "industry": "Banking",
+    "initiative": "LLM Suite (internal gen-AI platform)",
+    "announced": "2024-07 (memo reported 26 July 2024; ~60,000 employees by 9 August 2024)",
+    "in_window": true,
+    "what_was_built": "In-house portal that lets employees use external LLMs inside the bank's controls instead of a proprietary model; launched with OpenAI's model. Engineers can also call external models through it from their own programs.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "tool_and_system_integration",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Employee portal (chat, document summarising, spreadsheet help) over external LLMs.",
+        "fate": "extended",
+        "fate_date": "2026-02",
+        "stated_reason": null,
+        "evidence_url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-chairman-ceo-transcript.pdf"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "External LLMs behind the portal, starting with OpenAI's.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "Bank-approved wrapper so that data is not exposed to external providers.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Programmatic access for engineers to external models through the platform.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Availability widened from more than 60,000 employees (August 2024) to use by 200,000 people (mid-May 2025); Dimon said in February 2026 that 150,000 people use it every week. No rebuild or vendor change found. Not verified: that Anthropic models were added (American Banker is paywalled) and the 'updated every eight weeks' claim.",
+    "change_driver": "not_applicable",
+    "reported_results": "23 February 2026 company update (transcript read): 150,000 people use it every week and think they save four hours a week (Dimon said 'a day'; the bank's transcript corrects this to '[week]'); Dimon said that is not in an NPV and is not seen as reduced headcount. The ~$600 million efficiencies figure (Zacks) could not be checked.",
+    "sources": [
+      {
+        "url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045",
+        "publisher": "CNBC via NBC News",
+        "date": "2024-08-09",
+        "supports": "LLM Suite available to 60,000+ employees; portal to external LLMs, launched with OpenAI.",
+        "access": "fetched_and_read",
+        "quote": "The program, called LLM Suite, is already available to more than 60,000 employees, helping them with tasks like writing emails and reports."
+      },
+      {
+        "url": "https://fortune.com/2024/07/26/jpmorgan-chatbot-research-analyst-llm-suite-openai-chatgpt-asset-wealth-managemnet-jamie-dimon/",
+        "publisher": "Fortune",
+        "date": "2024-07-26",
+        "supports": "LLM Suite introduced in asset and wealth management.",
+        "access": "fetched_and_read",
+        "quote": "The bank is giving “many” employees in the asset and wealth-management division access to its own version of OpenAI’s ChatGPT, called LLM Suite."
+      },
+      {
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-chairman-ceo-transcript.pdf",
+        "publisher": "JPMorgan Chase (2026 Company Update, Chairman and CEO Q&A transcript)",
+        "date": "2026-02-23",
+        "supports": "150,000 weekly users; four hours self-reported; not counted in NPV or headcount.",
+        "access": "fetched_and_read",
+        "quote": "150,000 people use it every week."
+      },
+      {
+        "url": "https://www.zacks.com/stock/news/3001953/jpmorgan-tops-ai-rankings-again-can-its-spending-boost-returns",
+        "publisher": "Zacks",
+        "date": "2026",
+        "supports": "Repeats 150,000 / four hours; ~$600M efficiencies.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://www.americanbanker.com/news/how-jpmorganchase-democratized-employee-access-to-gen-ai",
+        "publisher": "American Banker",
+        "date": "2025-05-22",
+        "supports": "Used by 200,000 people as of mid-May 2025.",
+        "access": "fetched_and_read",
+        "quote": "As of mid-May, it’s being used by 200,000 people.",
+        "access_note": "Paywalled: only headline/teaser text was readable. The 'model agnostic' description was not readable."
+      }
+    ],
+    "confidence": "high",
+    "confidence_note": "The 2026 usage figures were read in JPMorgan's own transcript and the 2024 launch facts in CNBC's report. Model mix after launch and the efficiencies figure are unverified."
+  },
+  {
+    "company": "JPMorgan Chase",
+    "industry": "Banking",
+    "initiative": "IndexGPT (thematic investment baskets built with GPT-4)",
+    "announced": "2024-05 (trademark filed 2023-05)",
+    "in_window": true,
+    "what_was_built": "A range of thematic index baskets for institutional clients within JPMorgan's Quest framework. GPT-4 generates keywords for a theme, which feed a separate NLP model that scans news to find relevant companies. Described as the firm's first client-facing LLM offering.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Pipeline in which GPT-4 generates theme keywords that feed a separate NLP model scanning news for relevant companies.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.bloomberg.com/news/articles/2024-05-03/jpmorgan-unveils-indexgpt-in-next-wall-street-bid-to-tap-ai-boom"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "OpenAI GPT-4 as the keyword-generation model.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.bloomberg.com/news/articles/2024-05-03/jpmorgan-unveils-indexgpt-in-next-wall-street-bid-to-tap-ai-boom"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "News corpus scanned to map themes to companies.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.bloomberg.com/news/articles/2024-05-03/jpmorgan-unveils-indexgpt-in-next-wall-street-bid-to-tap-ai-boom"
+      }
+    ],
+    "status_late_2026": "no_public_followup",
+    "change_type": "none_evident",
+    "what_changed": "No public follow-up found for 2025 or 2026. New observation: on 3 December 2026 the J.P. Morgan IndexGPT product URL listed in the first pass redirected (HTTP 301) to the bank's generic 'Markets and Economy' insights page, and the page served contained no mention of IndexGPT. That shows the product page is no longer at that address; it does not establish whether the baskets are still offered.",
+    "change_driver": "unknown",
+    "reported_results": null,
+    "sources": [
+      {
+        "url": "https://www.bloomberg.com/news/articles/2024-05-03/jpmorgan-unveils-indexgpt-in-next-wall-street-bid-to-tap-ai-boom",
+        "publisher": "Bloomberg",
+        "date": "2024-05-03",
+        "supports": "IndexGPT is thematic baskets created with the help of OpenAI's GPT-4 model.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://www.cnbc.com/2023/05/25/jpmorgan-develops-ai-investment-advisor.html",
+        "publisher": "CNBC",
+        "date": "2023-05-25",
+        "supports": "Trademark filing for IndexGPT.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://jpmorgan.com/insights/markets/indices/indexgpt",
+        "publisher": "J.P. Morgan (product page)",
+        "date": null,
+        "supports": "Deployed within Quest framework; first client-facing LLM offering.",
+        "access": "fetch_failed",
+        "access_note": "URL now redirects to the generic 'Market and Economic Insights' page (checked 2026-12-03); the IndexGPT content could not be read."
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "No page for this case could be read (Bloomberg and CNBC blocked; the product page now redirects), so every launch claim still rests on first-pass search-result text. The redirect was observed directly."
+  },
+  {
+    "company": "Morgan Stanley",
+    "industry": "Banking / wealth management",
+    "initiative": "AI @ Morgan Stanley Assistant and Debrief",
+    "announced": "2023-09 (Assistant); 2024-06 (Debrief)",
+    "in_window": true,
+    "what_was_built": "Assistant: internal chatbot built on OpenAI's GPT-4 giving advisors retrieval over about 100,000 research reports and documents (fully rolled out September 2023). Debrief (2024): OpenAI-powered tool (Whisper and GPT-4) that, with client consent, takes meeting notes, drafts a follow-up email and saves a note into Salesforce. An evaluation framework tests every use case before deployment. Outlook and Zoom integration was not confirmed on the pages read.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "tool_and_system_integration",
+      "evals_and_testing",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "OpenAI models (GPT-4, Whisper) under a strategic partnership.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://openai.com/index/morgan-stanley/"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Retrieval chatbot (AI @ Morgan Stanley Assistant) over the firm's intellectual capital.",
+        "fate": "extended",
+        "fate_date": "2025-07",
+        "stated_reason": "Memo: tailoring enhancements 'to help increase adoption among our employees'",
+        "evidence_url": "https://www.investmentnews.com/fintech/morgan-stanley-rolls-out-ai-tools-throughout-its-wealth-management-division/261418"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Document corpus behind the Assistant, grown to about 100,000 documents.",
+        "fate": "extended",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://openai.com/index/morgan-stanley/"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Debrief meeting notetaker writing notes into Salesforce.",
+        "fate": "extended",
+        "fate_date": "2025-07",
+        "stated_reason": "Top requests from Financial Advisors: mobile use and availability to the whole field",
+        "evidence_url": "https://www.investmentnews.com/fintech/morgan-stanley-rolls-out-ai-tools-throughout-its-wealth-management-division/261418"
+      },
+      {
+        "layer": "evals_and_testing",
+        "description": "Evaluation framework (summarisation, later translation evals) applied before deployment.",
+        "fate": "extended",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://openai.com/index/morgan-stanley/"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Advisors permitted to build their own AI agents.",
+        "fate": "extended",
+        "fate_date": "2026-11",
+        "stated_reason": null,
+        "evidence_url": "https://www.financial-planning.com/news/why-morgan-stanley-is-turning-advisors-loose-to-build-their-own-ai-agents"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Adoption of the Assistant reached 98% of advisor teams (company release, 2024). In July 2025 the tools were opened to other wealth-management employees, with Debrief on mobile and available to the whole field. By November 2026 advisors were allowed to build their own agents: about 50,000 attempts with mixed results (Financial Planning teaser). No vendor switch reported. Removed as unverified: 'Debrief available to about 15,000 advisors' and 'opening a wealth channel to outside AI agents'.",
+    "change_driver": "not_applicable",
+    "reported_results": "98% of Financial Advisor teams adopted the Assistant (Morgan Stanley release, 2024; OpenAI case study says 'over 98%'). Corpus grew from 7,000 answerable questions to 100,000 documents (OpenAI case study). About 50,000 advisor attempts at building agents, mixed results (Financial Planning, 2 November 2026).",
+    "sources": [
+      {
+        "url": "https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch",
+        "publisher": "Morgan Stanley (press release)",
+        "date": "2024",
+        "supports": "Debrief launch; client consent; Salesforce note; 98% of FA teams adopted the Assistant.",
+        "access": "fetched_and_read",
+        "quote": "To date, 98% of Financial Advisor teams have adopted the Assistant."
+      },
+      {
+        "url": "https://openai.com/index/morgan-stanley/",
+        "publisher": "OpenAI (customer story)",
+        "date": null,
+        "supports": "Eval framework; 'over 98%'; Debrief powered by Whisper and GPT-4; 100,000 documents.",
+        "access": "fetched_and_read",
+        "quote": "Morgan Stanley met this challenge by implementing an evaluation (eval) framework to test every AI use case before deployment."
+      },
+      {
+        "url": "https://fortune.com/2023/09/20/morgan-stanley-ai-assistant-answer-investing-personal-finance-queries/",
+        "publisher": "Fortune",
+        "date": "2023-09-20",
+        "supports": "Assistant launch; ~100,000 documents; GPT-4.",
+        "access": "fetched_and_read",
+        "quote": "I contacted Morgan Stanley and a representative confirmed the tool, built from OpenAI’s GPT-4 large language model, is live."
+      },
+      {
+        "url": "https://www.investmentnews.com/fintech/morgan-stanley-rolls-out-ai-tools-throughout-its-wealth-management-division/261418",
+        "publisher": "InvestmentNews",
+        "date": "2025-07-22",
+        "supports": "Tools extended to other wealth employees; Debrief on mobile.",
+        "access": "fetched_and_read",
+        "quote": "Now, these tools and more will be available to other wealth employees for internal and external meetings, having been previously reserved for advisors."
+      },
+      {
+        "url": "https://www.financial-planning.com/news/why-morgan-stanley-is-turning-advisors-loose-to-build-their-own-ai-agents",
+        "publisher": "Financial Planning",
+        "date": "2026-11-02",
+        "supports": "About 50,000 advisor attempts at building agents; mixed results.",
+        "access": "fetched_and_read",
+        "quote": "The 50,000 attempts made so far have yielded mixed results.",
+        "access_note": "Paywalled: only headline/teaser text was readable."
+      }
+    ],
+    "confidence": "high",
+    "confidence_note": "Launch, model, evals and adoption were read on Morgan Stanley's and OpenAI's own pages; the 2025 expansion on a trade page quoting the internal memo. The 2026 item rests on a paywalled teaser. Whether OpenAI is still the only model vendor in 2026 was not stated on any page read."
+  },
+  {
+    "company": "Goldman Sachs",
+    "industry": "Banking",
+    "initiative": "GS AI Assistant",
+    "announced": "2024 (internal testing, per Fortune); 2025-01-21 first public report (about 10,000 employees)",
+    "in_window": true,
+    "what_was_built": "Internal assistant that lets employees use several third-party LLMs behind Goldman's firewall for summarising, proofreading, drafting and code translation, with answers based on Goldman data. Models named by the CIO in January 2025: OpenAI, Google Gemini and Meta's Llama, with Anthropic, Mistral and Cohere under consideration. The first pass listed Anthropic Claude as a model in the assistant; no page read supports that.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Chat assistant fronting several LLMs for drafting, summarising and code translation.",
+        "fate": "extended",
+        "fate_date": "2025-06",
+        "stated_reason": "Memo: employees 'already integrating generative AI into their workflows'",
+        "evidence_url": "https://fortune.com/2025/06/24/goldman-sachs-internal-ai-assistant/"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Third-party models (OpenAI, Gemini, Llama at January 2025).",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.nbcnews.com/business/business-news/goldman-sachs-launches-ai-assistant-employees-artificial-intelligence-rcna188643"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "Firewalling of the models inside Goldman.",
+        "fate": "kept",
+        "fate_date": "2025-06",
+        "stated_reason": "Security of sensitive data",
+        "evidence_url": "https://fortune.com/2025/06/24/goldman-sachs-internal-ai-assistant/"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Goldman data fed to the models for answers.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.nbcnews.com/business/business-news/goldman-sachs-launches-ai-assistant-employees-artificial-intelligence-rcna188643"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Rolled out firm-wide in June 2025 after testing with about 10,000 employees. Since then Goldman's public AI news has moved to agents, including Claude-based agents for trade accounting and onboarding (February 2026). No 2026 usage figure exists: in May 2026 the CIO said he does not track individual AI usage and instead watches how fast teams go from idea to production. 'Use is optional' (first pass) was not found on the pages read.",
+    "change_driver": "not_applicable",
+    "reported_results": "About 10,000 employees before the June 2025 firm-wide launch. No 2026 usage percentage published.",
+    "sources": [
+      {
+        "url": "https://www.nbcnews.com/business/business-news/goldman-sachs-launches-ai-assistant-employees-artificial-intelligence-rcna188643",
+        "publisher": "CNBC via NBC News",
+        "date": "2025-01-21",
+        "supports": "Assistant released to about 10,000 employees; models named by CIO.",
+        "access": "fetched_and_read",
+        "quote": "The bank is also looking at models from companies including Anthropic, Mistral and Cohere, he added."
+      },
+      {
+        "url": "https://fortune.com/2025/06/24/goldman-sachs-internal-ai-assistant/",
+        "publisher": "Fortune",
+        "date": "2025-06-24",
+        "supports": "Firm-wide launch; firewalled; ChatGPT and Gemini named.",
+        "access": "fetched_and_read",
+        "quote": "GS AI Assistant lets workers access several AI chatbots, including ChatGPT and Gemini."
+      },
+      {
+        "url": "https://www.americanbanker.com/news/goldman-equips-ai-agents-do-trade-accounting-onboarding",
+        "publisher": "American Banker",
+        "date": "2026-02-13",
+        "supports": "Claude-based agents for trade accounting and onboarding (a separate, later initiative).",
+        "access": "fetched_and_read",
+        "quote": "Key insight: Goldman pairs Claude agents with rules systems and human oversight to resolve exception-heavy workflows.",
+        "access_note": "Paywalled: only headline/teaser text was readable."
+      },
+      {
+        "url": "https://fortune.com/2026/05/08/goldman-sachs-cio-marco-argenti-tech-ai-future-of-work-employees/",
+        "publisher": "Fortune",
+        "date": "2026-05-08",
+        "supports": "CIO does not track individual AI usage.",
+        "access": "fetched_and_read",
+        "quote": "Goldman Sachs chief information officer Marco Argenti thinks monitoring every employees’ AI use is the wrong way to measure whether it’s actually making people more productive."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Rollout facts read on CNBC and Fortune pages quoting the CIO. 'Scaled' reflects availability, not measured use; there is no published 2026 adoption number. In-window flag rests on Fortune's statement that testing had run for over a year by June 2025."
+  },
+  {
+    "company": "Wells Fargo",
+    "industry": "Banking",
+    "initiative": "Fargo (customer virtual assistant in the mobile app)",
+    "announced": "2022-10 (announced); launched 2023",
+    "in_window": true,
+    "what_was_built": "Customer-facing assistant in the mobile app, announced in 2022 as built on Google Cloud's Dialogflow (release not re-read). By April 2025 the CIO described a pipeline in which speech is transcribed locally, text is scrubbed and tokenised by internal systems including a small language model for PII detection, and only then Google's Flash 2.0 model is called to extract intent and entities; the bank's own orchestration layer and APIs do the rest.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "tool_and_system_integration",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Google conversational AI: Dialogflow at announcement, Gemini Flash 2.0 for intent and entity extraction by 2025.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "CIO: 'The orchestration layer talks to the model' (no statement on Dialogflow's fate)",
+        "evidence_url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Bank-built orchestration layer that filters before and after the model and chooses models by task.",
+        "fate": "extended",
+        "fate_date": "2023-09",
+        "stated_reason": "Spanish-language support added; usage ramp",
+        "evidence_url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "PII scrubbing and tokenisation so that no sensitive data reaches the LLM.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Banking APIs executed outside the LLM path.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Usage grew from 21.3 million interactions in 2023 to 245.4 million in 2024; Spanish was added in September 2023. Wells Fargo's CIO said on record (VentureBeat, April 2025) that Gemini Flash 2.0 powers Fargo for intent extraction, so that part is no longer single-source hearsay; whether it replaced Dialogflow or runs with it is not stated. The March 2026 '1 billion interactions' release could not be opened (blocked) and rests on search-result text.",
+    "change_driver": "not_applicable",
+    "reported_results": "245.4 million interactions in 2024 vs 21.3 million in 2023; over 336 million cumulative by April 2025 (VentureBeat, citing internal statistics). More than 1 billion cumulative interactions; over 3 million Spanish-speaking customers and 160 million Spanish interactions (Wells Fargo release, 26 March 2026; search result only).",
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20221024005103/en/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI",
+        "publisher": "Wells Fargo / Business Wire",
+        "date": "2022-10-24",
+        "supports": "Fargo to be built on Google Dialogflow.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://venturebeat.com/business/wells-fargos-ai-assistant-just-crossed-245-million-interactions-with-zero-humans-in-the-loop-and-zero-pii-to-the-llm",
+        "publisher": "VentureBeat (interview with CIO Chintan Mehta)",
+        "date": "2025-04-08",
+        "supports": "245.4M interactions in 2024; Flash 2.0 for intent; no PII to the LLM; orchestration layer.",
+        "access": "fetched_and_read",
+        "quote": "Only then is a call made to Google’s Flash 2.0 model to extract the user’s intent and relevant entities."
+      },
+      {
+        "url": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx",
+        "publisher": "Wells Fargo (newsroom)",
+        "date": "2026-03-26",
+        "supports": "Fargo 'has now supported customers through more than 1 billion interactions'.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass. A fresh search returned the same wording from this release."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Architecture and 2023-24 usage read in an on-record CIO interview. The 2022 announcement and the 2026 milestone were not readable. Announced in October 2022 but launched in 2023, so flagged in-window on the launch date; only partly generative."
+  },
+  {
+    "company": "Commonwealth Bank of Australia",
+    "industry": "Banking",
+    "initiative": "Gen-AI customer chatbot and inbound-call voice bot",
+    "announced": "2024-11 (gen-AI messaging chatbot); 2025-06 (voice bot)",
+    "in_window": true,
+    "what_was_built": "Co-engineered with Microsoft from early 2024 on Copilot Studio, Dynamics 365 and Microsoft Foundry: a central AI orchestration agent that interprets intent and routes to an AI capability or a human. Nearly 700 existing chatbot topics were migrated into Copilot Studio and a gen-AI banking chatbot launched in November 2024, as the bank's existing virtual chatbot was being wound down. A voice bot on the inbound enquiries line went live in June 2025 (per the Finance Sector Union).",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "tool_and_system_integration",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Microsoft AI platform (Copilot Studio, Dynamics 365, Foundry) as the base.",
+        "fate": "extended",
+        "fate_date": "2026-07",
+        "stated_reason": null,
+        "evidence_url": "https://news.microsoft.com/source/asia/features/how-commonwealth-bank-and-microsoft-are-reimagining-the-future-of-customer-service"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Central orchestration agent with migrated chatbot topics; gen-AI messaging chatbot.",
+        "fate": "extended",
+        "fate_date": "2025-06",
+        "stated_reason": "Designed 'from the outset to support future extensions into voice bots' and multi-agent workflows",
+        "evidence_url": "https://news.microsoft.com/source/asia/features/how-commonwealth-bank-and-microsoft-are-reimagining-the-future-of-customer-service"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Separate legacy voice, messaging and digital contact-centre systems, including the earlier virtual chatbot.",
+        "fate": "replaced",
+        "fate_date": null,
+        "stated_reason": "Unify legacy systems into a single omni-channel platform",
+        "evidence_url": "https://itbrief.com.au/story/commbank-rolls-out-microsoft-built-customer-service-ai"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Decision to make 45 customer-service roles redundant after the voice bot deployment.",
+        "fate": "removed",
+        "fate_date": "2025-08",
+        "stated_reason": "CBA: initial assessment 'did not adequately consider all relevant business considerations'",
+        "evidence_url": "https://www.itnews.com.au/news/cba-to-keep-roles-it-had-reviewed-after-installing-ai-bot-619751"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "The platform was extended from messaging to voice and by July 2026 handled more than two million conversations a month, replacing a patchwork of legacy systems. Separately, in late July 2025 CBA placed 45 customer-service roles under review after the voice bot went in; about three weeks later it kept the roles, said its initial assessment 'did not adequately consider all relevant business considerations' and apologised. The '2,000 fewer calls a week' claim in the first pass was not found on any page read (Bloomberg blocked).",
+    "change_driver": "organisational",
+    "reported_results": "More than two million conversations per month across voice and messaging (Microsoft feature and IT Brief, July 2026). '2,000 fewer calls per week' (July 2025) is unverified.",
+    "sources": [
+      {
+        "url": "https://www.itnews.com.au/news/cba-ai-voice-bot-deployment-linked-to-review-of-45-roles-619088",
+        "publisher": "iTnews",
+        "date": "2025-07-29",
+        "supports": "Voice bot deployment linked to review of 45 roles; live in June 2025 per the union.",
+        "access": "fetched_and_read",
+        "quote": "CBA’s use of an AI ‘voice bot’ to triage inbound customer calls has led to the bank placing 45 roles under review."
+      },
+      {
+        "url": "https://www.bloomberg.com/news/articles/2025-08-21/commonwealth-bank-reverses-job-cuts-decision-over-ai-chatbots",
+        "publisher": "Bloomberg",
+        "date": "2025-08-21",
+        "supports": "Bank reversed the 45 job cuts after union pressure.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://www.itnews.com.au/news/cba-to-keep-roles-it-had-reviewed-after-installing-ai-bot-619751",
+        "publisher": "iTnews",
+        "date": "2025-08 (exact day not captured)",
+        "supports": "CBA keeps the roles, apologises and says its assessment was in error.",
+        "access": "fetched_and_read",
+        "quote": "We have apologised to the employees concerned and acknowledge we should have been more thorough in our assessment of the roles required."
+      },
+      {
+        "url": "https://news.microsoft.com/source/asia/features/how-commonwealth-bank-and-microsoft-are-reimagining-the-future-of-customer-service",
+        "publisher": "Microsoft (Source Asia feature)",
+        "date": "2026-07-08",
+        "supports": "Co-engineering from early 2024; 700 topics migrated; Nov 2024 gen-AI chatbot; 2M+ conversations a month.",
+        "access": "fetched_and_read",
+        "quote": "The timing was driven by a rapid shift in customer expectations for instant, always-on support, while the bank’s existing virtual chatbot was being wound down."
+      },
+      {
+        "url": "https://itbrief.com.au/story/commbank-rolls-out-microsoft-built-customer-service-ai",
+        "publisher": "IT Brief Australia",
+        "date": "2026-07-10",
+        "supports": "Single platform replacing legacy systems; 2M+ conversations a month.",
+        "access": "fetched_and_read",
+        "quote": "The system handles more than two million conversations a month across voice and messaging channels, replacing a patchwork of legacy systems with a single platform."
+      }
+    ],
+    "confidence": "high",
+    "confidence_note": "Platform build, scale and the role-cut reversal were all read (vendor feature quoting CBA executives; trade press quoting the bank's spokesperson). Whether the bot underperformed or the bank misjudged demand is not established; the call-volume claim is unverified."
+  },
+  {
+    "company": "Moderna",
+    "industry": "Pharma / biotech",
+    "initiative": "mChat, then ChatGPT Enterprise and custom GPTs",
+    "announced": "2023 (mChat, beginning of 2023); ChatGPT Enterprise case study undated (first pass estimated 2024-04)",
+    "in_window": true,
+    "what_was_built": "mChat was an internal chatbot Moderna built on OpenAI's API in early 2023, reaching more than 80% of employees. Moderna then deployed OpenAI's off-the-shelf ChatGPT Enterprise company-wide, with employees building custom GPTs such as Dose ID and a contract summariser.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "mChat, an internal chatbot built on OpenAI's API and adopted by more than 80% of employees.",
+        "fate": "replaced",
+        "fate_date": null,
+        "stated_reason": "Challamel: ChatGPT Enterprise's net promoter score 'was through the roof'",
+        "evidence_url": "https://openai.com/index/moderna"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "ChatGPT Enterprise deployed company-wide.",
+        "fate": "extended",
+        "fate_date": "2025-06",
+        "stated_reason": null,
+        "evidence_url": "https://www.unleash.ai/artificial-intelligence/why-moderna-merged-hr-and-it-to-better-architect-the-flow-of-work/"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Employee-built custom GPTs (e.g. Dose ID, HR routing GPTs).",
+        "fate": "extended",
+        "fate_date": "2025-06",
+        "stated_reason": null,
+        "evidence_url": "https://www.unleash.ai/artificial-intelligence/why-moderna-merged-hr-and-it-to-better-architect-the-flow-of-work/"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "HR and digital technology merged into one function to redesign how work is done.",
+        "fate": "extended",
+        "fate_date": "2025-05",
+        "stated_reason": "Franklin: 'integrating the talent and technology strategy of the company'",
+        "evidence_url": "https://www.unleash.ai/artificial-intelligence/why-moderna-merged-hr-and-it-to-better-architect-the-flow-of-work/"
+      }
+    ],
+    "status_late_2026": "rebuilt_or_replatformed",
+    "change_type": "vendor_or_model_swap",
+    "what_changed": "Moderna user-tested its own mChat against Copilot and ChatGPT Enterprise and chose ChatGPT Enterprise, a move from a self-built chat tool on OpenAI's API to OpenAI's packaged product (same model vendor). GPT count grew from 750 to more than 3,000 by mid-2025; HR and technology were merged under a chief people and digital technology officer (role created late 2024, per Dataconomy summarising WSJ). No 2026 update was found.",
+    "change_driver": "vendor_or_product_switch",
+    "reported_results": "750+ GPTs within two months of adoption; 40% of weekly active users created GPTs; 120 conversations per user per week (OpenAI case study, undated, likely 2024). More than 3,000 GPTs (May-June 2025).",
+    "sources": [
+      {
+        "url": "https://openai.com/index/moderna",
+        "publisher": "OpenAI (customer story)",
+        "date": null,
+        "supports": "mChat built on OpenAI API; comparison with Copilot and ChatGPT Enterprise; 750 GPTs; 40%; 120 conversations.",
+        "access": "fetched_and_read",
+        "quote": "Built on OpenAI’s API, mChat was a success, adopted by more than 80% of employees across the company, building a solid foundation for the adoption of ChatGPT Enterprise."
+      },
+      {
+        "url": "https://www.unleash.ai/artificial-intelligence/why-moderna-merged-hr-and-it-to-better-architect-the-flow-of-work/",
+        "publisher": "UNLEASH",
+        "date": "2025-06-27",
+        "supports": "HR and IT merged; more than 3,000 custom GPTs.",
+        "access": "fetched_and_read",
+        "quote": "Through the partnership with OpenAI, Moderna has developed more than 3,000 custom GPTs that are designed to help its employees with specific tasks."
+      },
+      {
+        "url": "https://dataconomy.com/2025/05/13/moderna-leverages-openai-to-transform-hr-and-tech-operations/",
+        "publisher": "Dataconomy (summarising WSJ)",
+        "date": "2025-05-13",
+        "supports": "Over 3,000 GPTs; HR/tech merger.",
+        "access": "fetched_and_read",
+        "quote": "The OpenAI partnership has been transformative, with the company developing over 3,000 tailored versions of ChatGPT, called GPTs, to facilitate specific tasks."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "The build-to-buy switch was read on OpenAI's case study (vendor-published, undated); the 2025 figures on two secondary pages, one an on-record interview. Nothing found for 2026."
+  },
+  {
+    "company": "Procter & Gamble",
+    "industry": "Consumer goods",
+    "initiative": "chatPG (internal gen-AI assistant)",
+    "announced": "2023-02 (beta); officially launched 2023-09",
+    "in_window": true,
+    "what_was_built": "Internal gen-AI tool built on OpenAI's API with safeguards so prompts do not train other models, supporting over 35 use cases at launch. P&G built it so it could switch between models. Use requires a mandatory training session and a signed acceptable-use policy. Sister tools ImagePG, AskPG and InsightsPG are reported by a third-party index only.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "process_or_org_redesign",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "chatPG chat tool with internal safeguards, built on OpenAI's API.",
+        "fate": "extended",
+        "fate_date": "2024-07",
+        "stated_reason": "Tested 'with thousands of people in order to get it in use more quickly'",
+        "evidence_url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "OpenAI models, with a design that allows switching models.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "P&G said it would avoid locking into one gen-AI platform; no switch reported",
+        "evidence_url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "Mandatory governance training and acceptable-use policy before access.",
+        "fate": "kept",
+        "fate_date": "2024-07",
+        "stated_reason": null,
+        "evidence_url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "AI champions in teams and AI upskilling as part of standard onboarding.",
+        "fate": "extended",
+        "fate_date": "2024-07",
+        "stated_reason": "Maierhofer: 'the way to make this the new normal'",
+        "evidence_url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Sister tools ImagePG, AskPG and InsightsPG.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.leadwithai.co/ai-strategy/procter-and-gamble"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Reached 30,000 users by July 2024 (Consumer Goods Technology, reporting P&G's Signal event), with AI upskilling folded into onboarding. No 2026 figure or statement specific to chatPG was found: the CIO's April 2026 P&G post describes a 'platform-based approach' without naming it, and a third-party index updated November 2026 still lists ChatPG but cites the 2024 number. Correction: the '30,000 users' wording attributed in the first pass to P&G's own blog (and dated January 2025) is not on that page as fetched; the page is dated 3 April 2025.",
+    "change_driver": "not_applicable",
+    "reported_results": "30,000 chatPG users (July 2024, company-claimed via trade press); 8,000 requests in the first two hours after launch. Harvard/P&G study: teams working with AI about 12% faster (P&G blog, April 2025).",
+    "sources": [
+      {
+        "url": "https://www.ciodive.com/news/procter-gamble-PG-chatgp-AI-openAI/697067/",
+        "publisher": "CIO Dive (interview with then-CIO Vittorio Cretella)",
+        "date": "2023-10-18",
+        "supports": "chatPG built on OpenAI API; beta in February, launched September 2023; training and acceptable-use policy.",
+        "access": "fetched_and_read",
+        "quote": "The company officially launched the internal tool in September."
+      },
+      {
+        "url": "https://consumergoods.com/pgs-chatpg-generative-ai-tool-scaling-across-business",
+        "publisher": "Consumer Goods Technology",
+        "date": "2024-07-18",
+        "supports": "30,000 users; governance training; model-switching design.",
+        "access": "fetched_and_read",
+        "quote": "Per P&G policy, employees who wish to use the ChatPG must first undergo and pass governance training."
+      },
+      {
+        "url": "https://us.pg.com/blogs/how-ai-supplements-teamwork-and-innovation/",
+        "publisher": "P&G (blog)",
+        "date": "2025-04-03",
+        "supports": "Harvard study: teams with AI about 12% faster. No chatPG user count found on the page.",
+        "access": "fetched_and_read",
+        "quote": "Research validates our approach, revealing that teams working with AI were about 12% faster."
+      },
+      {
+        "url": "https://us.pg.com/blogs/seth-cohen-humanx-accelerating-ai-adoption/",
+        "publisher": "P&G (blog)",
+        "date": "2026-04-13",
+        "supports": "CIO at HumanX 2026 on platform-based AI; chatPG not named; no usage numbers.",
+        "access": "fetched_and_read",
+        "quote": "To translate insight into impact, P&G has adopted a platform-based approach that enables AI capabilities to scale across the organization."
+      },
+      {
+        "url": "https://www.leadwithai.co/ai-strategy/procter-and-gamble",
+        "publisher": "Lead with AI (third-party index)",
+        "date": "2026-11",
+        "supports": "Lists ChatPG with sister tools; 20,000+ trained via Formula AI; repeats 30,000 users by mid-2024.",
+        "access": "fetched_and_read",
+        "quote": "P&G engineers later said they designed ChatPG to switch between AI models, and it had reached 30,000 users by mid 2024 (company-claimed), according to Consumer Goods Technology"
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "Launch and 2024 scale were read on trade pages quoting P&G staff. The last hard number is July 2024; no primary 2026 evidence names chatPG, so its current state is inferred only from a third-party index."
+  },
+  {
+    "company": "Coca-Cola",
+    "industry": "Consumer goods / beverages",
+    "initiative": "Create Real Magic gen-AI platform and gen-AI holiday advertising",
+    "announced": "2023-03",
+    "in_window": true,
+    "what_was_built": "Create Real Magic: a consumer creative platform built for Coca-Cola by OpenAI and Bain, combining GPT-4 and DALL-E with assets from Coca-Cola's archives; the original contest was open until 31 March 2023. Coca-Cola later made gen-AI versions of its 'Holidays Are Coming' ad in 2024 and 2025. A 2023 holiday-card reuse of the platform is reported in search results only.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Create Real Magic web platform combining GPT-4 and DALL-E with Coca-Cola archive assets.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Original contest window closed 31 March 2023; later status not documented",
+        "evidence_url": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Engagement with the OpenAI and Bain services alliance.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Production of the flagship holiday TV ad with generative AI (2024, 2025).",
+        "fate": "removed",
+        "fate_date": "2026-11",
+        "stated_reason": null,
+        "evidence_url": "https://marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215"
+      }
+    ],
+    "status_late_2026": "ended_or_dropped",
+    "change_type": "shutdown",
+    "what_changed": "Scope of the status and change_type: the gen-AI-made holiday TV advertising only. Coca-Cola ran AI-generated holiday ads in 2024 and 2025 and in November 2025 an executive said 'We're going to keep going at it'; the November 2026 'Enjoy Joy' spots were made without generative AI. The company gave no reason on the pages read (Marketing Dive says the AI ads exceeded internal benchmarks but proved divisive), and Adweek's page carries the line that Coca-Cola is not ditching AI everywhere in its holiday campaigns. Not resolved: whether the Create Real Magic platform itself is still live. No page read says so either way, and a direct check of the site was not permitted in this session.",
+    "change_driver": "unknown",
+    "reported_results": "2025 AI holiday ad described by Coca-Cola's global VP for creative strategy as 'one of our top-tested ads in history' (company claim). The first-pass figures (120,000 submissions; 5.9 System1 stars) were not found on the pages read.",
+    "sources": [
+      {
+        "url": "https://www.coca-colacompany.com/media-center/coca-cola-invites-digital-artists-to-create-real-magic-using-new-ai-platform",
+        "publisher": "The Coca-Cola Company (media centre)",
+        "date": "2023-03",
+        "supports": "Platform built by OpenAI and Bain using GPT-4 and DALL-E; contest open until 31 March.",
+        "access": "fetched_and_read",
+        "quote": "Coca-Cola is the first company to engage with the alliance, which combines Bain’s digital implementation capabilities and strategic expertise with OpenAI’s tools.</"
+      },
+      {
+        "url": "https://www.marketingdive.com/news/why-coca-cola-keeps-pushing-limits-generative-ai-despite-backlash/804739/",
+        "publisher": "Marketing Dive",
+        "date": "2025-11-05",
+        "supports": "Coca-Cola continued AI holiday ads in 2025 despite backlash; executive says it will keep going.",
+        "access": "fetched_and_read",
+        "quote": "While the new ad is again facing backlash, Coca-Cola remains committed to its AI-fueled approach to the holidays, especially since the ad “scored off the charts” with consumers, according to Islam ElDessouky, global vice president for creative strategy and content at Coca-Cola."
+      },
+      {
+        "url": "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/",
+        "publisher": "Adweek",
+        "date": "2026-11-20",
+        "supports": "2026 holiday ad made without AI; AI not dropped everywhere.",
+        "access": "fetched_and_read",
+        "quote": "Coca-Cola's isn't ditching AI everywhere for its holiday campaigns",
+        "access_note": "Paywalled: only headline/teaser text was readable."
+      },
+      {
+        "url": "https://marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215",
+        "publisher": "Marketing Dive",
+        "date": "2026-11-19",
+        "supports": "New spots pivot away from generative AI.",
+        "access": "fetched_and_read",
+        "quote": "Notably, the new spots pivot away from using generative artificial intelligence as the brand did for recent holiday pushes."
+      },
+      {
+        "url": "https://www.fastcompany.com/90992391/this-year-put-an-ai-twist-on-your-holiday-greetings",
+        "publisher": "Fast Company",
+        "date": "2023",
+        "supports": "Holiday-card version of Create Real Magic (per search-result summary).",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "The 2023 platform launch, the 2025 commitment and the 2026 pivot were each read. The reason for the pivot is press inference, not a company statement, and the fate of the Create Real Magic platform is unverified."
+  },
+  {
+    "company": "McDonald's",
+    "industry": "Restaurants (QSR)",
+    "initiative": "Automated Order Taker: drive-thru voice ordering with IBM",
+    "announced": "2021-10 (IBM partnership; pilot ran through 2024)",
+    "in_window": false,
+    "what_was_built": "AI voice ordering (Automated Order Taker) at the drive-thru, developed with IBM after McDonald's sold its McD Tech Labs unit to IBM in 2021, tested in about 100 US restaurants.",
+    "layers": [
+      "tool_and_system_integration",
+      "evals_and_testing",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "IBM Automated Order Taker voice-ordering system.",
+        "fate": "replaced",
+        "fate_date": "2026-06",
+        "stated_reason": "McDonald's memo: 'an opportunity to explore voice ordering solutions more broadly'; test itself ended by 2024-07",
+        "evidence_url": "https://www.restaurantbusinessonline.com/financing/mcdonalds-gives-drive-thru-voice-ai-another-shot"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Integration of voice ordering into drive-thru operations at about 100 restaurants.",
+        "fate": "removed",
+        "fate_date": "2024-07",
+        "stated_reason": "McDonald's: decided 'to end our current partnership with IBM on AOT'",
+        "evidence_url": "https://www.nbcnews.com/business/business-news/mcdonalds-end-ai-drive-test-ibm-rcna157603"
+      },
+      {
+        "layer": "evals_and_testing",
+        "description": "Restaurant test used to judge whether to adopt more widely.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Accuracy target of 95% is analyst-reported, not company-stated",
+        "evidence_url": "https://www.nrn.com/quick-service/mcdonald-s-is-ending-its-ai-drive-thru-test-with-ibm"
+      }
+    ],
+    "status_late_2026": "ended_or_dropped",
+    "change_type": "vendor_or_model_swap",
+    "what_changed": "McDonald's ended the IBM test in 2024: a franchisee memo said the system would be shut off no later than 26 July 2024 (CNBC), while its statement to NRN spoke of ending the IBM partnership on AOT 'beyond this year'. It said a decision on a future voice-ordering solution would come by year end. Press cited accuracy in the low-80% range against a 95% goal; these are analyst figures, not McDonald's statements. In mid-2026 it began testing a voice assistant nicknamed 'Archy' with Google in five drive-thrus (Restaurant Business, 2 June 2026). Not verified on a page read: the ArchIQ platform name, the 'over 90% accurate' claim and a 2027 rollout date.",
+    "change_driver": "quality_or_safety_failure",
+    "reported_results": "IBM test: about 100 restaurants; accuracy 'in the low 80% range' (BTIG, 2022) and 'low-to-mid 80%' (analyst quoted by CNBC, 2024). 2026 Google test: five US locations.",
+    "sources": [
+      {
+        "url": "https://www.nrn.com/quick-service/mcdonald-s-is-ending-its-ai-drive-thru-test-with-ibm",
+        "publisher": "Nation's Restaurant News",
+        "date": "2024-06-17",
+        "supports": "IBM test ending; ~100 locations since October 2021; BTIG accuracy figure.",
+        "access": "fetched_and_read",
+        "quote": "McDonald’s was aiming for a 95%-plus order accuracy rate before embarking on a broader adoption."
+      },
+      {
+        "url": "https://www.nbcnews.com/business/business-news/mcdonalds-end-ai-drive-test-ibm-rcna157603",
+        "publisher": "CNBC via NBC News",
+        "date": "2024-06-17",
+        "supports": "Shut-off no later than July 26; decision on future voice ordering by end of year.",
+        "access": "fetched_and_read",
+        "quote": "The so-called Automated Order Taker will be shut off no later than July 26, according to a memo sent to franchisees late last week."
+      },
+      {
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcd-google-cloud-announce-partnership.html",
+        "publisher": "McDonald's (corporate)",
+        "date": "2023-12-06",
+        "supports": "Multi-year Google Cloud partnership for restaurant edge and gen AI.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://www.restaurantbusinessonline.com/financing/mcdonalds-gives-drive-thru-voice-ai-another-shot",
+        "publisher": "Restaurant Business",
+        "date": "2026-06-02",
+        "supports": "Five-drive-thru voice test with Google; assistant nicknamed 'Archy'.",
+        "access": "fetched_and_read",
+        "quote": "But in 2024 the company ended the test without expanding its use, and IBM said it would start working with other restaurant chains."
+      },
+      {
+        "url": "https://www.washingtontimes.com/news/2026/jun/5/mcdonalds-test-ai-drive-thru-system-five-locations/",
+        "publisher": "Washington Times",
+        "date": "2026-06-05",
+        "supports": "ArchIQ drive-thru test at five locations.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "Out of window: the IBM partnership dates from October 2021 and the system was not LLM-era gen AI. The ending and the 2026 Google test were read; McDonald's never gave accuracy as the reason. Details of the 2026 system beyond 'five drive-thrus with Google' are unverified."
+  },
+  {
+    "company": "Wendy's",
+    "industry": "Restaurants (QSR)",
+    "initiative": "FreshAI (gen-AI drive-thru ordering with Google Cloud)",
+    "announced": "2023-05",
+    "in_window": true,
+    "what_was_built": "Voice ordering at the drive-thru powered by Google Cloud's foundational LLMs, first tested in one Columbus, Ohio restaurant in 2023 (Wendy's dates its Google partnership to 2021). Handles menu customisation and, from 2025, Spanish.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "tool_and_system_integration",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Google Cloud foundational LLMs as the model layer.",
+        "fate": "kept",
+        "fate_date": "2025-05",
+        "stated_reason": null,
+        "evidence_url": "https://www.wendys.com/blog/wendysr-square-deal-blog/transforming-ordering-experience-wendys-freshai-update"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Conversational ordering assistant tuned to Wendy's menu, with Spanish added.",
+        "fate": "extended",
+        "fate_date": "2025-05",
+        "stated_reason": "Wendy's: 'transforming the ordering experience' by scaling FreshAi",
+        "evidence_url": "https://www.wendys.com/blog/wendysr-square-deal-blog/transforming-ordering-experience-wendys-freshai-update"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Integration with drive-thru ordering and digital menu boards.",
+        "fate": "extended",
+        "fate_date": "2025-05",
+        "stated_reason": null,
+        "evidence_url": "https://www.restaurantdive.com/news/wendys-deploy-digital-menu-boards-drive-thru-ai-500-restaurants-2025/746977/"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Availability to franchise as well as company-operated restaurants.",
+        "fate": "extended",
+        "fate_date": "2025-05",
+        "stated_reason": null,
+        "evidence_url": "https://www.wendys.com/blog/wendysr-square-deal-blog/transforming-ordering-experience-wendys-freshai-update"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "Grew from one restaurant (2023) to 36 company-operated restaurants in Ohio and Florida (October 2024) to over 160 (2 May 2025), with Wendy's saying it would scale to company and franchise locations and the CEO targeting digital menu boards and AI ordering in over 500 restaurants by end of 2025. Current store count is still unverified: no page read gives a 2026 number, and fresh searches of 2026 earnings coverage returned none. A Q4 2025 call transcript appeared in search but was not opened.",
+    "change_driver": "not_applicable",
+    "reported_results": "36 company restaurants (Oct 2024); 160+ restaurants and 'tens of thousands of orders daily' (May 2025); target of 500+ by end of 2025 (CEO Kirk Tanner). 86% fully autonomous order accuracy at the best Columbus test site (regional development site, 2026, undated figure). No verified 2026 count.",
+    "sources": [
+      {
+        "url": "https://www.wendys.com/blog/wendysr-square-deal-blog/transforming-ordering-experience-wendys-freshai-update",
+        "publisher": "Wendy's (blog)",
+        "date": "2025-05-02",
+        "supports": "FreshAi powered by Google Cloud LLMs; expanded nationwide; Spanish; company and franchise locations.",
+        "access": "fetched_and_read",
+        "quote": "What began as a pilot project in just two states in 2024 has expanded nationwide."
+      },
+      {
+        "url": "https://fortune.com/2024/10/15/wendy-google-ai-drive-thru-expansion",
+        "publisher": "Fortune (interview with Wendy’s CIO)",
+        "date": "2024-10-15",
+        "supports": "Expanded from one to 36 company-operated restaurants.",
+        "access": "fetched_and_read",
+        "quote": "Wendy’s is planning to roll out Wendy’s FreshAI to more locations throughout this year and beyond."
+      },
+      {
+        "url": "https://www.restaurantdive.com/news/wendys-deploy-digital-menu-boards-drive-thru-ai-500-restaurants-2025/746977/",
+        "publisher": "Restaurant Dive",
+        "date": "2025-05-02",
+        "supports": "160+ restaurants; target of 500+ by end of 2025.",
+        "access": "fetched_and_read",
+        "quote": "The chain's Fresh AI technology, which automates the drive thru ordering process, has now been deployed to over 160 restaurants across the U.S."
+      },
+      {
+        "url": "https://columbusregion.com/content-hub-article/columbus-is-where-fast-foods-future-is-already-on-the-menu/",
+        "publisher": "Columbus Region (economic development site)",
+        "date": "2026-05-11",
+        "supports": "Pilot opened to franchisees; 86% autonomous accuracy at best site.",
+        "access": "fetched_and_read",
+        "quote": "At its best-performing Columbus test location, the system achieved 86 percent fully autonomous order accuracy, with service times 22 seconds faster than the market average"
+      },
+      {
+        "url": "https://tabletransfers.com/blog/posts/inside-wendys-freshai-year-two-the-first-brand-to-stick-with-drive-thru-voice/",
+        "publisher": "TableTransfers (blog; low reliability)",
+        "date": "2026-01-06",
+        "supports": "Public-record compilation; no 2026 store count.",
+        "access": "fetched_and_read",
+        "quote": "Wendy’s hasn’t named a target or a current rate publicly."
+      },
+      {
+        "url": "https://www.aol.com/finance/wendys-wen-q4-2025-earnings-152007073.html",
+        "publisher": "AOL (Q4 2025 earnings call transcript)",
+        "date": "2026-02",
+        "supports": "Transcript located by search; not opened, FreshAi mention unknown.",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "Growth through May 2025 was read on Wendy's blog and trade pages. Whether the 500+ target was met and the 2026 footprint are unverified; 'scaled' describes the position at May 2025."
+  },
+  {
+    "company": "Yum Brands / Taco Bell",
+    "industry": "Restaurants (QSR)",
+    "initiative": "Drive-thru Voice AI",
+    "announced": "2023 (rollout began); 2024-07 (expansion to hundreds of US stores announced)",
+    "in_window": true,
+    "what_was_built": "AI voice ordering at Taco Bell drive-thrus with vendor Omilia (partner since 2023), working with Yum's proprietary Byte by Yum platform (introduced early 2025). In March 2025 Yum also partnered with Nvidia on a drive-thru voice AI using Yum's tools and Nvidia frameworks.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "tool_and_system_integration",
+      "process_or_org_redesign",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Omilia voice-AI platform for drive-thru order taking.",
+        "fate": "extended",
+        "fate_date": "2026-07",
+        "stated_reason": "Mathews: Omilia's platform 'has proven itself at scale in select U.S. restaurants'",
+        "evidence_url": "https://www.nrn.com/quick-service/taco-bell-s-drive-thru-voice-ai-expands-to-nearly-900-restaurants"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Yum/Nvidia-based drive-thru voice AI announced March 2025.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Taco Bell says only that it works with a variety of providers, including Nvidia",
+        "evidence_url": "https://www.restaurantdive.com/news/taco-bell-omilia-drive-thru-ai-deployment/824564/"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Byte by Yum platform tying voice AI to menus, stock levels and restaurant systems.",
+        "fate": "kept",
+        "fate_date": "2026-11",
+        "stated_reason": null,
+        "evidence_url": "https://www.restaurantbusinessonline.com/technology/taco-bell-doubles-down-voice-ai"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "Policy on where voice AI is used versus a human order-taker.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Mathews (via WSJ, reported second-hand): thinking about 'where and where not to deploy the technology'",
+        "evidence_url": "https://www.restaurantbusinessonline.com/technology/taco-bell-doubles-down-voice-ai"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "After reaching about 500 restaurants, Taco Bell slowed and rethought deployment in August 2025 after complaints and trolling (an order for 18,000 cups of water); its technology chief said busier restaurants may be better served by a human. It then expanded: 890+ US restaurants in 38 states with Omilia by July 2026, more than 900 by November 2026, with 1,500 targeted by end of 2026. Which system was slowed remains unresolved: Restaurant Dive says the Nvidia-based system was the one deployed to about 500 restaurants and then slowed, but NRN and Restaurant Business do not say, and a search result (AOL) reports about 500 locations with voice AI at a Taco Bell event without naming the system. The WSJ interview behind the 2025 reports was not read.",
+    "change_driver": "not_applicable",
+    "reported_results": "890+ US restaurants in 38 states (July 2026); more than 900 (November 2026); target of more than 1,500 by end of 2026. Company-stated for those restaurants: average 6% improvement in drive-thru satisfaction, about 1.5% sales lift, better team-member retention (not independently audited).",
+    "sources": [
+      {
+        "url": "https://www.bloomberg.com/news/articles/2024-07-31/taco-bell-yum-to-expand-ai-drive-thru-to-hundreds-of-us-restaurants",
+        "publisher": "Bloomberg",
+        "date": "2024-07-31",
+        "supports": "Expansion to hundreds of US restaurants.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://www.restaurantdive.com/news/taco-bell-omilia-drive-thru-ai-deployment/824564/",
+        "publisher": "Restaurant Dive",
+        "date": "2026-07-07",
+        "supports": "Omilia partnership expanded; says the Nvidia-based system went to about 500 restaurants before the August 2025 slowdown.",
+        "access": "fetched_and_read",
+        "quote": "It was then deployed to about 500 restaurants."
+      },
+      {
+        "url": "https://www.nrn.com/quick-service/taco-bell-s-drive-thru-voice-ai-expands-to-nearly-900-restaurants",
+        "publisher": "Nation's Restaurant News",
+        "date": "2026-07-08",
+        "supports": "890+ stores in 38 states; Omilia one of several Byte by Yum partners.",
+        "access": "fetched_and_read",
+        "quote": "Building on a relationship that began in 2023, the technology is now available in over 890 domestic restaurants across 38 states."
+      },
+      {
+        "url": "https://www.restaurantbusinessonline.com/technology/taco-bell-doubles-down-voice-ai",
+        "publisher": "Restaurant Business",
+        "date": "2026-11-04",
+        "supports": "900+ restaurants; 1,500 target; satisfaction, sales-lift and retention claims.",
+        "access": "fetched_and_read",
+        "quote": "More than 900 Taco Bell restaurants now use the technology and that is expected to increase to more than 1,500 restaurants by the end of the year."
+      },
+      {
+        "url": "https://www.pymnts.com/?p=2978357",
+        "publisher": "PYMNTS (summarising WSJ)",
+        "date": "2025-08-28",
+        "supports": "Taco Bell reconsidering which tasks voice AI should handle.",
+        "access": "fetched_and_read",
+        "quote": "Taco Bell is reportedly rethinking how it deploys voice artificial intelligence (AI) in its drive-through locations."
+      },
+      {
+        "url": "https://www.aol.com/news/yums-taco-bell-shows-off-110149441.html",
+        "publisher": "AOL (Reuters)",
+        "date": "2025",
+        "supports": "About 500 US locations had AI voice ordering at the time of a Taco Bell event (per search-result summary).",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "2026 store counts and the Omilia expansion were read on three trade pages citing a press release and company statements. Which voice system the 2025 slowdown applied to is contradicted between sources and stays open."
+  },
+  {
+    "company": "Bloomberg",
+    "industry": "Financial data / media",
+    "initiative": "BloombergGPT (50-billion-parameter finance LLM)",
+    "announced": "2023-03",
+    "in_window": true,
+    "what_was_built": "A 50-billion-parameter LLM trained in-house on Bloomberg's financial data plus general text, presented in a research paper and press release. Bloomberg said it beat similarly sized open models on financial tasks.",
+    "layers": [
+      "custom_or_finetuned_model",
+      "data_and_context_access",
+      "evals_and_testing"
+    ],
+    "components": [
+      {
+        "layer": "custom_or_finetuned_model",
+        "description": "BloombergGPT, a 50-billion-parameter LLM trained on Bloomberg financial data plus general text.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": "Bloomberg: a research model 'not used at all in any of our products'; no statement on whether it is still maintained",
+        "evidence_url": "https://belitsoft.com/bloomberggpt"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Proprietary financial training corpus assembled for the model.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://belitsoft.com/bloomberggpt"
+      },
+      {
+        "layer": "evals_and_testing",
+        "description": "Financial and general benchmarks reported in the paper.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://arxiv.org/html/2305.05862v2"
+      }
+    ],
+    "status_late_2026": "ended_or_dropped",
+    "change_type": "none_evident",
+    "what_changed": "BloombergGPT was a research model that was not released or put into a product. Two on-record Bloomberg statements now support this. CTO Shawn Edwards said in a January 2024 CIO.com interview (auto-generated transcript read) that it was a research project and that Bloomberg did not release the model because of hallucination and safety questions. Wayne Barlow, Global Head of Terminal Products, told A-Team Insight in April 2026 that it 'was a research model and is actually not used at all in any of our products' (the A-Team page was blocked; the quote was read on a secondary page that links to it and appears in search results for the A-Team article). Bloomberg's shipped AI (ASKB, beta February 2026) is built on multiple commercial and open-weight LLMs. change_type is 'none_evident' because nothing deployed was changed; the status label means the model was not carried into products.",
+    "change_driver": "unknown",
+    "reported_results": "No usage figures. A 2023 academic study found ChatGPT and GPT-4 beat BloombergGPT on many, not all, financial text tasks.",
+    "sources": [
+      {
+        "url": "https://www.bloomberg.com/company/press/bloomberggpt-50-billion-parameter-llm",
+        "publisher": "Bloomberg (press release)",
+        "date": "2023-03-30",
+        "supports": "Launch of the 50-billion-parameter model.",
+        "access": "fetch_failed",
+        "access_note": "Site blocked automated access (HTTP 403 / bot challenge); claim rests on search-result text from the first pass."
+      },
+      {
+        "url": "https://arxiv.org/html/2305.05862v2",
+        "publisher": "arXiv (Queen’s University / J.P. Morgan AI Research paper)",
+        "date": "2023",
+        "supports": "ChatGPT and GPT-4 can outperform the domain-specific model on several financial tasks.",
+        "access": "fetched_and_read",
+        "quote": "Currently, there have been only a handful of LLMs specifically trained within the finance domain."
+      },
+      {
+        "url": "https://www.cio.com/podcast/1296626/cto-shawn-edwards-on-bloombergs-evolving-data-and-ai-approaches.html",
+        "publisher": "CIO.com (podcast with CTO Shawn Edwards; auto-generated transcript)",
+        "date": "2024-01-22",
+        "supports": "CTO: research project; model not released because of hallucination and safety.",
+        "access": "fetched_and_read",
+        "quote": "So this was a research project, we since then we did not take this model and just release it because of all the other issues that we mentioned, the hallucination problem, and and how do you build safety into these models, there was a lot for us to learn before we released a model like that."
+      },
+      {
+        "url": "https://belitsoft.com/bloomberggpt",
+        "publisher": "Belitsoft (vendor blog; low reliability)",
+        "date": "2025-04 (page updated 2026)",
+        "supports": "Relays Barlow's April 2026 statement to A-Team Insight.",
+        "access": "fetched_and_read",
+        "quote": "However, in April 2026, Wayne Barlow, Global Head of Terminal Products at Bloomberg, told A-Team Insight that \"BloombergGPT was a research model and is actually not used at all in any of our products\"."
+      },
+      {
+        "url": "https://www.marketsmedia.com/bloomberg-introduces-agentic-ai-to-the-terminal/",
+        "publisher": "Markets Media (Bloomberg announcement)",
+        "date": "2026-02-23",
+        "supports": "ASKB built on commercial and open-weight LLMs.",
+        "access": "fetched_and_read",
+        "quote": "Built using multiple commercial and open weight LLMs in alignment with Bloomberg’s Responsible AI principles, ASKB grounds every response in high-quality, trusted data and includes transparent attribution to original research documents and news sources."
+      },
+      {
+        "url": "https://a-teaminsight.com/blog/inside-bloombergs-askb-roadmap-the-data-moat-behind-the-ai/",
+        "publisher": "A-Team Insight (interview with Wayne Barlow)",
+        "date": "2026-04",
+        "supports": "Original source of the 'research model ... not used at all in any of our products' statement.",
+        "access": "fetch_failed",
+        "access_note": "HTTP 403. The quoted sentence appears in search-result text for this URL."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "The CTO's 2024 statement was read directly; the 2026 product-head statement was read second-hand and matched in search results, but not on the original page. Bloomberg's own launch release was blocked."
+  },
+  {
+    "company": "Thomson Reuters",
+    "industry": "Professional information / legal",
+    "initiative": "CoCounsel (via $650M Casetext acquisition)",
+    "announced": "2023-06 (deal signed; closed 2023-08)",
+    "in_window": true,
+    "what_was_built": "Thomson Reuters bought Casetext, whose CoCounsel legal assistant was built on GPT-4 with early access from OpenAI, for document review, research memos, deposition prep and contract analysis. Bought rather than built, then integrated with Westlaw and Practical Law content.",
+    "layers": [
+      "custom_or_finetuned_model",
+      "scaffolding_rag_orchestration_prompting",
+      "data_and_context_access",
+      "tool_and_system_integration",
+      "evals_and_testing",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Casetext's CoCounsel, bought for $650 million and kept as the product line.",
+        "fate": "kept",
+        "fate_date": "2026-08",
+        "stated_reason": null,
+        "evidence_url": "https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-launches-next-generation-of-cocounsel-legal-the-ai-ecosystem-built-for-legal-professionals"
+      },
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "First-generation architecture of specialised skills and guided workflows with routing between them.",
+        "fate": "replaced",
+        "fate_date": "2026-08",
+        "stated_reason": "TR: routing 'grew more complex' and the burden on users grew; 'Core systems must be rebuilt'",
+        "evidence_url": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/"
+      },
+      {
+        "layer": "custom_or_finetuned_model",
+        "description": "Model layer: GPT-4 only at acquisition, now several frontier models plus a proprietary legal LLM.",
+        "fate": "extended",
+        "fate_date": "2026-02",
+        "stated_reason": "TR: 'We remain model agnostic. The model layer will evolve.'",
+        "evidence_url": "https://www.thomsonreuters.com/en/press-releases/2026/february/one-million-professionals-turn-to-cocounsel-as-thomson-reuters-scales-ai-for-regulated-industries"
+      },
+      {
+        "layer": "data_and_context_access",
+        "description": "Grounding in Westlaw, Practical Law, KeyCite and permissioned customer documents through structured content tools.",
+        "fate": "extended",
+        "fate_date": "2026-03",
+        "stated_reason": "TR: 'content native by design'",
+        "evidence_url": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/"
+      },
+      {
+        "layer": "evals_and_testing",
+        "description": "Evaluation: from per-skill success rates to expert-reviewed end-to-end task completion.",
+        "fate": "replaced",
+        "fate_date": "2026-03",
+        "stated_reason": "TR: 'we now measure whether the system can complete a natural task end to end'",
+        "evidence_url": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "MCP integration bringing CoCounsel Legal into Claude workflows.",
+        "fate": "extended",
+        "fate_date": "2026-05",
+        "stated_reason": null,
+        "evidence_url": "https://www.thomsonreuters.com/en/press-releases/2026/may/thomson-reuters-and-anthropic-expand-partnership-to-connect-claude-with-cocounsel-legal"
+      }
+    ],
+    "status_late_2026": "rebuilt_or_replatformed",
+    "change_type": "true_rebuild",
+    "what_changed": "Thomson Reuters says it decided 'over the past year' (written March 2026) to rebuild CoCounsel Legal: the first generation was built around specialised skills and guided workflows whose routing grew complex; the new one plans, selects tools and retrieves content mid-workflow ('a platform re-architecture'). It is rebuilt on Anthropic's Claude Agent SDK (stated May 2026; general availability 20 August 2026). TR also describes a multi-model architecture (Claude, GPT, Gemini plus proprietary technology, February 2026), a proprietary legal-focused LLM powering a Tabular Analysis feature (August 2026), an MCP connection between Claude and CoCounsel Legal (May 2026, expanded August 2026) and a new end-to-end evaluation method.",
+    "change_driver": "model_improvement",
+    "reported_results": "Casetext had 10,000+ law firm and legal department customers at acquisition (2023). One million professionals across 107 countries and territories use CoCounsel (24 February 2026). 76% of unconstrained end-to-end legal workflows completed in the latest internal evaluation runs (March 2026).",
+    "sources": [
+      {
+        "url": "https://www.thomsonreuters.com/en/press-releases/2023/june/thomson-reuters-corporation-signs-definitive-agreement-to-acquire-casetext.html",
+        "publisher": "Thomson Reuters (press release)",
+        "date": "2023-06-26",
+        "supports": "$650M cash deal; CoCounsel powered by GPT-4; 10,000+ customers.",
+        "access": "fetched_and_read",
+        "quote": "Its key products include CoCounsel, an AI legal assistant launched in 2023 and powered by GPT-4 that delivers document review, legal research memos, deposition preparation, and contract analysis in minutes."
+      },
+      {
+        "url": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/",
+        "publisher": "Thomson Reuters (innovation blog)",
+        "date": "2026-03-10",
+        "supports": "Decision to rebuild; reasons; evaluation method; model-agnostic.",
+        "access": "fetched_and_read",
+        "quote": "Over the past year, we made the decision to rebuild CoCounsel Legal for the agent era."
+      },
+      {
+        "url": "https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-launches-next-generation-of-cocounsel-legal-the-ai-ecosystem-built-for-legal-professionals",
+        "publisher": "Thomson Reuters (press release)",
+        "date": "2026-08-20",
+        "supports": "General availability; built on Claude Agent SDK; proprietary legal LLM; expanded MCP.",
+        "access": "fetched_and_read",
+        "quote": "Built on Anthropic's Claude Agent SDK, CoCounsel Legal can plan, reason, and execute across complex legal workflows rather than respond to isolated prompts."
+      },
+      {
+        "url": "https://www.thomsonreuters.com/en/press-releases/2026/may/thomson-reuters-and-anthropic-expand-partnership-to-connect-claude-with-cocounsel-legal",
+        "publisher": "Thomson Reuters (press release)",
+        "date": "2026-05",
+        "supports": "MCP integration connecting Claude with CoCounsel Legal; rebuilt on Claude Agent SDK.",
+        "access": "fetched_and_read",
+        "quote": "New MCP integration brings CoCounsel Legal into Claude workflows to help legal work meet fiduciary-grade standards"
+      },
+      {
+        "url": "https://www.thomsonreuters.com/en/press-releases/2026/february/one-million-professionals-turn-to-cocounsel-as-thomson-reuters-scales-ai-for-regulated-industries",
+        "publisher": "Thomson Reuters (press release)",
+        "date": "2026-02-24",
+        "supports": "One million professionals; multi-model architecture.",
+        "access": "fetched_and_read",
+        "quote": "Thomson Reuters works with leading frontier models, including Anthropic’s Claude, OpenAI’s GPT and Google’s Gemini, alongside proprietary AI technology and structured datasets to maintain performance control and system-level oversight."
+      }
+    ],
+    "confidence": "high",
+    "confidence_note": "All five primary pages were read. The rebuild and its reasons are the company's own account. 'model_improvement' as driver is retained from the first pass but the company's stated reason is architectural (skills and routing did not scale), enabled by agent frameworks and reasoning models. A product sold to customers, not an internal tool."
+  },
+  {
+    "company": "Mercedes-Benz",
+    "industry": "Automotive",
+    "initiative": "ChatGPT in the MBUX voice assistant",
+    "announced": "2023-06",
+    "in_window": true,
+    "what_was_built": "Optional US beta from 16 June 2023 adding ChatGPT, through Microsoft's Azure OpenAI Service, to the 'Hey Mercedes' voice assistant in over 900,000 MBUX vehicles. Vendor model integrated into the existing in-car assistant.",
+    "layers": [
+      "tool_and_system_integration",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "ChatGPT through Microsoft's Azure OpenAI Service for general conversation.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://group.mercedes-benz.com/innovation/digitalisation/connectivity/car-voice-control-with-chatgpt.html"
+      },
+      {
+        "layer": "tool_and_system_integration",
+        "description": "Integration into the 'Hey Mercedes' MBUX voice assistant, delivered over the air.",
+        "fate": "extended",
+        "fate_date": "2025-01",
+        "stated_reason": "Källenius: partnership 'will further enhance in-car navigation'",
+        "evidence_url": "https://group.mercedes-benz.com/innovations/product-innovation/technology/ai-powered-conversational-search.html"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Google Cloud Automotive AI Agent (Gemini on Vertex AI) for navigation and points of interest.",
+        "fate": "extended",
+        "fate_date": "2025-01",
+        "stated_reason": "Added alongside the existing assistant",
+        "evidence_url": "https://group.mercedes-benz.com/innovations/product-innovation/technology/ai-powered-conversational-search.html"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "In January 2025 Mercedes and Google Cloud announced that the MBUX Virtual Assistant would gain conversational navigation and place search from Google Cloud's Automotive AI Agent (built on Gemini), starting with the new CLA on MB.OS, with rollout to further models planned. That makes the assistant multi-vendor on Mercedes's own account. Not verified on a page read: that the 2023 ChatGPT beta became a general feature, which ChatGPT and Bing versions are in the CLA, and the fleet figure of about 3 million vehicles.",
+    "change_driver": "not_applicable",
+    "reported_results": "Over 900,000 US vehicles eligible for the 2023 beta (Mercedes). The '3 million vehicles' figure is unverified.",
+    "sources": [
+      {
+        "url": "https://group.mercedes-benz.com/innovation/digitalisation/connectivity/car-voice-control-with-chatgpt.html",
+        "publisher": "Mercedes-Benz Group",
+        "date": "2023-06-16",
+        "supports": "ChatGPT integrated through Azure OpenAI Service; optional US beta for 900,000+ vehicles.",
+        "access": "fetched_and_read",
+        "quote": "Mercedes-Benz is integrating ChatGPT through Azure OpenAI Service, leveraging the enterprise-grade capabilities of Microsoft’s cloud and AI platform."
+      },
+      {
+        "url": "https://techcrunch.com/2023/06/15/mercedes-is-adding-chatgpt-to-its-infotainment-system-for-some-reason",
+        "publisher": "TechCrunch",
+        "date": "2023-06-15",
+        "supports": "Beta announcement coverage.",
+        "access": "fetched_and_read",
+        "quote": "The automaker is adding OpenAI’s conversational AI agent to its MBUX infotainment system, though what it could possibly be needed for is hard to say."
+      },
+      {
+        "url": "https://group.mercedes-benz.com/innovations/product-innovation/technology/ai-powered-conversational-search.html",
+        "publisher": "Mercedes-Benz Group",
+        "date": "2025-01-13",
+        "supports": "Google Cloud Automotive AI Agent for MBUX Virtual Assistant; CLA first.",
+        "access": "fetched_and_read",
+        "quote": "A rollout to further models with the MBUX Voice Assistant is also planned."
+      },
+      {
+        "url": "https://insideevs.com/news/782831/mercedes-cla-ai-assistant-review/about:blank",
+        "publisher": "InsideEVs",
+        "date": "2026 (est.)",
+        "supports": "CLA assistant stacks ChatGPT-4o, Bing and Google's agent.",
+        "access": "fetch_failed",
+        "access_note": "The listed URL (ending in about:blank) returned a page with no article text."
+      }
+    ],
+    "confidence": "medium",
+    "confidence_note": "The 2023 launch and the 2025 Google addition were read on Mercedes's own pages. Nothing read describes the 2026 state or confirms ChatGPT is still in the stack."
+  },
+  {
+    "company": "Pfizer",
+    "industry": "Pharma",
+    "initiative": "'Charlie' gen-AI marketing platform",
+    "announced": "2024-02",
+    "in_window": true,
+    "what_was_built": "Gen-AI 'marketing workbench' for content creation, editing, fact-checking and legal review in Pfizer's content supply chain, built with Publicis Groupe on its Marcel AI platform; content is labelled red/yellow/green by review risk. Reported in use by Pfizer's central marketing team, brand teams and agencies (Publicis, IPG).",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Content-generation and review workbench for marketing and agency staff.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/with-charlie-pfizer-is-building-a-new-generative-ai-platform-for-pharma-marketing"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Publicis Groupe's Marcel AI platform as the base.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/with-charlie-pfizer-is-building-a-new-generative-ai-platform-for-pharma-marketing"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "Red/yellow/green risk tiering to route content to medical and legal review.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/with-charlie-pfizer-is-building-a-new-generative-ai-platform-for-pharma-marketing"
+      }
+    ],
+    "status_late_2026": "no_public_followup",
+    "change_type": "none_evident",
+    "what_changed": "No 2025 or 2026 report on Charlie was found in one search; all coverage dates from the February 2024 launch.",
+    "change_driver": "unknown",
+    "reported_results": "Hundreds of users in central marketing and thousands across brands at launch (trade press, 2024).",
+    "sources": [
+      {
+        "url": "https://digiday.com/marketing/with-charlie-pfizer-is-building-a-new-generative-ai-platform-for-pharma-marketing",
+        "publisher": "Digiday",
+        "date": "2024-02",
+        "supports": "Charlie described by Pfizer CMO; built with Publicis on Marcel; risk tiers; users.",
+        "access": "search_result_only"
+      },
+      {
+        "url": "https://endpts.com/marketingrx-roundup-pfizer-talks-about-its-charlie-ai-marketing-bot-gilead-pledges-12m-for-hiv-prevention/",
+        "publisher": "Endpoints News",
+        "date": "2024",
+        "supports": "Pfizer talks about its 'Charlie' AI marketing bot.",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "Added in this pass from search-result text only: page fetching stopped working before these pages could be opened. No quotes. Treat every claim as unverified."
+  },
+  {
+    "company": "Siemens",
+    "industry": "Industrials",
+    "initiative": "Siemens Industrial Copilot (with Microsoft)",
+    "announced": "2023 (vision unveiled at Hannover Messe 2023; product available 2024-07)",
+    "in_window": true,
+    "what_was_built": "Generative-AI assistant for industrial engineering (automation code and engineering tasks), developed with Microsoft; Siemens Industrial Copilot for Engineering became available in July 2024.",
+    "layers": [
+      "scaffolding_rag_orchestration_prompting",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "scaffolding_rag_orchestration_prompting",
+        "description": "Engineering copilot for automation engineers.",
+        "fate": "extended",
+        "fate_date": null,
+        "stated_reason": "Expanded to a maintenance offering and industrial AI agents (2025, per search-result summaries)",
+        "evidence_url": "https://press.siemens.com/global/en/pressrelease/siemens-expands-industrial-copilot-new-generative-ai-powered-maintenance-offering"
+      },
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Microsoft as the AI platform partner.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://news.microsoft.com/source/2024/10/24/siemens-and-microsoft-scale-industrial-ai/"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "By October 2024 over 100 companies were reported using it (including Schaeffler and thyssenkrupp Automation Engineering). In 2025 Siemens added a gen-AI maintenance offering and announced industrial AI agents. Nothing dated 2026 was found. 'Scaled' describes the 2024-25 position.",
+    "change_driver": "not_applicable",
+    "reported_results": "100+ customer companies (October 2024); pilots of the maintenance copilot said to save on average 25% of reactive maintenance time (Siemens, 2025).",
+    "sources": [
+      {
+        "url": "https://news.microsoft.com/source/2024/10/24/siemens-and-microsoft-scale-industrial-ai/",
+        "publisher": "Microsoft (news release)",
+        "date": "2024-10-24",
+        "supports": "Availability since July 2024; 100+ companies using it.",
+        "access": "search_result_only"
+      },
+      {
+        "url": "https://press.siemens.com/global/en/pressrelease/siemens-expands-industrial-copilot-new-generative-ai-powered-maintenance-offering",
+        "publisher": "Siemens (press release)",
+        "date": "2025",
+        "supports": "Maintenance offering; 25% reactive maintenance time saving in pilots.",
+        "access": "search_result_only"
+      },
+      {
+        "url": "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp",
+        "publisher": "Siemens (press release)",
+        "date": null,
+        "supports": "Industrial Copilot expanded and adopted by thyssenkrupp.",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "Added in this pass from search-result text only: page fetching stopped working before these pages could be opened. No quotes. A product sold to customers, not an internal tool. Treat every claim as unverified."
+  },
+  {
+    "company": "Unilever",
+    "industry": "Consumer goods",
+    "initiative": "Beauty AI Studio (gen-AI marketing content with Brandtech Pencil Pro)",
+    "announced": "2024 (testing from Q1 2024 per Digiday; date of first public announcement not confirmed)",
+    "in_window": true,
+    "what_was_built": "In-house gen-AI content production for Beauty & Wellbeing brands (Dove, TRESemmé, Vaseline) built with The Brandtech Group's Pencil Pro, with a 'Brand DNAi' repository restricting models to approved brand voice, values and visual identity; Unilever said it would not be used to create images of people.",
+    "layers": [
+      "process_or_org_redesign",
+      "governance_and_controls",
+      "vendor_product_adoption"
+    ],
+    "components": [
+      {
+        "layer": "vendor_product_adoption",
+        "description": "Brandtech Group's Pencil Pro as the generation tool.",
+        "fate": "extended",
+        "fate_date": "2025-07",
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/inside-unilevers-ai-beauty-marketing-assembly-line-and-its-implications-for-agencies"
+      },
+      {
+        "layer": "governance_and_controls",
+        "description": "Brand DNAi repository of approved brand material as a guardrail.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/inside-unilevers-ai-beauty-marketing-assembly-line-and-its-implications-for-agencies"
+      },
+      {
+        "layer": "process_or_org_redesign",
+        "description": "In-housing of content production previously done with agencies.",
+        "fate": "unknown",
+        "fate_date": null,
+        "stated_reason": null,
+        "evidence_url": "https://digiday.com/marketing/inside-unilevers-ai-beauty-marketing-assembly-line-and-its-implications-for-agencies"
+      }
+    ],
+    "status_late_2026": "scaled",
+    "change_type": "expansion_only",
+    "what_changed": "In place across 18 markets by July 2025 (Digiday). A 2026 trade article on Unilever's beauty AI was found but not read, so the 2026 state is unknown. 'Scaled' describes mid-2025.",
+    "change_driver": "not_applicable",
+    "reported_results": "Creative assets produced 30% faster than before (company claim, 2025).",
+    "sources": [
+      {
+        "url": "https://digiday.com/marketing/inside-unilevers-ai-beauty-marketing-assembly-line-and-its-implications-for-agencies",
+        "publisher": "Digiday",
+        "date": "2025-07",
+        "supports": "Beauty AI Studio in 18 markets; Pencil Pro; Brand DNAi; testing from Q1 2024.",
+        "access": "search_result_only"
+      },
+      {
+        "url": "https://www.unilever.com/news/news-search/2025/how-ai-is-helping-drive-desire-at-scale-across-unilever/",
+        "publisher": "Unilever (news)",
+        "date": "2025",
+        "supports": "How AI is helping drive desire at scale across Unilever.",
+        "access": "search_result_only"
+      },
+      {
+        "url": "https://cosmeticsbusiness.com/how-unilever-is-using-artificial-intelligence-2026",
+        "publisher": "Cosmetics Business",
+        "date": "2026",
+        "supports": "Unilever beauty AI in 2026 (title only).",
+        "access": "search_result_only"
+      }
+    ],
+    "confidence": "low",
+    "confidence_note": "Added in this pass from search-result text only: page fetching stopped working before these pages could be opened. No quotes. In-window flag depends on Digiday's statement that testing began in Q1 2024. Treat every claim as unverified."
+  }
+]

@@ -12,8 +12,8 @@ What this means for positioning: CoworkerBench and ORGWorld both measure agents 
 
 ## How the earlier Atlas work connects
 
-- `company/atlas-profile.md` is the fixed company for all three operating models.
-- The "failure to fix" chain in `company/ai-opportunity-map.md` is the emergency procurement workflow.
+- `atlas/company-profile.md` is the fixed company for all three operating models.
+- The "failure to fix" chain in `atlas/opportunity-map.md` is the emergency procurement workflow.
 - A rig-day of downtime is priced at about $412K, so each scenario can be scored in dollars.
 - The earlier four-level context experiment (documents; plus who is asking; plus how the workflow runs; plus past decisions and the current situation) is a layer-by-layer test and lines up with the knowledge, authority, process and judgment layers.
 

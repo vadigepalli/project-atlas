@@ -1,15 +1,22 @@
 # Claude Code entry point — reconciled December 6, 2026
 
+## Owner-authorized build — December 6, 2026
+
+The owner reviewed the conclusions and explicitly chose to retain the original broader enterprise experience, with procurement as the first deep example, applying the research rigor and using parallel agents. This supersedes the implementation hold and the proposed reduction to a narrow-only product. Local implementation, manuscript drafting, tests and integration are authorized. Keep the approximately 50-page publication ambition and six connected experience areas; distinguish mapped enterprise breadth from executable/validated workflow depth. Review conclusions and dissent remain historical evidence, not overwritten.
+
+Implementation decisions within this authorization: one TypeScript domain engine, versioned synthetic content and a static Vite interface; no hosted services are required for the first local build. This is an implementation choice by the agent, not a separately owner-selected vendor. Live model provider/budget, final licenses, public sharing, push, deployment and merge remain separate decisions. No paid model runs until budget/provider authorization. Existing archive exposure remains unresolved. Work on `codex/atlas-enterprise-build`.
+
+
 Read `AGENTS.md` for the current shared Codex/Claude Code instructions, then `STATUS.md`, `PROJECT_CONTEXT.md`, `ROADMAP.md`, `DECISIONS.md` and the review synthesis. Preserve the original rules below as history and continue the rules not explicitly amended here.
 
 ## Current amendments
 
-1. **Implementation hold:** the owner must review the completed thesis review before any application build. A previous instruction to build in parallel does not apply. Research and documentation reconciliation are authorized now; publication, push and merge are not.
+1. **Implementation authorized:** the owner reviewed the research and selected the broader enterprise experience with procurement as the first deep example. Parallel local implementation, manuscript work and tests are authorized; publication, push and merge are not.
 2. **Open research direction:** the December 6 request authorizes rigorous research, including contrary evidence and prior-art review. The original applied focus remains; the phrase “not academic research” does not prohibit this work or excuse weak evidence.
-3. **Source attribution:** public companies and publications may be named in `research/` for the requested primary-source citations. Fictional company records remain fictional. Employer information, personal context and private archives stay excluded from outputs.
+3. **Source attribution:** public companies and publications may be named in `research/` and `publication/` for the requested primary-source citations. Fictional company records remain fictional. Employer information, personal context and private archives stay excluded from outputs.
 4. **Privacy reality:** the baseline repository is public and tracks private project history. The original “never released” rule expresses intent, not verified access control. See `research/repository-audit.md`; do not silently rewrite history or alter visibility.
 5. **Schedule/capacity:** December 18 is the current release target, and the owner confirms more dedicated time than the old ten-hours/week assumption. Neither statement authorizes release or establishes staffing. Scope recommendations await review.
-6. **Evidence and decisions:** review findings are not experimental results. Recommendations, proposed stacks/licenses and revised protocols remain pending. The approved company profile is unchanged.
+6. **Evidence and decisions:** review findings are not experimental results. Historical recommendations remain distinguishable from owner decisions. TypeScript/Vite is the implemented stack; licenses and the live experimental protocol remain pending. The approved company profile is unchanged.
 
 The short design brief, owner understanding, small pieces, plain-language walkthrough and weekly explain-back rules remain in force once building is authorized. Avoid repeated approval for choices the owner has already made.
 

@@ -1,41 +1,31 @@
 # Project status
 
-Updated December 6, 2026. Target release: December 18, 2026.
+Updated December 6, 2026. Target first release: December 18, 2026.
 
-**Current phase: thesis review complete; awaiting owner review and scope decision. Application implementation is on hold.**
+**Current phase: authorized broad build; integrated local working edition.** The owner reviewed the thesis findings, retained the original enterprise vision, chose procurement as the first deep example and requested parallel execution. The implementation hold is satisfied. Paid model comparisons are deferred by explicit owner choice; publication and merge remain approval-gated.
 
-## Completed in this task
+## Actual state
 
-- Inspected the actual repository and full December 4 handoff; recorded baseline and provenance.
-- Completed eight separate role-specific AI research reports under `research/reviews/`, with primary-source links, explicit judgments and evidence limits.
-- Synthesized thesis, scope, publication/application architecture, methodological changes and release gates in `research/thesis-validation.md`.
-- Established shared Codex/Claude instructions and reconciled historical plans without overwriting the approved company profile or private archive.
-- Recorded the existing public repository/private-history contradiction in `research/repository-audit.md`.
-
-## Observed state, distinct from plans
-
-| Area | Actual state |
+| Area | Observed state |
 | --- | --- |
-| Direction | Open research initiative and companion; December 18 target; more dedicated time available, amount unspecified |
-| Thesis | Reviewed, not experimentally validated; narrowed recommendation pending owner decision |
-| Company | Approved fictional profile v0.1 unchanged; proposed domain/economic amendments not yet accepted |
-| Application / simulator | Not implemented |
-| Application tests | No test suite exists; no application tests run |
-| Atlas experiments / results | None executed; no efficacy, reliability, human-effort or ROI finding |
-| Manuscript / interactive lab | Planning/review documents only; no finished publication or lab release |
-| Stack / model / licenses | Proposed, not selected or installed |
-| Branch | `codex/thesis-validation-2026-12-06`, based on `9465d8ddc0b96cfb71da238522b0bb2397d1c34d` |
-| Remote changes | No push, merge, deployment or publication in this task |
-| Privacy | Baseline remote observed public and tracks `private/PROJECT_GENESIS.md`; remediation unresolved |
+| Research | Eight independent role reports and synthesis preserved, including dissent; no new general-theory claim |
+| Company | Approved profile unchanged; explicit synthetic extensions in enterprise-model and procurement-spec documents |
+| Enterprise experience | Nine functions, twenty mapped processes, twelve rigs, financials, leadership, three connected value flows and eleven systems |
+| Application | Six working areas: enterprise, workflows, organizational design, experiments, economics, playbook |
+| Deep workflow | Twenty procurement teaching/development cases across ten families; trusted controls, scoped approvals, event history and conditional economics |
+| Evaluation | Separately authored full-history checker; deterministic baseline runner with all executions and provenance |
+| Live experiments | None. No provider configured or paid calls made. Draft plans and mock-only runner tests do not count as model evidence |
+| Intervention | Equal-fact serialization pilot; broader semantic representation contrast and research freeze remain pending independent review |
+| Manuscript | Complete broad working draft of approximately 10,000 words plus claim ledger, templates and printable edition; not externally validated or released |
+| Local stack | TypeScript + Vite, no hosted database or login; pinned dependencies and repeatable build |
+| Branch | `codex/atlas-enterprise-build`, based on local review commit `b9e6554` |
+| Remote | No push, merge, deployment or publication |
+| Exposure | Baseline remote remains public and tracks private history. No visibility/history remediation performed |
 
-## Recommendation and next decision
+## Verification and remaining work
 
-Conditional go for one bounded procurement case, a controlled comparison, a reusable decision packet and minimal evidence viewer. The devil's advocate recommends **no-go for the current combined December 18 scope**; its objection to the application's unproven necessity is preserved. This is not external expert consensus.
+See `docs/BUILD_VERIFICATION.md` for the final checks and artifact manifest, `docs/BROWSER_QA.md` for desktop/mobile interactions, and `docs/INDEPENDENT_BUILD_REVIEW.md` for adversarial findings and remediation verification. Tests check the declared simulation, not offshore safety, real ROI or learner effectiveness.
 
-The owner should review `research/thesis-validation.md`, choose the narrowed thesis and deliverable, resolve naming direction and available effort/model budget, and decide how to address existing archive exposure. Only then prepare the approved implementation design. Do not treat this status file or the roadmap as permission to build.
+Next work is domain/reader challenge, a separately reviewed evaluation dataset and actual representation intervention, manuscript editing/exhibits, and release preparation. Independent clean-source reproduction has passed using cached dependencies. Provider/model, budget, practical effect threshold, licensing and archive-exposure decisions remain outstanding. Do not relabel teaching fixtures held-out or mock tests real model runs.
 
-If evidence cannot be ready by December 18, the proposed alternatives are a clearly labeled teaching/protocol preview or a research checkpoint. Both require explicit acceptance of changed scope. Publication and merge remain separately gated on concrete candidates.
-
-## Verification record
-
-Documentation verification is recorded in `research/documentation-verification.md`. It checks file completeness, local links, preservation hashes and scope of changes. It is not application testing, experiment reproduction, external domain validation or release approval.
+Run locally with `npm ci` then `npm run dev`; see README for all verification commands. No background autonomous work is implied by the dated roadmap. Continue in active sessions without reopening the already authorized broad build.

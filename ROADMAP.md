@@ -1,28 +1,37 @@
-# Roadmap — current and historical plans
+# Roadmap — broad enterprise, deep evidence
 
-Updated December 6, 2026. **Implementation is on hold pending owner review of the thesis conclusions.** Dates below are conditional planning targets, not authorized work or completion claims. See `STATUS.md` for actual state and `research/thesis-validation.md` for acceptance criteria.
+Updated December 6, 2026. The owner reviewed the eight reports and retained the original broader enterprise experience with procurement as the first deep case. Parallel local implementation is authorized. Paid model runs are explicitly deferred until provider and budget are chosen. No push, publication, deployment or merge is authorized.
 
-## Current phase: independent validation
+## Current delivery tracks
 
-Eight role-specific research reports, a synthesis, repository audit and reconciled working instructions are the current deliverables. The owner has confirmed more dedicated time is available; hours and team size are not specified. The November schedule below is retained historically, not used as a current capacity estimate.
-
-## Proposed sequence after the owner reviews the conclusions
-
-| Target window | Work proposed | Exit evidence / decision |
+| Track | Implemented now | Remaining to December 18 |
 | --- | --- | --- |
-| Dec 7–8 | Decide thesis/title/scope; specify one procurement case; preregister the comparison; review industry assumptions and repository exposure | Owner chooses scope; policy and evaluator specifications frozen; implementation design approved |
-| Dec 9–11 | Implement only the deterministic workflow and independent checks, if authorized; prepare the worked decision packet | Reset, authority, eligibility, timing, oracle and negative controls verified; decide whether model evaluation is ready |
-| Dec 12–14 | Conduct frozen paired evaluation if ready; draft evidence section; add a minimal inspection interface only if it serves a tested reader need | Complete failure accounting, real traces and scenario-level results; otherwise choose an explicitly labeled teaching/protocol preview |
-| Dec 15–17 | Freeze evidence and manuscript; independent reproduction and reader walkthrough; resolve source, license and exposure issues | Release acceptance checklist complete; no unresolved critical defect; concrete candidate ready for owner review |
-| Dec 18 | Release decision | Publish or share only after explicit approval; otherwise retain a local reviewed candidate and record the remaining gaps |
+| Enterprise | Nine functions, twenty mapped processes, twelve rigs, financial model, leadership, connected value flows and system records | Domain/source challenge, usability and wording refinement; additional executable workflows are outside the first deep slice |
+| Application | Six connected areas; responsive local preview; downloads and interactive procurement/economics | External reader walkthrough, release accessibility check and final polish |
+| Procurement | Twenty teaching cases, common controls, three conventional strategies, independent history evaluator | Separate independently challenged evaluation set; qualification of domain fidelity |
+| Experiments | Reproducible deterministic runner; provider-neutral boundary, mock tests, plan-bound budgets, draft protocol | Independently reviewed intervention, frozen dataset/prompts/thresholds, provider and spending choice, then actual model comparison |
+| Publication | Full ~10,000-word broad manuscript, claim ledger, six templates, printable working edition | Editorial/domain review, exhibits and editing toward ~50 designed pages; replace no-results section only with genuine evidence |
+| Release | Local branch, clean-source reproduction, source/asset separation, private-file serving checks | Existing archive exposure remediation, final licenses, release-candidate reproduction and explicit release/merge approval |
 
-Do not compress evaluator or reproducibility checks to protect scope. If approval or foundations arrive late, reduce the product or move the empirical release. More agent concurrency is not a substitute for domain review, stable specifications or owner decisions.
+## Dated checkpoints
 
-## Proposed scope limits
+| Dates | Milestone | Acceptance evidence |
+| --- | --- | --- |
+| Dec 6–8 | Integrate enterprise breadth and first deep case | Connected local experience, meaningful tests, complete working manuscript, documented limits and independent implementation audit |
+| Dec 9–11 | Challenge cases and freeze the research design | Field-level treatment diff, independent adjudication status, reviewed evaluation dataset and evaluator; reader walkthrough; no unresolved control defect |
+| Dec 12–14 | Conduct authorized evaluation and revise publication | Only after provider/budget choice: pinned inputs, all failures/retries, paired family-aware analysis, costs and null/adverse results retained |
+| Dec 15–17 | Prepare release candidate | Reproduction, edited publication, checked figures/links/claims, accessibility, rights/privacy and matching artifact manifest |
+| Dec 18 | Owner release decision | Concrete candidate approved; no automatic public action because of the date |
 
-Preferred first edition: one industrial workflow, one bounded comparison, one complete practitioner decision packet and a thin evidence viewer. Preserve the approximately 50-page ambition as optional depth, not a required minimum. A shorter edition or protocol-only fallback changes the original deliverable and needs the owner's acceptance. Neither counts as a completed empirical validation.
+These are targets, not a guarantee or unattended schedule. More agent capacity accelerates independent work; it does not remove shared-specification, domain-review or owner dependencies. The current serialization pilot is not the broader authority-representation experiment. It cannot be silently upgraded into that claim.
 
-Defer additional workflows, a whole-enterprise portal, generalized compiler, anonymous live inference, multi-provider infrastructure, uploads, multi-tenant services and broad model leaderboards. Stack and licenses remain unchosen. Apply the detailed release gates in the synthesis, including the existing public/private-history contradiction.
+## Decision gates
+
+The owner accepted breadth and rejected the narrow-only product recommendation. The review's methodological and provenance gates remain: no fake results, competent automation baseline, common enforcement, separate scoring, economic counterfactuals, synthetic labels and honest external-validity limits. If empirical work cannot be completed by December 18, present the actual scope and seek acceptance of a changed release promise; do not automatically substitute a protocol preview for the chosen vision.
+
+## Preserved planning history
+
+The December 6 thesis-validation commit `b9e6554` contains the earlier proposed narrow roadmap and review recommendations. They are superseded as product scope by the owner's subsequent direction, not erased as research evidence. The original November plan follows.
 
 ## Historical November 30 plan (retained verbatim below)
 

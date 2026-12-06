@@ -1,5 +1,12 @@
 # Shared instructions for Codex and Claude Code
 
+## Owner-authorized build — December 6, 2026
+
+The owner reviewed the conclusions and explicitly chose to retain the original broader enterprise experience, with procurement as the first deep example, applying the research rigor and using parallel agents. This supersedes the implementation hold and the proposed reduction to a narrow-only product. Local implementation, manuscript drafting, tests and integration are authorized. Keep the approximately 50-page publication ambition and six connected experience areas; distinguish mapped enterprise breadth from executable/validated workflow depth. Review conclusions and dissent remain historical evidence, not overwritten.
+
+Implementation decisions within this authorization: one TypeScript domain engine, versioned synthetic content and a static Vite interface; no hosted services are required for the first local build. This is an implementation choice by the agent, not a separately owner-selected vendor. Live model provider/budget, final licenses, public sharing, push, deployment and merge remain separate decisions. No paid model runs until budget/provider authorization. Existing archive exposure remains unresolved. Work on `codex/atlas-enterprise-build`.
+
+
 Effective December 6, 2026. These rules reconcile the November 30 repository with the December 4 handoff and the owner's December 6 review request. The historical rules remain in `CLAUDE.md`; this file contains the current shared interpretation.
 
 ## Start and authority
@@ -10,8 +17,8 @@ The owner's latest explicit instructions take precedence. Confirmed decisions ou
 
 ## Current implementation and publication gate
 
-- The authorized task is independent research, synthesis and repository-instruction reconciliation.
-- **Do not build Atlas Lab until the thesis review is complete, the owner has reviewed its conclusions, and the owner directs the next scope.** Completion of reports alone does not open the gate.
+- Authorized scope now includes local implementation of the broader six-area enterprise experience, the procurement deep case, the manuscript, preparation of experiments and verification.
+- **The owner-review implementation gate is satisfied.** The owner chose the broad enterprise vision with procurement as the first deep example and instructed parallel execution. Do not seek that permission again.
 - Work on a separate `codex/` branch. Do not push, merge, publish, deploy or invite external users without approval. A public repository's existing visibility does not authorize new publication.
 - Before a later nontrivial build, present the concrete design, two or three meaningful choices and a recommendation. Obtain the owner's decision unless that exact choice is already authorized. Do not repeat approvals already given.
 - Build in small explainable pieces. Afterwards explain what exists, how to run it, what was verified, and what remains unverified. Keep implementation, testing, experiments and release state distinct.
@@ -29,11 +36,11 @@ Label claims as established source findings, author-reported preprint findings, 
 
 Use public sources and explicitly authorized synthetic material. Never use employer records, personal financial information, credentials or private correspondence. Do not copy private chat archives into research reports, fixtures, release packages or model prompts.
 
-The November 30 rule excluding real reference-company names from all non-private files is narrowed for the explicitly requested source-backed research: `research/` may identify public companies and publications when necessary for attribution. This does not permit employer identification, personal context, copied proprietary material or renaming a real company to create Atlas. Company records remain fictional.
+The November 30 rule excluding real reference-company names from all non-private files is narrowed for the explicitly requested source-backed research: `research/` and `publication/` may identify public companies and publications when necessary for attribution. This does not permit employer identification, personal context, copied proprietary material or renaming a real company to create Atlas. Company records remain fictional.
 
 The baseline repository is public and already tracks `private/PROJECT_GENESIS.md`. This contradicts its intended privacy boundary. **Do not infer privacy from a directory name.** Keep further release work local pending an owner-reviewed remediation decision. Do not change remote visibility, delete existing history or force-push as an automatic fix. Ignore rules cannot undo tracking or previous exposure. See `research/repository-audit.md`.
 
-## Rules for future implementation, after approval
+## Implementation rules
 
 - Atlas must run without AI. Compare AI against capable conventional automation.
 - Define structured facts, domain rules, units, provenance and policy versions before generated emails or documents. Keep canonical facts separate from stale or conflicting observations.
@@ -42,7 +49,7 @@ The baseline repository is public and already tracks `private/PROJECT_GENESIS.md
 - Compute valid outcomes from specifications; independently challenge the evaluator with boundary cases and incorrect trajectories. Do not expose solutions or oracle fields through agent tools.
 - Freeze protocol, scenarios, endpoints, budgets and analysis before evaluation. Preserve failures, retries, amendments and null/adverse outcomes. Repeated runs of one case are not independent business cases.
 - Distinguish attempted violations from blocked actions and actual state changes; necessary escalation from unnecessary refusal; replay from a new live run; simulated benefits from measured costs and realized returns.
-- Choose one domain implementation. Stack, hosting, licenses and model-provider selection are not yet approved. Prefer reuse with verified licenses and pinned versions; do not import a full benchmark stack without a demonstrated need.
+- Choose one domain implementation. TypeScript/Vite is the current local implementation choice. Hosting, licenses and model-provider selection remain undecided. Prefer reuse with verified licenses and pinned versions; do not import a full benchmark stack without a demonstrated need.
 
 ## Handoff discipline
 

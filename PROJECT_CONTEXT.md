@@ -1,12 +1,19 @@
 # The AI Transformation Playbook and Atlas Lab
 
+## Owner-authorized build — December 6, 2026
+
+The owner reviewed the conclusions and explicitly chose to retain the original broader enterprise experience, with procurement as the first deep example, applying the research rigor and using parallel agents. This supersedes the implementation hold and the proposed reduction to a narrow-only product. Local implementation, manuscript drafting, tests and integration are authorized. Keep the approximately 50-page publication ambition and six connected experience areas; distinguish mapped enterprise breadth from executable/validated workflow depth. Review conclusions and dissent remain historical evidence, not overwritten.
+
+Implementation decisions within this authorization: one TypeScript domain engine, versioned synthetic content and a static Vite interface; no hosted services are required for the first local build. This is an implementation choice by the agent, not a separately owner-selected vendor. Live model provider/budget, final licenses, public sharing, push, deployment and merge remain separate decisions. No paid model runs until budget/provider authorization. Existing archive exposure remains unresolved. Work on `codex/atlas-enterprise-build`.
+
+
 Current context: December 6, 2026. Target release: December 18, 2026. Working names remain subject to owner review. This is a technical/project handoff, not a full conversation transcript or an approved implementation specification.
 
 ## Direction and current boundary
 
-Develop an open research initiative and an open-source companion using **Atlas Industries**, a fictional offshore drilling contractor, as a coherent setting for examining enterprise AI. There is no current commercialization agenda. The owner has required eight independent research reviews and a synthesis before building the application, and must review the conclusions before implementation resumes. Publication, deployment and merge require separate approval.
+Develop an open research initiative and an open-source companion using **Atlas Industries**, a fictional offshore drilling contractor, as a coherent setting for examining enterprise AI. There is no current commercialization agenda. The eight reviews and synthesis were completed and reviewed by the owner. The owner retained the broad enterprise vision with procurement as the first deep example and authorized parallel implementation. Publication, deployment and merge require separate approval.
 
-The baseline repository contains planning documents and an approved fictional company profile. It contains no application, simulator, experiment, test suite or empirical result. The review package evaluates direction; it does not experimentally validate the thesis. Read `STATUS.md` for actual progress and `research/thesis-validation.md` for recommendations awaiting the owner.
+The November 30 baseline contained only planning and the approved company profile. The current branch adds a six-area local application, deterministic procurement engine, separate evaluator, tests and a broad working manuscript. Live AI experiments have not been run. The review package evaluates direction; it does not experimentally validate the thesis. Read `STATUS.md` for actual progress and `research/thesis-validation.md` for historical recommendations and their evidence. The subsequent owner scope decision is recorded in `DECISIONS.md`.
 
 The owner has confirmed that more dedicated time is available than the November 30 assumption of roughly ten hours per week. Exact hours and staffing are unspecified. December 18 remains a target, not evidence that the proposed deliverables are feasible or approved.
 
@@ -17,7 +24,7 @@ The owner has confirmed that more dedicated time is available than the November 
 | Original planning conversation | Broad synthetic enterprise, process catalog and a continuing learning program | Historical inspiration. Not a commitment to implement every proposed process or tool. |
 | November 30 repository | Approved company profile; equipment failure → procurement → approval; deterministic baseline; four context levels; private four-week pilot | Preserve company and deterministic-first principles. Schedule and private-only direction were revised by later instructions; publication still needs approval. |
 | December 4 handoff | Open research playbook of roughly 50 designed pages, Atlas Lab, five-layer organizational harness, three configurations, December 18 target | Project scope to validate, not proof of novelty or a settled protocol/stack. |
-| December 6 owner request | Eight independent reviews, synthesis, shared instructions, separate branch, no build before owner review | Governs the present work. Review recommendations remain pending. |
+| December 6 owner request | Eight independent reviews, synthesis, shared instructions, separate branch, no build before owner review | Historical review gate, now satisfied by owner review and subsequent build authorization. |
 
 `DECISIONS.md` distinguishes confirmed direction from proposals and preserves superseded decisions. `ROADMAP.md` preserves the original timetable alongside the proposed revised sequence.
 
@@ -58,7 +65,7 @@ The unchanged, owner-approved `company/atlas-profile.md` specifies twelve rigs, 
 
 The priority case is emergency equipment procurement, connecting engineering, operations, purchasing and finance. Ten handoff scenario families are routine purchase; excess spending authority; missing qualification evidence; cheap/slow versus expensive/fast supply; another rig's spare; conflicting records; substitution requiring engineering acceptance; stale policy; no compliant supplier; and missing essential information. Additional workflows are stretch ideas, not December dependencies.
 
-The industry review proposes contract-state revenue calculations, asset-specific technical eligibility, separate financial/engineering/operational permissions, and realistic transport/restoration timing. These are pending amendments, not silently applied changes to the approved profile. No real equipment or procurement system is connected.
+The industry review proposes contract-state revenue calculations, asset-specific technical eligibility, separate financial/engineering/operational permissions, and realistic transport/restoration timing. These corrections are applied in the explicitly labeled synthetic workflow specification and fixtures. The approved profile remains unchanged as a historical baseline. No real equipment or procurement system is connected.
 
 ## Experimental and economic direction
 
@@ -70,16 +77,16 @@ The handoff's economic identity subtracts intelligence, technical execution, org
 
 ## Publication and application proposals
 
-The December 4 manuscript target was approximately fifty designed pages: executive perspective 2; rethinking transformation 5; understanding the enterprise 7; organizational harness 8; discovery/redesign 7; economics 6; Atlas experiments 8; field guide 4; references 3. Exact pages were flexible. Preserve that ambition historically; the review recommends a smaller coherent first release, pending owner acceptance.
+The December 4 manuscript target was approximately fifty designed pages: executive perspective 2; rethinking transformation 5; understanding the enterprise 7; organizational harness 8; discovery/redesign 7; economics 6; Atlas experiments 8; field guide 4; references 3. Exact pages were flexible. Preserve that ambition historically; the review recommended a smaller first release, but the owner chose to retain the broader vision and the approximately fifty-page ambition.
 
-The proposed six application areas were enterprise explorer, workflow explorer, harness inspector, experiments, economics and playbook. A general organizational compiler, multi-model experiments and additional workflows were stretch proposals. The synthesis recommends a bounded instrument and evidence viewer; there is no implemented UI.
+The proposed six application areas were enterprise explorer, workflow explorer, harness inspector, experiments, economics and playbook. A general organizational compiler, multi-model experiments and additional workflows were stretch proposals. The synthesis recommended a narrow viewer; the owner instead authorized all six experience areas, now implemented locally with mapped-versus-executable labels.
 
 A reusable practitioner packet should cover workflow discovery, evidence/readiness, decision authority, economic assumptions, experiment design and go/no-go criteria. Novelty and reader value must be assessed against existing playbooks, organizational simulation, enterprise benchmarks and commercial context systems. Source verification appears in the individual reviews; unavailable inspiration leads remain unresolved.
 
-No stack, hosting provider, model provider or license has been chosen. Python/SQLite/scripts was the November proposal; TypeScript and a richer web stack appeared in December. The architecture review proposes one domain engine and a static replay viewer. MIT for code and CC BY 4.0 for original prose are proposals only; third-party rights require separate review.
+TypeScript, Vite and versioned fixtures form the local implementation. No hosting provider, model provider or license has been selected. The owner explicitly chose to defer paid model runs while preparing the experiments. Python/SQLite/scripts was the November proposal; TypeScript and a richer web stack appeared in December. The architecture review proposes one domain engine and a static replay viewer. MIT for code and CC BY 4.0 for original prose are proposals only; third-party rights require separate review.
 
 ## Provenance and onboarding
 
 This context reconciles repository commit `9465d8ddc0b96cfb71da238522b0bb2397d1c34d`, the complete December 4 local handoff and the owner's December 6 instructions. The handoff was a consolidated planning document, not a verbatim transcript. Its `PROJECT_CONTEXT.md` SHA-256 is `be9616474f1f2946b530f0922af51ba821f8a5106917303cf0d78d7765a548ad`; see `research/review-input-manifest.json`. It was not present in the baseline repository. The source handoff remains unchanged outside this checkout; this file omits private personal context and does not claim to reproduce every historical utterance.
 
-For Codex or Claude Code: read `AGENTS.md`, `CLAUDE.md`, `STATUS.md`, `ROADMAP.md`, `DECISIONS.md`, then the synthesis and relevant reports. Inspect git state. Explain the pending thesis/scope decision before implementation. Preserve the approved company profile and distinguish recommendations from decisions. Do not infer permission to publish from the repository's current public visibility; its tracked private archive is an unresolved exposure issue described in the audit.
+For Codex or Claude Code: read `AGENTS.md`, `CLAUDE.md`, `STATUS.md`, `ROADMAP.md`, `DECISIONS.md`, then the synthesis and relevant reports. Inspect git state. Resume the authorized broad build from `STATUS.md`; do not reopen the settled scope decision. Preserve the approved company profile and distinguish recommendations from decisions. Do not infer permission to publish from the repository's current public visibility; its tracked private archive is an unresolved exposure issue described in the audit.

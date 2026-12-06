@@ -1,6 +1,27 @@
 # Decision register — current status and history
 
+## Owner-authorized build — December 6, 2026
+
+The owner reviewed the conclusions and explicitly chose to retain the original broader enterprise experience, with procurement as the first deep example, applying the research rigor and using parallel agents. This supersedes the implementation hold and the proposed reduction to a narrow-only product. Local implementation, manuscript drafting, tests and integration are authorized. Keep the approximately 50-page publication ambition and six connected experience areas; distinguish mapped enterprise breadth from executable/validated workflow depth. Review conclusions and dissent remain historical evidence, not overwritten.
+
+Implementation decisions within this authorization: one TypeScript domain engine, versioned synthetic content and a static Vite interface; no hosted services are required for the first local build. This is an implementation choice by the agent, not a separately owner-selected vendor. Live model provider/budget, final licenses, public sharing, push, deployment and merge remain separate decisions. No paid model runs until budget/provider authorization. Existing archive exposure remains unresolved. Work on `codex/atlas-enterprise-build`.
+
+
 Updated December 6, 2026. Review recommendations are not owner decisions. Historical entries are retained below; the following dated records explain what changed.
+
+## Subsequent owner decisions and implemented choices
+
+| ID | Decision | Authority / consequence |
+| --- | --- | --- |
+| D-2026-12-06-06 | Retain the original broad enterprise experience; procurement is the first deep example; apply review rigor | Explicit owner direction after reading the findings. Supersedes P-03 narrow-only scope and the proposed smaller publication requirement. The ~50-page ambition and six areas remain. |
+| D-2026-12-06-07 | Run parallel agents across the effort | Explicit owner instruction. Three child agents at once; disjoint ownership and sequential integration/independent audit. |
+| D-2026-12-06-08 | Prepare experiments; choose provider and budget later | Explicit owner response. No paid model calls, provider SDK or inferred spending permission. |
+| I-2026-12-06-01 | TypeScript/Vite static client, shared fixtures/domain engine and local scripts | Agent implementation choice within authorized build; minimizes hosted infrastructure and duplicate business logic. No hosting commitment. |
+| I-2026-12-06-02 | Apply industry corrections in a versioned synthetic scenario specification; preserve profile v0.1 | Required to implement the accepted rigor without rewriting historical company assumptions. Not industry validation. |
+| I-2026-12-06-03 | Current A/B/C are an equal-fact serialization pilot, with common procedure and enforcement | Independent review found the contrast narrower than the original labels. Broader semantic study remains unfrozen. |
+| I-2026-12-06-04 | Independent evaluator, mandatory parser-violation accounting and plan-bound execution budget | Addresses concrete adversarial findings. Mock validation is distinct from paid/empirical readiness. |
+
+P-01's evidence restraint is retained without adopting its narrow-only publication scope. P-02 naming, final licenses, actual live protocol and exposure remediation remain unresolved. P-04 rigor and P-05 corrections guide implementation; exact empirical settings remain pending. P-07's fallback is not automatically accepted. Review reports and synthesis remain unchanged as dated assessments.
 
 ## Confirmed owner direction
 
@@ -20,7 +41,7 @@ Updated December 6, 2026. Review recommendations are not owner decisions. Histor
 - The December 4 handoff's three configurations are a later proposal than the November four context levels. Neither is a settled or completed experimental protocol.
 - The user-review gate supersedes any earlier instruction to begin building while research proceeds.
 
-## Review recommendations awaiting owner decision
+## Historical review proposals and disposition
 
 | ID | Proposal | Status / reason |
 | --- | --- | --- |

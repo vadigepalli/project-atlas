@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+playwright-report/
+test-results/
+artifacts/
+research/runs/local/
+# Existing tracked private history is NOT made private by this rule.
+private/
+
+output/

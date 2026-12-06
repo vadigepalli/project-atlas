@@ -56,3 +56,9 @@ These tests do not establish offshore domain validity, production authentication
 No external services, live models or paid APIs were called. The existing repository-history exposure remains a separate release issue. Before release, repeat the relevant checks against the actual release build, independently exercise reproduction instructions, complete source/licensing review, and obtain owner publication approval.
 
 Manuscript §6.6 now reflects the implemented local build while retaining the absence of live-model results, external domain review and reader-learning validation.
+
+## Later run — December 6, branch `codex/atlas-operating-lab`
+
+The record above describes 22 checks on the earlier `codex/atlas-enterprise-build` tree and is kept as history. Current state on this branch: `tests/browser/atlas.spec.ts` (11 tests) and `tests/browser/operating.spec.ts` (9 tests), each at desktop 1440 × 1000 and mobile 390 × 844, 40 runs in total, all passing on Chromium 158 with the committed configuration. At `ee81b33`, before the review fixes, the same environment gave 27 of 30. See `INDEPENDENT_REVIEW_2026-12-06.md`.
+
+Reproduce with `npm run dev -- --port 4173` in one terminal and `npx playwright test --trace off` in another. The development server is required: the private-file test depends on its deny rule.

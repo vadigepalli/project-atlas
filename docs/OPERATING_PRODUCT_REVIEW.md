@@ -45,3 +45,13 @@ Useful local screenshots:
 - `desktop-enterprise.png` and `mobile-playbook.png`: sampled cross-route visual continuity.
 
 Before treating the design as accepted, have the owner work through one decision and one adverse comparison at their normal device size. Observe whether they can explain what changed, distinguish cash from exposure, and find the next action without assistance. That review has not happened here. The current build also does not establish offshore validity, measured AI benefits, or demonstrated learning/transfer; its truthful evidence labels must survive later aesthetic refinements.
+
+## Addendum — status of the remaining items, December 6
+
+A later session measured and closed the three items above. Details and the before/after figures are in `INDEPENDENT_REVIEW_2026-12-06.md`.
+
+1. **Mobile explanation above action: closed.** The dependency diagram is folded behind one tap on screens up to 600 px wide. At 390 × 844 the decision heading starts at y=495 (was 733 on the reviewing machine) and the prediction buttons end at y=824. The diagram's content is unchanged; desktop positions are unchanged.
+2. **Mobile comparison width: closed, by a different route than suggested.** Instead of snapping between columns, all three designs fit side by side without sideways scrolling; the label column takes 28% of the table. The caveat now sits above the table.
+3. **Paper and workspace naming: closed.** Crossings read "Read the paper" and "Work through the episode". Main navigation labels were not changed.
+
+The same review found one item not listed above: on a phone, the message for a blocked purchase was off screen. It is closed too. The owner's own walkthrough, recommended in the paragraph above, has still not happened.

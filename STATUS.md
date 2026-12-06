@@ -19,8 +19,8 @@ Updated December 6, 2026. Target first release: December 18, 2026.
 | Manuscript | Complete broad working draft of approximately 15,000 words plus claim ledger, templates and printable edition; not externally validated or released |
 | Local stack | TypeScript + Vite, no hosted database or login; pinned dependencies and repeatable build |
 | Branch | `codex/atlas-operating-lab`, from author-review edition `953cebf`; prior build branch preserved |
-| Remote | No push, merge, deployment or publication |
-| Exposure | Baseline remote remains public and tracks private history. No visibility/history remediation performed |
+| Remote | Branch is on the public remote at `ee81b33` (observed December 6). Two later commits with the review fixes are local only. No merge, deployment or release |
+| Exposure | Remote is public and tracks private history. On December 6 the owner stated that a public repository is acceptable and that the project is meant to be open source (D-2026-12-06-18). No licence file exists yet; no history remediation performed |
 
 ## Editorial revision — December 6
 
@@ -63,3 +63,9 @@ The full-paper review supports an owner-review edition. It does not establish hu
 ## Operating-lab build — December 6, integrated owner-review edition
 
 The owner explicitly approved three operating designs, a connected enterprise episode and an executable paper. The integrated local edition is available on `codex/atlas-operating-lab`; deterministic engine, workbench, matched comparisons, decision brief, export/replay, companion paper and adversarial review are complete. Distribution is deferred. Verification and limitations are recorded in `docs/OPERATING_LAB_VERIFICATION.md`; design findings are in `docs/OPERATING_PRODUCT_REVIEW.md`. The existing procurement study, approved profile and 49-page manuscript remain preserved. This is ready for owner review, not public release: human/domain validation, privacy/licensing decisions and any live-model study remain future gates. December 18 remains the target.
+
+## Independent reproduction and review fixes — December 6
+
+A second session reproduced the edition from clean source on a different machine, ran the full browser regression for the first time (27 of 30 at `ee81b33`), worked through the product at desktop and phone size, and closed eight findings in the operating workspace and one on the business-case page. Current checks: 84 unit tests, build, 30 episodes in 10 comparisons with an unchanged digest, and 40 of 40 browser runs. Engine, scenarios, figures, both manuscripts, the claim ledger, the study protocol and the review packs are unchanged. Record: `docs/INDEPENDENT_REVIEW_2026-12-06.md`.
+
+Still true: no live AI calls, no human reader or domain validation, no licence, no release. Five small questions are waiting for the owner in section 5 of that record. The owner's own walkthrough of the product has not happened yet and is the next step.

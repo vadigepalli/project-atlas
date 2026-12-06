@@ -19,3 +19,9 @@ The operating lab is integrated into the existing Atlas Lab application on `code
 The three designs, inputs, costs, delays and all outcomes are synthetic. AI assistance is represented by declared assumptions; there are no live model calls. Results depend on the stated episode rules and should be used to inspect trade-offs, not as procurement, safety, financial or offshore operating advice. The mobile comparison requires horizontal scrolling, and the first action remains below the opening viewport on smaller screens. A human owner review, domain review, privacy/licensing review and authorized external study remain future gates before any public release.
 
 The executable argument is in `../publication/operating-lab.md`; its model specification is in `OPERATING_LAB_DESIGN.md`. Reproduction command: `npm run operating:reproduce`.
+
+## Addendum — independent reproduction, December 6
+
+A second session on a different machine reproduced this edition from clean source at `ee81b33`. Unit tests 84 of 84; build passed; 30 episodes in 10 comparisons replayed exactly and two separate runs produced byte-identical output (result digest `dc1374d7…0a12`). The full browser regression ran for the first time: 27 of 30 passed, and the 3 failures were one layout defect on the business-case page at phone width. After the fixes recorded in `INDEPENDENT_REVIEW_2026-12-06.md` the suite is 40 of 40, with the engine files and the reproduction digest unchanged.
+
+This supersedes two limits stated above: the mobile comparison no longer needs horizontal scrolling at 390 px, and the first decision with its prediction controls is inside the opening screen at 390 × 844. Human owner review, domain review, licensing and release approval remain outstanding. Still unverified: other browsers, real devices, screen readers and anything involving a live model.

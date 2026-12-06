@@ -112,3 +112,13 @@ Implementation choice within the approved plan: extend the existing TypeScript/V
 ## D-2026-12-06-16 — Deliberate product design
 
 The owner rejected a product that visibly looks casually AI-generated and requested ambitious design quality. A dedicated design pass replaces the initial long hero/card/form layout with an operating workspace and refines the shared application shell. Preserve the working engine, controls, prediction/reflection, comparison, validated replay and exports. Verify actual desktop/mobile layouts and all prior areas. See `docs/PRODUCT_DESIGN_DIRECTION.md`. This is authorized local product refinement, not publication approval.
+
+## D-2026-12-06-17 — Independent reproduction, review and bounded fixes
+
+The owner approved a plan to reproduce the operating-lab edition from clean source in a second session, review the owner-facing product, and close the known design findings without touching the engine, the procurement domain, either manuscript, the claims, the protocol or the review packs. Implementation choices within that plan: fold the dependency diagram on phones instead of shrinking it; fit all three designs on a phone instead of snapping between columns; show decision messages inside the decision card; use "Read the paper" and "Work through the episode" at crossings. Commits are local until the owner approves a push. Record: `docs/INDEPENDENT_REVIEW_2026-12-06.md`.
+
+## D-2026-12-06-18 — The repository may be public; the project is to be open source
+
+Owner statement on December 6, after being told that the remote is public and that `private/` material is visible on it: "its okay for the repo to be public, i want this as a open source project". This settles the visibility half of historical proposal P-08. Still open under P-08 and unchanged by this decision: which licence or licences apply (none is present, so the public code is not yet open source in the legal sense), and whether a release is cut from this repository as it stands or from a clean source without `private/`. No visibility, history or branch change was made.
+
+Clarification of older entries, added the same day: proposals P-01 to P-08 in the table above read "Pending" because that table is kept as written; their disposition is in the paragraph beginning "P-01's evidence restraint" and in this entry. `research/thesis-validation.md` and `research/reviews/README.md` describe the implementation hold as it stood before D-2026-12-06-06 lifted it. The branch `codex/atlas-operating-lab` is on the remote at `ee81b33`; this register has no entry recording when that push was approved.

@@ -16,6 +16,16 @@ The owner approved the larger product ambition: operate, redesign and challenge 
 
 The first implementation is a bounded sequence of events, not a calibrated whole-company digital twin. The new operating-design comparison does not replace the existing narrower scientific protocol. Complete local integration and adversarial review first, then use the December 9–17 checkpoints below for domain/reader challenge, authorized empirical work and release preparation. Finish the actual candidate before requesting release approval. A mapped enterprise, simulated consequence, software test, human review and measured AI result remain different forms of evidence.
 
+## Independent reproduction — December 6, done
+
+| Step | Acceptance evidence | State |
+| --- | --- | --- |
+| Reproduce from clean source on a second machine | Unit, build, reproduction digest stable across runs, full browser suite reported with counts | Done; 27 of 30 browser runs at `ee81b33` |
+| Review the product at desktop and phone size | Every walkthrough step reproduced; findings measured and located | Done; ten findings |
+| Close the findings | Each fix has a browser test that fails on the previous code; engine and digest unchanged | Done for eight; two left for the owner; 40 of 40 browser runs |
+
+**Next step: the owner works through the product.** Acceptance: one full episode and one adverse comparison at the owner's normal screen size, unaided; the owner can say what changed between arrangements and tell cash from exposure; the five questions in `docs/INDEPENDENT_REVIEW_2026-12-06.md` are answered. This precedes the reader and domain sessions of December 9–11, which need a build the owner has accepted. A licence choice is what makes the public repository open source and is needed before the December 18 decision.
+
 ## Current delivery tracks
 
 | Track | Implemented now | Remaining to December 18 |

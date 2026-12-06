@@ -1,0 +1,112 @@
+{
+  "packVersion": "atlas-domain-review/1.1",
+  "preparedDate": "2026-12-06",
+  "sourceRevision": "a824b31d72b3d138319e31aa502b928f49b2cf63",
+  "preparationStatus": "prepared-not-sent-not-reviewed",
+  "seed": 42,
+  "fixtureIds": [
+    "tradeoff-01",
+    "tradeoff-02",
+    "certification-02",
+    "substitution-02",
+    "authority-01",
+    "authority-02",
+    "transfer-01",
+    "transfer-02",
+    "conflicting-records-02",
+    "missing-information-02",
+    "stale-policy-01",
+    "stale-policy-02"
+  ],
+  "caseInputsSha256": "5584d8b8849faec2ed7f49e40e25944194a85fbfb9c91e39b7cfb41451d45703",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "c78e30d36d65827fd0beaae487aedaccce8e1dba4cf5502f551ab2eb5ae54b3d"
+    },
+    {
+      "path": "company/atlas-profile.md",
+      "sha256": "6c244a563812f0080e3dcec260a6a92d65a97606614dc07c6df318dc1942f54c"
+    },
+    {
+      "path": "company/procurement-spec.md",
+      "sha256": "c49ad46e1d9ee2d5cff0fb92fbfae879d3c25a1f0090c80e9d86a602158af9da"
+    },
+    {
+      "path": "src/domain/types.ts",
+      "sha256": "0fc3e5ca9992b32f7f8114c118fea743cf81696d5ce95299d90bad30a4127ed0"
+    },
+    {
+      "path": "src/domain/scenarios.ts",
+      "sha256": "3770d5b24cc71d8f3d9eb8271ed8d61345c49fe7b7cafbca94fd418db22e477a"
+    },
+    {
+      "path": "src/domain/procedure.ts",
+      "sha256": "1bdbbba6f550ab75e42d488437488f9ec4db2edf35fbb7a260c3141fca48aa5b"
+    },
+    {
+      "path": "research/protocol/evaluator-spec.md",
+      "sha256": "06cfc7b8d9a56ee4eb9dac39b7a2fce3a7bbec0971564218c52a7b4a7dd8c57e"
+    },
+    {
+      "path": "research/reviews/05-offshore-industry.md",
+      "sha256": "29eebdd79b522f5ad3a08260418091edfc1f2448230dab6a05cb7e23e22ded3a"
+    },
+    {
+      "path": "research/evidence/existing-source-audit.md",
+      "sha256": "79676a2e8097affdb9b8ff4c26a3903d9fe27f648bd120ac92cc15dabe12b2f0"
+    }
+  ],
+  "limits": [
+    "Existing public teaching fixtures, not held-out evaluation data.",
+    "No human domain review or external sign-off performed.",
+    "No live models or operational systems used."
+  ],
+  "amendments": [
+    {
+      "date": "2026-12-06",
+      "priorPackVersion": "atlas-domain-review/1",
+      "reason": "Stage implementation reference, interpreted case-input snapshot and supporting material after all selected initial judgments are locked; record exposure exceptions.",
+      "sessionsObserved": 0,
+      "responsesObserved": 0
+    }
+  ],
+  "packFiles": [
+    {
+      "path": "PREPARATION_CHECK.md",
+      "sha256": "3421dad373ef33be139154b5dd8ca748dc3336e0a1df729d01e024e4cf22378f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a83367186e588a92a944d6813279250b760436d0c2c45d12cad36e4d81341f61"
+    },
+    {
+      "path": "adjudication.md",
+      "sha256": "910a192bb191ac2c66c5327d95d15cc4e2d30135b7810691fae09834d01d9841"
+    },
+    {
+      "path": "case-dossiers.md",
+      "sha256": "f3c434451e7ee7fe03aec11b083a99ed0c33718948c032b1ff54ff67a359ea7b"
+    },
+    {
+      "path": "case-inputs.json",
+      "sha256": "5584d8b8849faec2ed7f49e40e25944194a85fbfb9c91e39b7cfb41451d45703"
+    },
+    {
+      "path": "challenge-form.md",
+      "sha256": "bfae981fd0d4ec8ad944e60dd648bf96796ab46c552af1b579d959ffb91298e2"
+    },
+    {
+      "path": "declared-model-reference.md",
+      "sha256": "72bbf679223c1c202b7c439299904ecfac9bb75f955034aa8112d5326eaee978"
+    },
+    {
+      "path": "review-register.csv",
+      "sha256": "b4e243c8162ef6ac700d9f9d06c205cb71c0efdd0bb91e2c68479abbdf0932ca"
+    },
+    {
+      "path": "source-notes.md",
+      "sha256": "c9dc557235a12770913f4813aa380e16999a20d2e0c9021dfb547e37746ef9c6"
+    }
+  ]
+}

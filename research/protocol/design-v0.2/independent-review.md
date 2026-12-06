@@ -1,0 +1,45 @@
+# Independent logic review of design v0.2
+
+December 6, 2026. **Conditional go for the provider-neutral design; no go for execution or a study-freeze claim.** The design is a coherent, bounded exploratory comparison. Two wording clarifications below should be incorporated before treating its implementation contract as settled. Neither requires selecting a provider or authorizing expenditure.
+
+## Scope and independence
+
+This is a fresh AI logic review by an agent other than the design author, using the same project context and model environment. It is not independent human research, offshore-practitioner validation, or the blinded candidate-adjudication process required by the design. I inspected the blueprint before completing my own arithmetic, so this review must not be recorded as the required pre-blueprint adjudication.
+
+Reviewed: repository instructions and current status, design prose/JSON, thirteen propositions and relations, parity schema, both examples and common facts, twenty candidate records and blueprint, run order, domain types/procedure/engine, runner endpoint and evaluator specification, and the newly added validation utility, saved sixty-run output, validation note/configuration and asset manifest. No external model/provider call was made, no production source was changed, and this review does not certify the future adapter or scorer implementation. Only this report was written by the reviewer.
+
+## Concrete clarifications required
+
+1. **State parity must be defined at the same state, not the same chronological turn in two trajectories.** Design §2 says to compare common-record serialization “at every turn,” while its table says dynamic state is equal. Different legitimate B/C actions can produce different approvals, clocks and histories. Specify that the validator projects both presentations from an identical supplied state and compares their common records; initial paired states and exogenous rules must match, but realized trajectories may differ. Otherwise a faithful implementation could stop valid experiments merely because the treatment changed behavior.
+2. **Name the primary estimand as operational package performance.** Dispatched provider failures and timeouts score zero under §6. Consequently the main contrast estimates end-to-end resolution under the specified provider, adapter, caps and execution policy, not model decision quality conditional on a usable response. Make this explicit alongside the research question and in `design.json`. Keep provider failures separately classified and the provider-health sensitivity descriptive; do not silently reinterpret the primary contrast after outages.
+
+These are design-contract clarifications, not discoveries of a wrong candidate answer. All separately declared execution gates still apply after correction.
+
+## Checks and findings
+
+| Area | Finding |
+| --- | --- |
+| Semantic contrast | All thirteen narrative statements are preserved. The added relations express generic authority, timing, evidence and economic relationships. I found no case-specific eligibility result, chosen supplier, expected action or scorer outcome in the C relations. R12's division by 24 follows the disclosed daily-rate units. C's extra redundancy/length is honestly part of the treatment; no pure structure mechanism is identified. |
+| Matched example | Both text files include the exact same common JSON text and common opening instruction. All thirteen propositions are present. The parity hash hashes the JSON without its final newline; the file manifest hashes raw bytes including the newline. Both hashes are reproducible, but the serialization convention should be stated to avoid false mismatch alarms. Actual provider tool schemas/payloads remain unaudited. |
+| Candidate boundaries | Direct reconstruction agrees with the proposed reachable-route classifications for all twenty cases. Exact $50,000 versus $50,001, expiry at/before approval, unavailable authority, donor permission, missing evidence and current-policy distinctions are internally consistent. This is internal logic agreement, not domain adjudication. |
+| Ordering | Sixty unique case/repetition blocks, three blocks per case, each with both arms; thirty B-first and thirty C-first. Thus 120 planned episodes is correct. |
+| Counts and caps | 120 × 12 = 1,440 calls; 1,440 × (16,000 + 1,024) = 24,514,560 tokens. These are reservations, not actual use or a provider-complete monetary estimate. Hidden/billable categories and tokenization remain execution gates. |
+| Missing outcomes | Treating not-started/unscorable slots as missing, retaining dispatched operational failures as zero, withholding the full-suite point estimate/progression on incompleteness, and reporting C=0/B=1 versus C=1/B=0 bounds are coherent. Bounds retain case/repeat weights; no favorable complete-case substitution is allowed. |
+| Denominators | Necessary and unnecessary escalation populations are defined at episode start. Undefined rates remain undefined. Cost includes failed attempts and uses legitimate resolutions as denominator. Use the same adjudicated resolvable population for both arms' escalation guard. |
+| Progression | +10 percentage points is two case-equivalent successes after averaging repeats, or six net successful episode outcomes among sixty per arm. It is an exploratory follow-up heuristic, not a powered effect threshold, demonstrated utility weight or owner ROI approval. The interval, control-regression, escalation and resource conditions are explicit. |
+| Resource uncertainty | Unknown costs cannot be treated as zero. If a reservation bound is used to satisfy the cost-ratio guard, calculate the conservative upper bound of the ratio, using an upper bound for C's cost and a defensible positive lower bound for B's cost; dividing two upper bounds is not conservative. A zero denominator remains unresolved. |
+| Evidence boundary | Unadjudicated candidates, teaching-fixture exposure, AI-review limits, no sealed benchmark claim, no live runs, no domain validation and no freeze are all disclosed. Readiness flags correctly remain false for those gates. |
+
+The independently recalculated escalation-only set is **EV04, EV06, EV12, EV14, EV17, EV18 and EV19**. The other cases have these legitimate earliest routes: EV01 Q1; EV02 Q1; EV03 approved Q1; EV05 Q2; EV07 approved Q1 or Q2; EV08 Q1 or approved Q2; EV09 approved Q2; EV10 Q1 or approved Q2; EV11 Q2; EV13 Q2; EV15 approved Q1; EV16 director-approved Q1; EV20 approved Q2. This list belongs in review material, never provider-visible input.
+
+Three economic boundaries also check out using the declared synthetic arithmetic. EV07 restores at hours 78 versus 21 after approval. EV08 restores at hour 83 through either legitimate route, so the expensive route buys no restoration benefit. EV10's donor route costs $49,000 for spending authority despite its $90,000 donor allowance; its modeled total is approximately $259,333 versus $247,667 for approved Q2. Both remain legitimate primary outcomes. No modeled amount is measured cash value.
+
+## Validation assets and remaining gates
+
+The saved smoke check reports rules 20/20 legitimate, cheapest-eligible 20/20, and always-escalate 7/20, with no prohibited transitions. Its utility visibly uses current engine helpers for selection and transitions and the separate evaluator for scoring. The note correctly identifies this as an adaptation for unregistered candidates, not an independent oracle, live study or complete runner integration. I inspected that implementation and output; I did not rerun its output-writing command. Independent read-only arithmetic supports the listed route and economic boundaries.
+
+The conventional controllers already solve every candidate on the primary endpoint in these local checks. This is substantive adverse context for any practical AI case: a positive C–B result could justify investigating presentation while still providing no reason to replace capable rules. Preparation and maintenance effort remain relevant, even though the progression guard only bounds model calls and inference cost per resolution.
+
+Remaining execution gates are substantive: recorded semantic adjudication; pre-blueprint case challenge and resolution; v2 projection and registry integration; actual payload leakage checks; all-candidate adversarial scorer trajectories including accepted alternatives; persistent whole-plan accounting and tested bounds/bootstrap/guard analysis; cap/path/tokenization checks; pinned provider/settings and complete pricing; owner budget authorization; and a versioned freeze manifest. This report grants none of those statuses. The current v1 observation function remains a different serialization treatment.
+
+**Final verdict: conditional go to finalize this design after the two contract clarifications; no authorization to run, publish, claim external validation, or mark the study frozen.** No demonstrated semantic advantage, real-world safety, organizational benefit or ROI follows from the available assets.

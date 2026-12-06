@@ -2,6 +2,12 @@
 
 The owner chose to prepare experiments and select a provider and spending budget later. No provider adapter, key handling, network endpoint or paid model execution is included here. Mock adapters appear only in automated tests. Their records are explicitly `kind: mock` and `evidenceStatus: test-only`.
 
+## Current design versus current software
+
+The [v0.2 study design](../research/protocol/design-v0.2/design.md) now specifies twenty separately authored candidate cases, B/C presentation packages, 120 scheduled episodes, failure accounting, analysis and progression criteria. Its examples, order and offline comparator check are materialized. It is **not integrated into the application or runnable study planner**. The commands below still target the original teaching fixtures and serialization pilot. Provider-study freeze remains blocked.
+
+Offline candidate validation uses an adapted deterministic controller, the unchanged engine and independent evaluator: rules 20/20, cheapest-eligible 20/20 and always-escalate 7/20 legitimate resolutions, with no prohibited transitions or model calls. These outcomes challenge the practical need for AI; they are neither model results nor domain adjudication. See [validation and reproduction](../research/protocol/design-v0.2/validation.md).
+
 ## Generate the draft manifest
 
 From the repository root:

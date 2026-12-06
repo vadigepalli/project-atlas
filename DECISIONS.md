@@ -81,8 +81,16 @@ The private-only schedule, original capacity and research wording have been supe
 | Stack for the slice | Python with SQLite and plain scripts; add a web UI only when an experiment needs one |
 | Agent team | Three roles: researcher (public sources into Atlas facts), builder, and a skeptic that checks integrity and challenges results |
 
-## D-2026-12-06-09 — Full evidence and voice revision
+## D-2026-12-06-10 — Full evidence and voice revision
 
 Owner instruction: research public X and web material first, including consulting and empirical studies; then use agents for a full practitioner-voice edit and a third group to challenge virality and reader value. The three stages were performed locally by nine separately assigned AI agents. Twenty source records were selectively integrated, with primary citations, study-version corrections and limits. The original enterprise vision and procurement-first depth remain.
 
 Editorial choices within that instruction: preserve the three reader questions; add a distinct synthetic AI-versus-rules ledger, a completed next-decision note and concrete AP transfer facts; align the sixth template as a roadmap plus go/no-go record; move internal release logistics to provenance. These teaching additions do not change the approved company profile or engine. Agent desk review cannot establish virality, human learning or exact author voice; those remain open. Provider/budget deferral and no-publish/no-merge instructions are unchanged.
+
+## D-2026-12-06-11 — Methods, review preparation and study design
+
+The owner described the revised manuscript as much closer to his voice and requested the same edit for methods, reader/domain review packs and a finished experiment design, retaining enterprise breadth and December 18. Local preparation is authorized; no outreach, live calls or release approval is inferred. The provider-neutral v0.2 design is now specified, with candidate records and deterministic checks. Independent AI audits are distinct from external domain review or pre-blueprint case adjudication. Runtime integration, freeze and provider/budget decisions remain outstanding.
+
+## D-2026-12-06-12 — Reconsider the publication title
+
+The owner questioned the value and distinctiveness signaled by “AI Transformation Playbook” and requested a novel approach. Research and alternative positioning are authorized. The title is now provisional; no replacement has been selected. See `research/naming/positioning-and-title-review.md`. The original name remains historical context, and Atlas Lab remains unchanged. The perception of lower value is a concern to investigate, not a measured finding.

@@ -1,0 +1,119 @@
+{
+  "pack_version": "atlas-reader-review/1",
+  "prepared_date": "2026-12-06",
+  "status": "prepared-not-conducted-not-authorized-for-external-sharing",
+  "source_manuscript": "publication/playbook.md",
+  "source_manuscript_sha256": "93e18c618f5230ad33f078493d7649aae51026e2d093ffe0891337a83a760a95",
+  "planned_participants": {
+    "workflow_business_owners": 3,
+    "delivery_leads": 3
+  },
+  "actual_participants": 0,
+  "actual_sessions": 0,
+  "live_model_calls": 0,
+  "excerpts": [
+    {
+      "id": "executive-three-questions",
+      "sha256": "02e273d53918a7fb3f27fcd2b728d8b4fb36c92688517fde83812d717e50bed2",
+      "words": 113
+    },
+    {
+      "id": "4.4-worked-case",
+      "sha256": "8ef1f8500bfc08676188aab7411c15e6c525ee338b23d8c88451cbb1ecf13661",
+      "words": 440
+    },
+    {
+      "id": "4.3-conventional-comparison",
+      "sha256": "58637aae7bc8b5618873a926628272fc274b2554650d1d82dea9f8f84edc7df9",
+      "words": 56
+    },
+    {
+      "id": "5.4-separate-investment",
+      "sha256": "6a92939aa2fa7d86a6f2bdeca3c161e8d61db31dc8393fd88c13fd3ce9fc1501",
+      "words": 440
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "69f6aa4f375010d3b658841622b7ff4c000200af5900a0d3f8fca42a80b6650c",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "facilitator/assessor-key.md",
+      "sha256": "05b74c2f05ae26de2e689bbf183df7d127aac660a77d928f0d112f0de17c4a4f",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "facilitator/guide.md",
+      "sha256": "726e01315675a7d52233f73138ce0963cb0e48d59351f2e69fc7d8bb08b2973a",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "participant/00-information.md",
+      "sha256": "e9f2926d54a186b2548e339580266f6df52410a8d24e20b35789628381dec3d0",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/01-cold-purchase.md",
+      "sha256": "8b15b426561b73b4a92cad61ee58a9046f8d1247c83dd4331b001f8e5f2c6f55",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/02-reading.md",
+      "sha256": "f9a13a4737dfa95383d0e9e4aa6b273ce7a1d932c6e2b5c2583e89b6ebc2e0cf",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/03-transfer.md",
+      "sha256": "86a28cf929bc7fb250a544f9bd125211fb317cb517ccbc5591c975f448dee173",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/04-changed-condition.md",
+      "sha256": "1d882cf61ee7fd345c0815cc1940510a382074a4061aa04f941b20513e311eaf",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/05-feedback.md",
+      "sha256": "344b4d90bcab4f4d49b39ac29dd7986a3c712814b8d994efa082890dd2c5a660",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "participant/06-follow-up.md",
+      "sha256": "e909cb3a3d5cfacbf9790ef8b532929e83fd8e368529bf100416991452d09ae0",
+      "audience": "participant-staged"
+    },
+    {
+      "path": "records/assessments.csv",
+      "sha256": "778691792b4f1853acb1101c80f6209529c5e826dd5b7fbbaf67544d71743792",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "records/exposure-log.csv",
+      "sha256": "2e74d6982d17d7ce5b996d26fa739a29babbd171d888842140e4045c5d66a850",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "records/responses.csv",
+      "sha256": "d87ca193984e3be7dedbe508908ad1f223eb5e7f7aed5c566284107e8abbd8fd",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "records/session-record.md",
+      "sha256": "30ad851b62c616a9f24dc3d601660eb28f4c0a7b00666008c075391bb6ea94ba",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "records/summary-template.md",
+      "sha256": "3ddaa17c2adc2cbc03a06de34aafe05e00bbe98c04943f86b82560ae3429d711",
+      "audience": "facilitator-only"
+    },
+    {
+      "path": "records/version-log.md",
+      "sha256": "c840c1975d04615d09fb3b75bca57e0e00b07b9e2d7818eb5175d72ef867c0f3",
+      "audience": "facilitator-only"
+    }
+  ],
+  "amendment": "Before any participant sessions: methods source hash reconciled; optional title exercise linked after delayed recall. Excerpts unchanged."
+}

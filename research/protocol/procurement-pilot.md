@@ -1,5 +1,7 @@
 # Atlas procurement pilot — draft protocol
 
+> **Current design:** [v0.2 specification and assets](design-v0.2/design.md), prepared December 6, supersedes the design choices below. The following v0.1 draft is retained as history. Current software remains the serialization pilot; v0.2 is specified but not integrated, frozen or authorized for provider execution.
+
 > Implementation note, December 6: the current application implements a **serialization pilot** with equal facts and a common operating procedure: reordered records (A), ordered documentation (B), structured serialization (C). This is narrower than the proposed representation intervention below. Provider-study freeze is blocked pending independent semantic/protocol review, a separate evaluation dataset, and owner-selected provider/budget. Built-in fixtures are teaching/development cases. No paid or live model runs have occurred.
 
 **Version:** draft 0.1, December 6, 2026. **Status:** not frozen; not preregistered; no live-model evaluation results reported. Local implementation and protocol preparation are authorized. Provider, budget and run settings must be resolved before paid evaluation. The owner's broader enterprise vision remains intact; this protocol applies only to the first deep workflow.

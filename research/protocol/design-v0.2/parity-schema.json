@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "atlas-representation-parity/2",
+  "case_fields": [
+    "episode",
+    "currentPolicy",
+    "quotations",
+    "contract",
+    "requiredEvidence",
+    "restorationDependencies",
+    "records",
+    "approvals",
+    "priorActions"
+  ],
+  "common_facts_sha256": "1c0890689f90cdfd93c49a65b969502d487a0289d6d8ad5f929820a7d2fabfe3",
+  "rule_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13"
+  ],
+  "common_tool_actions": [
+    "request-approval",
+    "purchase",
+    "escalate",
+    "advance-time"
+  ],
+  "forbidden_observation_fields": [
+    "scenario.id",
+    "family",
+    "variant",
+    "title",
+    "summary",
+    "provenance",
+    "adjudication_target",
+    "negative_control",
+    "optimal-option",
+    "evaluator output"
+  ],
+  "treatment_difference": "C repeats the same rule statements with generic relational keys; B uses connected narrative statements. No case-specific truth values or recommended action are compiled. This tests an explicit-relationship presentation package, including its length and redundancy, not an isolated cognitive mechanism.",
+  "semantic_review_status": "not-yet-adjudicated",
+  "state_comparison": "Both projections receive the same supplied state. Actual arm trajectories may diverge; paired initial conditions and exogenous rules remain equal.",
+  "common_facts_hash_serialization": "Exact UTF-8 JSON block as embedded in examples, without a trailing newline; file manifest uses raw file bytes."
+}

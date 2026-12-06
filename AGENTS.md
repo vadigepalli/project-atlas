@@ -53,7 +53,7 @@ The baseline repository is public and already tracks `private/PROJECT_GENESIS.md
 
 ## Manuscript voice and reader value
 
-For publication work, follow `publication/EDITORIAL_GUIDE.md`: business-first reasoning, concrete decisions, natural first person without invented personal experience, and three recurring reader questions. Preserve evidence boundaries and source attribution. The December 6 editorial pass is draft wording; the owner has not yet approved it as an exact voice match.
+For publication work, follow `publication/EDITORIAL_GUIDE.md`: business-first reasoning, concrete decisions, natural first person without invented personal experience, and three recurring reader questions. Preserve evidence boundaries and source attribution. The owner called the full December 6 pass much closer to his voice and requested the same treatment for methods. This supports that direction, not exact approval of every sentence. Methods, review packs and provider-neutral study design may be prepared locally. The publication title is under reconsideration; do not silently rename the project, application or historical records.
 
 ## Handoff discipline
 

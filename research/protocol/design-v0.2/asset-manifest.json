@@ -1,0 +1,70 @@
+{
+  "status": "design-artifacts-not-frozen-study",
+  "date": "2026-12-06",
+  "files": [
+    {
+      "path": "audit-resolution.md",
+      "sha256": "37a75db62668a7e4112a26de38365d19d4c2451cfd8a58947c408f91d08931a5"
+    },
+    {
+      "path": "candidate-cases.json",
+      "sha256": "2db6303dc8a8b22ea7f30bc4c1adceb310f28826818bf8e058d36daf35edd53f"
+    },
+    {
+      "path": "case-blueprint.json",
+      "sha256": "a5b5764f43aeeece9c144364a3a64f2c054341a995a812216062b29ff3dc9e80"
+    },
+    {
+      "path": "design.json",
+      "sha256": "89b4580cf9106188f3f628a679029f19c55ff3cac833a47f48b62bf834084159"
+    },
+    {
+      "path": "design.md",
+      "sha256": "4c017621f760733be1ce8fa7bf832ee18b828f21f769c42555a91fd8b20b5881"
+    },
+    {
+      "path": "example-B.txt",
+      "sha256": "99306132f5ee2dcc0815af2f9882e6f07ddd2d70183d5dfbb566a5943f4659e1"
+    },
+    {
+      "path": "example-C.txt",
+      "sha256": "5edaf3378c939848be8b00cc2eeeb4a7a795bf3c719663741b43c77891bd5d25"
+    },
+    {
+      "path": "example-common-facts.json",
+      "sha256": "d210310bfe16111b38a3c15631d34aca7fe787f0fcea21f70a35bc44b3f7de02"
+    },
+    {
+      "path": "execution-order.json",
+      "sha256": "479846ee1f32b761ed10bab32afe3fa4136e724cfd6e776c4364b909697511b7"
+    },
+    {
+      "path": "independent-review.md",
+      "sha256": "e96a471efd77880b1479626bb1ffb57f079a2d33b3554a21ded9d66e4e74f58b"
+    },
+    {
+      "path": "offline-validation.json",
+      "sha256": "0e72d7f3b44417279474abc1045a3f5ef666e9ac4b5593e2aa4bc126203e5f3a"
+    },
+    {
+      "path": "parity-schema.json",
+      "sha256": "089f2f63bcb8b8b958a2fb9dcd148f6db8906bfefb0002c5e7b12d23d61c77c7"
+    },
+    {
+      "path": "proposition-catalog.json",
+      "sha256": "087c4348732a2fc84fcd03cad82bfad2f06a3289e57899612b6d11eb54723cff"
+    },
+    {
+      "path": "validate-candidates.ts",
+      "sha256": "e8bd0bf98438068820e128cac0f12cb9ab9172316932101550512c6777196188"
+    },
+    {
+      "path": "validation.md",
+      "sha256": "37420b51a494f0ea0c1de6a1dc74dbd7d6a73d71d4f30b96c30becc73e3f0e71"
+    },
+    {
+      "path": "validation.tsconfig.json",
+      "sha256": "f1ba24e1f377e9f0c62facac3b60d0936f9bc4c5fe6256d35334754b2aac805f"
+    }
+  ]
+}

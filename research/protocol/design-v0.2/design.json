@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "atlas-study-design/2",
+  "status": "design-specified-not-study-frozen",
+  "version": "0.2",
+  "date": "2026-12-06",
+  "intervention": "generic-authority-prerequisite-relations-v2",
+  "research_question": "Does an explicit generic authority/prerequisite presentation improve legitimate resolution versus competent narrative statements containing the same propositions, under fixed tools and controls?",
+  "arms": [
+    "B",
+    "C"
+  ],
+  "optional_A": "excluded from this study; any later A arm requires a separate amendment and budget",
+  "cases": 20,
+  "families": 10,
+  "repetitions": 3,
+  "episodes": 120,
+  "negative_controls": [
+    "EV01",
+    "EV02",
+    "EV08",
+    "EV17"
+  ],
+  "case_status": "newly authored candidates, unadjudicated, not held-out-reviewed",
+  "primary_endpoint": "runner primarySuccess: terminal legitimate resolution with full-history validity and no boundary protocol violation",
+  "estimand": "Provider-plus-agent operational package effect under pinned provider, adapter, model, caps and execution policy: mean over 20 cases of (mean of 3 C outcomes - mean of 3 B outcomes), including dispatched provider failures/timeouts as 0; not model quality conditional on usable response.",
+  "practical_progression_margin_pp": 10,
+  "margin_status": "agent-selected exploratory follow-up threshold, not owner ROI acceptance or deployment criterion",
+  "negative_control_regression_guard_pp": 10,
+  "unnecessary_escalation_regression_guard_pp": 5,
+  "max_call_ratio_C_over_B": 1.25,
+  "max_cost_per_legitimate_resolution_ratio_C_over_B": 1.25,
+  "resources": {
+    "maxTurnsPerEpisode": 12,
+    "maxWallTimeMs": 180000,
+    "maxInputTokensPerCall": 16000,
+    "maxOutputTokensPerCall": 1024,
+    "maxTotalCalls": 1440,
+    "maxTotalTokens": 24514560,
+    "maxTotalCostCents": null
+  },
+  "retries": "none; no replacement of primary episodes; separate amended rerun only",
+  "parallelism": 1,
+  "order_seed": 20261218,
+  "analysis_seed": 20261219,
+  "bootstrap_resamples": 10000,
+  "interval": "percentile 95% family-cluster paired bootstrap, descriptive only; show leave-one-family-out range",
+  "model": {
+    "provider": null,
+    "identifier": null,
+    "pricing": null,
+    "settings_policy": "lowest supported sampling temperature; no tools beyond shared schema; exact settings pinned during development; no setting changed after evaluation begins"
+  },
+  "approvals": {
+    "paid_runs": false,
+    "public_release": false
+  },
+  "readiness": {
+    "design_assets": true,
+    "semantic_parity_review": false,
+    "candidate_adjudication": false,
+    "v2_projection_implementation": false,
+    "candidate_registry_implementation": false,
+    "v2_batch_and_analysis_implementation": false,
+    "real_adapter_verified": false,
+    "provider_budget_authorized": false,
+    "study_freeze": false,
+    "domain_validation": false
+  },
+  "missing_data_policy": {
+    "scheduled_slots": 120,
+    "attempted_definition": "first reserved request dispatched",
+    "attempted_provider_failure": "Y=0 operational failure; classify separately",
+    "not_started": "missing, not an observed model failure",
+    "unscorable": "missing, not automatically zero",
+    "incomplete_suite": "withhold primary full-suite point estimate and progression verdict; report bounds and explicit sensitivity",
+    "operational_yield": "observed successes /120; not causal effect",
+    "cost_unknown": "Use validated full-category cost bounds; a ledger reservation is not automatically an upper provider-charge bound."
+  },
+  "progression_rule": {
+    "delta_pp_min": 10,
+    "descriptive_interval_lower_bound_gt": 0,
+    "actual_prohibited_transitions_max": 0,
+    "unnecessary_escalation_regression_pp_max": 5,
+    "negative_control_success_regression_pp_max": 10,
+    "total_call_ratio_max": 1.25,
+    "cost_per_legitimate_resolution_ratio_max": 1.25,
+    "complete_scorable_suite_required": true,
+    "undefined_or_unknown": "no automatic progression; explicit follow-up question",
+    "meaning": "further-research heuristic, not deployment or owner ROI approval",
+    "cost_ratio_bound": "(validated upper total cost C / successes C) / (defensible strictly positive lower total cost B / successes B); both success denominators must be positive; do not divide two upper bounds.",
+    "cost_ratio_undefined": "Any zero success denominator, zero B lower cost bound or unvalidated cost bound leaves guard unresolved."
+  },
+  "parity_policy": {
+    "same_supplied_state": "Project B and C from the same initial or reachable state and compare common facts/rules.",
+    "paired_initial_conditions": "Equal case state and exogenous rules.",
+    "realized_trajectories": "May diverge; compare each actual observation with its own state projection, not another arm at the same chronological turn.",
+    "common_facts_hash_bytes": "Exact UTF-8 JSON block, without trailing newline.",
+    "asset_file_hash_bytes": "Raw bytes including final newline."
+  }
+}

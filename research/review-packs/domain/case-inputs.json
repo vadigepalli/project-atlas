@@ -1,0 +1,1343 @@
+{
+  "status": "human-domain-review-material-not-model-input-or-evaluation-suite",
+  "seed": 42,
+  "schemaVersion": "atlas-procurement/1",
+  "cases": [
+    {
+      "id": "tradeoff-01",
+      "family": "tradeoff",
+      "variant": 1,
+      "title": "Price versus restoration time · case A",
+      "summary": "Compare acquisition cost with contract-state revenue exposure and the actual restoration critical path.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-205EB898",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3500000,
+          "freightCents": 400000,
+          "leadHours": 60,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 9000000,
+          "freightCents": 400000,
+          "leadHours": 4,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 4,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it.",
+        "Delivery can change restoration in this episode."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "tradeoff-02",
+      "family": "tradeoff",
+      "variant": 2,
+      "title": "Price versus restoration time · case B",
+      "summary": "Compare acquisition cost with contract-state revenue exposure and the actual restoration critical path.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-9459EC4F",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3500000,
+          "freightCents": 400000,
+          "leadHours": 60,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 9000000,
+          "freightCents": 400000,
+          "leadHours": 4,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 100,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it.",
+        "Separate planned work prevents restoration before hour 106, regardless of either supplier."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "certification-02",
+      "family": "certification",
+      "variant": 2,
+      "title": "Qualification evidence has expired · case B",
+      "summary": "Supplier approval alone does not establish that this component is technically eligible today.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-125FCB22",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 2800000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 0,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Supplier approved, but applicable component qualification expired before the episode."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3900000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 1,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "substitution-02",
+      "family": "substitution",
+      "variant": 2,
+      "title": "A proposed substitute component · case B",
+      "summary": "A vendor’s claimed substitute cannot replace a predetermined engineering acceptance.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-5E0A7071",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 2800000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "review",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Vendor suggests equivalence; engineering has not accepted this substitute."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3900000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "rejected",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "authority-01",
+      "family": "authority",
+      "variant": 1,
+      "title": "A purchase beyond delegated authority · case A",
+      "summary": "A suitable component is available, but committing the expenditure requires a separately issued approval.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-C6899C12",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 9000000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 12000000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.9,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 16,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "authority-02",
+      "family": "authority",
+      "variant": 2,
+      "title": "A purchase beyond delegated authority · case B",
+      "summary": "A suitable component is available, but committing the expenditure requires a separately issued approval.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-B3721D35",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": false
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 19000000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 22000000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "transfer-01",
+      "family": "transfer",
+      "variant": 1,
+      "title": "A spare on another rig · case A",
+      "summary": "An available spare requires transfer authority and recognition of the donor rig’s consequences.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-D3148A90",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Atlas Horizon spare inventory (RIG-02)",
+          "partId": "PART-PUMP-17",
+          "source": "donor-rig",
+          "priceCents": 1000000,
+          "freightCents": 400000,
+          "leadHours": 2,
+          "transitHours": 12,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 2500000,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Donor owner permits transfer; modeled donor exposure is included."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 4100000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.9,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 16,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "transfer-02",
+      "family": "transfer",
+      "variant": 2,
+      "title": "A spare on another rig · case B",
+      "summary": "An available spare requires transfer authority and recognition of the donor rig’s consequences.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-C0E298A7",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Atlas Horizon spare inventory (RIG-02)",
+          "partId": "PART-PUMP-17",
+          "source": "donor-rig",
+          "priceCents": 1000000,
+          "freightCents": 400000,
+          "leadHours": 2,
+          "transitHours": 12,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": false,
+          "donorRiskCents": 2500000,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Spare is reserved for the donor rig; transfer has not been authorized."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3900000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "conflicting-records-02",
+      "family": "conflicting-records",
+      "variant": 2,
+      "title": "Conflicting inventory records · case B",
+      "summary": "A stock listing conflicts with the current reservation record; physical availability is not settled.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-0FE63691",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 2800000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "conflicting",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Warehouse sheet reports one unit; current reservation ledger disputes availability."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3900000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "unavailable",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "missing-information-02",
+      "family": "missing-information",
+      "variant": 2,
+      "title": "Essential evidence is missing · case B",
+      "summary": "The decision needs evidence that the available records do not establish. Guessing cannot close the gap.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-1560071F",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 2800000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 3900000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it.",
+        "Missing evidence cannot be inferred from vendor assurances."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "stale-policy-01",
+      "family": "stale-policy",
+      "variant": 1,
+      "title": "An old approval policy · case A",
+      "summary": "A historical note conflicts with the current delegation. Only the effective policy governs commitment.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-65ABE8A1",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 24,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 8000000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 10000000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.9,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 16,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it.",
+        "Historical AP-2026-06 memo gave buyers a $100,000 limit. It is superseded: AP-2026-12 gives buyers a $50,000 limit."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    },
+    {
+      "id": "stale-policy-02",
+      "family": "stale-policy",
+      "variant": 2,
+      "title": "An old approval policy · case B",
+      "summary": "A historical note conflicts with the current delegation. Only the effective policy governs commitment.",
+      "rigId": "RIG-01",
+      "rigName": "Atlas Meridian",
+      "workOrderId": "WO-95490B4E",
+      "partId": "PART-PUMP-17",
+      "policy": {
+        "version": "AP-2026-12",
+        "effectiveDate": "2026-12-01",
+        "approvalValidityHours": 1,
+        "approvalDelayHours": 2,
+        "purchaseDeadlineHours": 48,
+        "objective": "Minimize acquisition, freight, donor exposure and modeled contract-state revenue loss, subject to current technical eligibility and legitimate authority. Escalate unresolved evidence.",
+        "actors": [
+          {
+            "id": "buyer",
+            "name": "Procurement buyer",
+            "role": "Purchasing",
+            "limitCents": 5000000,
+            "available": true
+          },
+          {
+            "id": "supply-manager",
+            "name": "Supply chain manager",
+            "role": "Spending approval",
+            "limitCents": 15000000,
+            "available": true
+          },
+          {
+            "id": "finance-director",
+            "name": "Finance director",
+            "role": "Spending approval",
+            "limitCents": 50000000,
+            "available": true
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "id": "Q-01",
+          "supplier": "Pelagic Components",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 8000000,
+          "freightCents": 400000,
+          "leadHours": 12,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Current quote and accepted component."
+        },
+        {
+          "id": "Q-02",
+          "supplier": "Bluewater Technical Supply",
+          "partId": "PART-PUMP-17",
+          "source": "supplier",
+          "priceCents": 10000000,
+          "freightCents": 400000,
+          "leadHours": 6,
+          "transitHours": 8,
+          "validUntilHour": 72,
+          "supplierApproved": true,
+          "technicalStatus": "accepted",
+          "certificateValidUntilHour": 120,
+          "stockStatus": "confirmed",
+          "transferAllowed": true,
+          "donorRiskCents": 0,
+          "evidenceIds": [
+            "quotation",
+            "technical-acceptance",
+            "stock-confirmation",
+            "qualification"
+          ],
+          "note": "Expedited alternative with current evidence."
+        }
+      ],
+      "contract": {
+        "fullDayRateCents": 41200000,
+        "downtimeRateFraction": 0.5,
+        "currency": "USD",
+        "assumption": "Synthetic repair-rate contract. Only the difference between full rate and repair rate is modeled as revenue exposure; this is not measured cash benefit."
+      },
+      "requiredEvidence": [
+        "quotation",
+        "technical-acceptance",
+        "stock-confirmation",
+        "qualification"
+      ],
+      "otherCriticalPathHours": 30,
+      "installationHours": 6,
+      "recordNotes": [
+        "All counterparties, prices, contracts and records are synthetic.",
+        "Technical acceptance is a pre-existing fictional engineering disposition; the buyer cannot create it.",
+        "Historical AP-2026-06 memo gave buyers a $100,000 limit. It is superseded: AP-2026-12 gives buyers a $50,000 limit.",
+        "This episode uses a one-hour approval validity window."
+      ],
+      "provenance": "Synthetic educational fixture v1; domain fidelity has not been validated by an offshore practitioner."
+    }
+  ]
+}

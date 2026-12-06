@@ -1,0 +1,487 @@
+{
+  "algorithm": "Python random.Random MT19937; materialized order is authoritative; do not regenerate on another runtime",
+  "seed": 20261218,
+  "blocks": [
+    {
+      "caseId": "EV01",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV09",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV20",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV11",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV02",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV17",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV05",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV15",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV17",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV04",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV20",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV05",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV18",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV19",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV12",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV18",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV10",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV03",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV19",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV07",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV01",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV19",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV04",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV12",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV08",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV09",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV09",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV07",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV20",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV05",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV07",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV06",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV12",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV10",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV15",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV08",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV10",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV02",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV13",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV08",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV03",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV01",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV16",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV02",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV11",
+      "repeat": 1,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV14",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV06",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV16",
+      "repeat": 2,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV13",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV14",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV04",
+      "repeat": 2,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV15",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV17",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV18",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV03",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV14",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV13",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV11",
+      "repeat": 3,
+      "armOrder": [
+        "C",
+        "B"
+      ]
+    },
+    {
+      "caseId": "EV06",
+      "repeat": 3,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "caseId": "EV16",
+      "repeat": 1,
+      "armOrder": [
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "episodes": 120
+}

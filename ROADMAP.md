@@ -9,8 +9,8 @@ Updated December 6, 2026. The owner reviewed the eight reports and retained the 
 | Enterprise | Nine functions, twenty mapped processes, twelve rigs, financial model, leadership, connected value flows and system records | Domain/source challenge, usability and wording refinement; additional executable workflows are outside the first deep slice |
 | Application | Six connected areas; responsive local preview; downloads and interactive procurement/economics | External reader walkthrough, release accessibility check and final polish |
 | Procurement | Twenty teaching cases, common controls, three conventional strategies, independent history evaluator | Separate independently challenged evaluation set; qualification of domain fidelity |
-| Experiments | Reproducible deterministic runner; provider-neutral boundary, mock tests, plan-bound budgets, draft protocol | Independently reviewed intervention, frozen dataset/prompts/thresholds, provider and spending choice, then actual model comparison |
-| Publication | Full ~14,700-word manuscript; complete voice edit; source-backed evidence pack; fresh AI reader reviews; aligned six templates and printable edition | Owner voice assessment, human reader/domain challenge and final design; replace no-results section only with genuine evidence |
+| Experiments | Deterministic runner; v0.2 design, 20 new candidate records, matched examples, 120-slot order and 60 offline comparator checks | Implement v0.2; independent case/semantic adjudication; frozen inputs, adapter/ledger/analysis checks; provider and budget choice, then actual model comparison |
+| Publication | Full ~14,700-word manuscript; complete voice edit; source-backed evidence pack; fresh AI reader reviews; aligned six templates and printable edition | Methods voice pass and staged review packs prepared; conduct human reader/domain challenge, choose title and final design; replace no-results section only with genuine evidence |
 | Release | Local branch, clean-source reproduction, source/asset separation, private-file serving checks | Existing archive exposure remediation, final licenses, release-candidate reproduction and explicit release/merge approval |
 
 ## Dated checkpoints
@@ -18,7 +18,7 @@ Updated December 6, 2026. The owner reviewed the eight reports and retained the 
 | Dates | Milestone | Acceptance evidence |
 | --- | --- | --- |
 | Dec 6–8 | Integrate enterprise breadth and first deep case | Connected local experience, meaningful tests, complete working manuscript, documented limits and independent implementation audit |
-| Dec 9–11 | Challenge cases and freeze the research design | Field-level treatment diff, independent adjudication status, reviewed evaluation dataset and evaluator; reader walkthrough; no unresolved control defect |
+| Dec 9–11 | Challenge cases and freeze the research design | v0.2 projections integrated and checked; candidate/evaluator adjudication; authorized reader/domain sessions underway, with 48-hour follow-up; title decision; no unresolved control defect |
 | Dec 12–14 | Conduct authorized evaluation and revise publication | Only after provider/budget choice: pinned inputs, all failures/retries, paired family-aware analysis, costs and null/adverse results retained |
 | Dec 15–17 | Prepare release candidate | Reproduction, edited publication, checked figures/links/claims, accessibility, rights/privacy and matching artifact manifest |
 | Dec 18 | Owner release decision | Concrete candidate approved; no automatic public action because of the date |

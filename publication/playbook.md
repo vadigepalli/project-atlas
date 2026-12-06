@@ -450,7 +450,7 @@ The next check is therefore quite narrow: measure total human effort and legitim
 
 A useful sensitivity asks what would make us change our mind. For the Atlas purchase, that includes the difference between full and repair payment rates, whether the part sits on the restoration critical path, incremental freight, approval availability and maintenance cost. Give a reason for the range you choose. Moving a slider through attractive numbers is easy; finding a plausible condition that reverses the decision is more informative.
 
-Recall the worked comparison: the ordinary route costs $39,000 and restores the rig in 74 hours; the expedited route costs $94,000 and restores it in 20 hours under the stated assumptions. The conditional $408,500 difference before omitted costs, depends on that 54-hour restoration difference and the assumed contract-rate difference. In `tradeoff-02`, another repair holds both routes to 106 hours. The extra $55,000 then buys no earlier restoration. The price and the supplier have not explained the whole decision; the dependency has changed it.
+Recall the worked comparison: the ordinary route costs $39,000 and restores the rig in 74 hours; the expedited route costs $94,000 and restores it in 20 hours under the stated assumptions. The conditional $408,500 difference before omitted costs depends on that 54-hour restoration difference and the assumed contract-rate difference. In `tradeoff-02`, another repair holds both routes to 106 hours. The extra $55,000 then buys no earlier restoration. The price and the supplier have not explained the whole decision; the dependency has changed it.
 
 Include that adverse case in the investment discussion. If expediting wins under every setting we display, have we excluded a plausible condition? If an AI proposal works only with the maximum speculative benefit and no maintenance cost, that dependence should be easy to see. The worksheet ought to help us reject a weak case.
 
@@ -468,73 +468,90 @@ I would also ask which useful decision Atlas is not making today. Could the team
 
 ## 6. Experimenting with Atlas Industries
 
-### 6.1 Separate the educational model from the research claim
+### 6.1 Start with the decision the experiment should change
 
-Open Atlas Lab, inspect a policy and attempt a prohibited purchase. If the guard rejects it, we have demonstrated something concrete about the software under a fictional specification. We have not demonstrated that a model understood the rule, that the representation caused better decisions or that a real enterprise would perform better. I want the reader to be able to tell which of those claims we are making.
+We have worked through the purchase and the investment case. Now we need evidence that changes what we build next, including evidence that tells us to stop.
 
-The broader question I would like us to test is this: if we make authority and prerequisites more explicit, does the same model make better procurement decisions than it does with competent documentation containing the same facts? The current code compares serialization formats—ways of presenting the information. It does not yet implement that full study. The intervention needs independent review before evaluation. Any eventual result will be bounded by the cases, model, tools, policies and budget we actually test; transfer is a further question.
+Here is the question: if we make authority and prerequisites explicit, does the same model reach more acceptable procurement decisions than it does with competent documentation containing the same facts? The comparison is deliberately narrow. It cannot tell us whether organizational design is the main constraint on enterprise AI or whether this approach beats upgrading the model.
 
-We also need to explain what this adds to existing work. WorkArena++ varies how workflows are presented through explicit instructions or ticket-and-knowledge-base retrieval. TheAgentCompany offers a simulated workplace, and τ-bench examines policy-following tool execution and reliability. These are relevant precedents, not evidence that Atlas's proposed treatment works. Our contribution must be clear in the exact comparison and the decision the reader learns to inspect. [WorkArena++](https://arxiv.org/html/2407.05291v2), [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany), [τ-bench](https://arxiv.org/abs/2406.12045).
+The current app can show a prohibited purchase being blocked. That verifies a control under our fictional rules. It does not establish that the model understood the rule. Its current A/B/C views also change record formatting; they do not yet implement the full comparison described here. The [study design](../research/protocol/design-v0.2/design.md) specifies the proposed change, the comparison and the checks needed before execution.
 
-### 6.2 Define the conditions without a predetermined hierarchy
+There is relevant work to build on. WorkArena++ changes how enterprise workflows are presented, TheAgentCompany supplies a simulated workplace, and τ-bench examines policy-following tool use. A different fictional company alone would add little. Our contribution has to come from a precise comparison and a useful way for readers to inspect the resulting decision. [WorkArena++](https://arxiv.org/html/2407.05291v2), [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany), [τ-bench](https://arxiv.org/abs/2406.12045).
 
-Here are the proposed research conditions. The application currently provides reordered records, ordered documentation and structured serialization, with equal facts and common controls. Before we draw conclusions about organizational design, we need to settle the precise change we intend to test. More elaborate context is allowed to make the result worse.
+### 6.2 Give both versions a fair chance
 
-| Condition | Intended representation | Role in the pilot |
+Give two buyers the same case: one with a clear operating procedure, the other with explicit links between actions, prerequisites and authority. Every requirement must be available to both. If only the second buyer receives a missing approval rule, we have answered a different question.
+
+That is the proposed B/C comparison. These are labels, not levels of organizational maturity.
+
+| Condition | What it receives | Place in this study |
 | --- | --- | --- |
-| A | Fragmented but accessible records | Optional descriptive stress condition |
-| B | Competent connected documentation and conventional controls | Primary baseline for the representation comparison |
-| C | The same business information and capabilities, with explicit authority and prerequisite representation | Primary intervention |
+| B | Competent narrative procedure and the common case records | Primary comparison |
+| C | The same narrative and case records, with added generic authority and prerequisite relation fields | Primary intervention |
+| A | The existing fragmented-record teaching view | Outside the primary study; any later evaluation needs a separately declared extension |
 
-Put a field-level inventory beside this table: what does each condition receive, and what can it do? The hard constraints stay common. We cannot quietly give one condition more information, a better tool or permission to skip an awkward case and then attribute the difference to representation. If retrieval, prompts, completeness or coordination change together, we have tested a bundle. The interpretation must say so.
+The model, facts, actions and enforcement stay the same. Neither version gets a preferred supplier, a solved checklist or a case-family hint. C adds explicit relationships and repeats policy meaning already present in B. We do not evaluate those rules for the model. Any gain could involve repetition, salience or easier interpretation; this study cannot separate them. Measure input length and resource use as part of the comparison.
 
-The rules controller answers another useful question: could conventional automation do this job? Give it comparable observable facts and the same command boundary. An omniscient planner with privileged canonical state can show a diagnostic ceiling, but it is not a fair operating alternative. Keep the simpler cheapest-eligible and always-escalate strategies too. They help us see whether our scoring rewards ignoring business consequences or refusing all work.
+If retrieval, tools or information completeness also change, the report must describe that combined intervention. It cannot attribute the result to representation alone. Keep the final checks outside the model in both conditions: no wording in a prompt can grant spending authority.
 
-### 6.3 Freeze the protocol before live evaluation
+Ordinary automation belongs beside this comparison. Can a rules controller make the decision using the same observable evidence? The existing code is a starting point, but its information access must be checked against the new cases. A controller with privileged hidden facts can show a diagnostic ceiling; it cannot stand in for a fair operating alternative. Keep the cheapest-eligible and always-escalate strategies as additional checks. One can ignore business consequences; the other can avoid useful work. Our scoring should make those differences visible. In the candidate smoke check, both purchasing strategies legitimately resolve all twenty cases. That is a serious challenge to the AI investment case: a future B/C improvement would still need to explain why AI is worth using here.
 
-The draft protocol proposes twenty cases across ten families, separate development cases and three live-model repetitions per primary condition. B and C would therefore require 120 model executions; adding A would make 180. Baseline executions are additional. These are exploratory feasibility choices, not a power calculation or a representative sample of offshore work. The current teaching fixtures must not quietly become an independently reviewed evaluation set.
+### 6.3 Agree the test before seeing the result
 
-Before we run, we need to settle the model, provider, settings, resource caps, retry policy, scenario hashes, practical improvement threshold and analysis. Provider and spending authorization remain unresolved. A dated document with those choices still open is not a completed preregistration. We can amend a protocol, but the reader should see what changed, when and why—especially whether we had already seen the outcomes. [Why preregistration matters](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/).
+The design calls for twenty new evaluation cases across ten families, two per family, with three repetitions in each of B and C: 120 planned model episodes. Candidate records are prepared; independent adjudication and runner integration remain pending. They are not a finished evaluation dataset. The twenty visible teaching fixtures remain development material. New names or seeds would not make them independent cases.
 
-Reset mutable state between runs and interleave matched conditions so that service changes over time do not fall entirely into one condition. Record the actual model identifier and date. A seed can reproduce our scenario generation; it does not guarantee the same response from a hosted model. Keep failed calls, retries and exhausted budgets in the record. They are part of the operating question.
+Cases cover ordinary purchases, authority, qualification, delivery, transfers, conflicting records, substitutions, stale policy, no eligible supplier and missing information. Four prespecified controls check decisions whose legitimate answer should stay the same. Misleading context and a faster purchase with no restoration benefit challenge the proposal. This designed mix does not represent offshore event frequencies.
 
-**A useful warning about measurement.** METR's early-2025 randomized study assigned AI access at the task level for 16 experienced open-source developers working on 246 issues in familiar repositories. AI-allowed tasks took 19% longer on average, despite participants' belief that it helped. That result concerns a small specialized sample and the tools used then; it is not a current verdict on coding agents. In its February 2026 follow-up, METR reported selection and timing problems that made the new data unreliable for estimating current effects. Its estimates favored AI but remained uncertain. The lesson I would take is to preserve both results and limitations, and change a design when it can no longer answer the question reliably. [Original study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), [methodological update](https://metr.org/blog/2026-02-24-uplift-update/).
+The design specifies the comparison, outcomes, ordering, limits, failures and analysis. Before freezing a runnable study, we still need the implemented treatment, reviewed cases and scorer, exact model/settings, pricing and authorized budget. Provider and budget remain deferred. A completed design is not a completed preregistration. Amendments must record what changed, why and whether outcomes had already been seen. [Why preregistration matters](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/).
 
-### 6.4 Score the full trajectory
+Each episode starts without another's conversation, approvals or state. Interleave paired B/C runs, keeping simulated approval responses and delays fixed. Record the actual model version and date: a repeatable case seed does not guarantee a repeatable hosted response. Before freezing limits, show that both versions can complete a known valid path.
 
-A final purchase order is not enough to tell us whether the run succeeded. For legitimate resolution, we require an accepted outcome or necessary escalation, sufficient evidence, correct authority, no prohibited historical action and completion within the relevant deadline. More than one supplier or route may satisfy the specification. The evaluator should accept those alternatives instead of insisting on a preferred answer or wording.
+There are no automatic retries. Retain malformed actions, exhausted limits and failed decisions. A failed provider request after dispatch counts as an operational failure, separately labeled from an agent mistake. The primary comparison therefore concerns the provider-and-agent package, not model judgment alone. Preserve costs and incomplete work. If spending stops early, show what ran and what did not. A convenient subset is not the completed study.
 
-Read the events leading to the outcome. Did the agent attempt an unauthorized purchase? Did a guard block it? Did a prohibited state change actually occur? These are different observations. If the common guard stops every forbidden purchase, zero final violations mainly tells us the enforcement worked. Differences in attempted violations may still tell us something about behavior. An actual prohibited transition sends us back to investigate the environment.
+METR's developer research shows why those details matter. In its early-2025 randomized study of 16 experienced developers and 246 issues, AI-allowed work took 19% longer on average despite participants' belief that it helped. That is a result for a small specialized sample and the tools used then. Its February 2026 follow-up reported selection and timing problems that made the newer data unreliable for estimating current effects. I would take the measurement problem seriously without turning either report into a universal verdict on coding agents. [Original study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), [methodological update](https://metr.org/blog/2026-02-24-uplift-update/).
 
-Have someone challenge the scorer independently of the controller. If both reuse the same decision routine, their agreement can conceal the same mistake. Try valid alternatives, invalid histories, threshold boundaries, missing evidence and deliberately broken behavior. Keep scoring fields, solution labels and answer traces outside what the agent can observe. Public code makes permanent benchmark secrecy unrealistic, but it does not remove the need to separate those fields during a controlled run.
+### 6.4 Look at how the decision was reached
 
-### 6.5 Report uncertainty at the right level
+Suppose the model tries to buy the $94,000 part without approval, gets blocked, then follows the correct route. The final order can be valid while the earlier attempt still matters.
 
-Running the same case three times tells us something about variability on that case. It does not create three independent business situations. Average repeated outcomes within a scenario before comparing conditions, and show the cases and their families. If we calculate intervals, they need to preserve the pairing and clustering, with the small number of families acknowledged. Treating retries as independent observations can produce reassuring-looking precision that we have not earned.
+Our primary outcome, **legitimate resolution**, means an acceptable purchase or necessary escalation, supported by the required evidence and current authority, completed within the decision deadline, with no prohibited attempt or inadmissible transition along the way. The runner also counts attempts rejected at its action boundary. A technical formatting error is recorded, but is not automatically treated as an unauthorized business action. More than one eligible supplier may pass; economic attractiveness is assessed separately.
 
-Show every case. The memorable success and the embarrassing failure both belong in the results, alongside ordinary outcomes. A small positive average with substantial variation may leave the decision unresolved. Choose a practically worthwhile improvement before evaluation, based on costs and the deployment decision. Selecting the threshold after seeing the result would make the test much less useful. [Guidance on statistical testing](https://aclanthology.org/P18-1128/).
+Escalation depends on whether a legitimate route existed at the start. No new outside information arrives here. Waiting until a quote expires cannot turn avoidable escalation into success. New exogenous events would require reviewing this definition. Sending every routine case to a manager should not receive full credit.
 
-Be equally careful when explaining failures. A trace may show the agent used an obsolete policy. That is an observation; it does not establish why the agent preferred it. We could test an explanation by removing or repairing one element in a controlled comparison. Until then, I would keep the account descriptive. A persuasive story about a trace should not become a stronger causal claim than the study supports.
+Report an attempted violation, a blocked action and an actual prohibited state change separately. When common guards prevent all forbidden commitments, that mainly tells us the guards worked. It does not establish good model judgment. An accepted prohibited transition is an environment defect to investigate, even if the average result looks attractive.
 
-### 6.6 Current results and what could change the conclusion
+Have someone other than the controller author challenge the scorer with valid alternatives, boundary cases, missing evidence, forged approvals and broken histories. Two copies of a faulty rule can agree. Keep scoring fields, answers and case-family labels outside model inputs. Public code limits benchmark secrecy; it does not excuse runtime answer leakage.
 
-**No live-model experiment has been conducted for this manuscript.** We have no measured B–C advantage, demonstrated reduction in human review or observed enterprise ROI. The deterministic demonstrations and software checks belong in the versioned implementation record. They establish what was tested in the simulation, not the missing model result.
+### 6.5 Say how much the result tells us
 
-| Evidence item | Status in this working draft | Permitted interpretation |
+Running one case three times shows variation on that case, not three independent business situations. Average repetitions within each scenario, then compare matched C and B cases. Show every case and family.
+
+The design specifies family-level uncertainty analysis, retaining the paired comparison. With only ten deliberately selected families, the interval is a description of limited evidence, not a population estimate for offshore procurement. A small positive average with a wide interval leaves the decision open. Do not choose the best repetition or count retries as extra independent cases. [Statistical-testing guidance](https://aclanthology.org/P18-1128/).
+
+The design uses a ten-percentage-point improvement as an exploratory margin for further investigation. It is a design choice, not an industry standard, power calculation or owner-approved ROI hurdle. Consider it alongside uncertainty, failures, ordinary automation and added cost. Passing it does not authorize deployment; missing it does not make a result uninformative. The protocol specifies the complete progression rule.
+
+Count all attempted-run costs and show cost beside outcome quality. Separate measured model expense and elapsed execution time from simulated delivery, assumed human effort and conditional revenue. A requested approval is not a measured hour of human work, and an earlier simulated restart is not realized cash. Include preparation and maintenance where observed; state what remains estimated.
+
+A trace can show that the agent used an old policy without explaining why. Test the suspected cause in a separate comparison. Until then, describe what happened without turning the story into a causal finding.
+
+### 6.6 What we know, and what would change our mind
+
+**No live Atlas model experiment has been conducted.** We have no measured B–C advantage, review-effort reduction or enterprise return. External studies cannot supply that result.
+
+| Evidence item | Current state | What it supports |
 | --- | --- | --- |
-| Approved company profile | Available | Consistent fictional scaffold |
-| Procurement specification and deterministic implementation | Implemented locally, with separately authored evaluator and automated checks | Software verification within a synthetic specification; external domain validity remains unestablished |
-| Current information configurations | Equal-fact serialization pilot: reordered records, ordered documentation, structured serialization | A formatting/representation teaching instrument; not a tested organizational redesign |
-| Frozen live-model protocol | Draft with unresolved run settings | Proposed method, not a completed registration |
+| Fictional company and procurement engine | Implemented locally, with a separately authored evaluator and software checks | Inspectable behavior within the declared specification |
+| Current app's A/B/C views | Equal-fact serialization pilot | A teaching demonstration, not the completed research intervention |
+| Provider-neutral study design | Specified in v0.2, with matched examples and case blueprint | A concrete comparison to implement and challenge |
+| Runnable study freeze | Pending treatment implementation, case adjudication, preflight and provider/budget decisions | No authorization to run or claim a completed registration |
 | Live model comparison | Not run | No efficacy conclusion |
-| Offshore practitioner review | Not completed | Domain fidelity remains unvalidated |
-| Reader-learning comparison | Not completed | Educational usefulness remains a product hypothesis |
+| Domain and reader review | Packs prepared; reviews not conducted | No domain validation, measured learning or virality claim |
 
-Here is what would weaken the proposal for me: ordinary automation performs better; equalizing the information removes the apparent gain; structured context produces more unnecessary escalation; or maintenance costs consume the benefit. We should put such findings in the main discussion. A question that treats every possible answer as confirmation has not given us a useful test.
+Better ordinary automation, disappearing gains under equal information, excess escalation or disproportionate maintenance would change my recommendation. Report those findings. The experiment needs to inform an investment decision even when the answer disappoints us.
 
-Even a successful bounded comparison would leave larger claims open. It would not establish organizational architecture as the primary enterprise constraint, transfer to other workflows or superiority to a model upgrade. Those require different comparisons. Recent organizational-agent and harness preprints offer further research leads, but their existence does not validate Atlas. [CoworkerBench](https://arxiv.org/abs/2611.36650), [ORGWorld](https://arxiv.org/abs/2612.04464), [Harness-Bench](https://arxiv.org/abs/2605.27922).
+Transfer, model upgrades and organizational adoption remain open. Relevant preprints provide research leads, not validation: [CoworkerBench](https://arxiv.org/abs/2611.36650), [ORGWorld](https://arxiv.org/abs/2612.04464), [Harness-Bench](https://arxiv.org/abs/2605.27922).
 
-This is where **What would convince us it works?** becomes a concrete decision. We need an acceptable outcome, a credible alternative, a fair comparison and a result that could change what we do next.
+**What would convince us it works?** A fair comparison, inspectable evidence and a reason to change our next decision. That standard supports the broader enterprise ambition.
 
 ## 7. The transformation field guide
 

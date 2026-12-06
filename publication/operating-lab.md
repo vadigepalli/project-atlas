@@ -53,6 +53,8 @@ Restoration time = later of the part-ready path and the other required repair pa
 
 The exact event specification determines where installation or release work belongs. Do not add it twice. Inspect the implemented calculation instead of treating this general expression as a second calculator.
 
+The main paper works the same purchase in §4.4 without coordination time and restores service at hour 20 on the faster route or hour 74 on the slower one. Here the existing arrangement puts eight hours of handoff before the order, so the first episode shows hour 28 or hour 82. The 54-hour gap between the routes is the same.
+
 Now separate the financial entries. A purchase is a commitment and, according to the exercise's accounting convention, an outflow. The modeled consequence of delayed restoration depends on the contract payment assumptions. The company's headline dayrate is not automatically lost revenue, and revenue is not automatically collected cash.
 
 **Challenge the proposition.** Repeat under a condition where another repair takes longer. Does the preferred purchasing route change? An unchanged restoration time is informative: we may have improved an internal step without improving this outcome. If the faster route still has a reason to exist, name that reason separately rather than retaining a benefit the trace no longer supports.

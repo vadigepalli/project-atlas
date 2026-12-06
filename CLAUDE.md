@@ -30,7 +30,7 @@ The short design brief, owner understanding, small pieces, plain-language walkth
 
 ## Publication and public-bio amendment — December 6
 
-The owner selected **The Enterprise, Reworked**; subtitle remains proposed. Follow the current manuscript and prior-book/public-bio sections in `AGENTS.md`. The owner authorized his published *The Enterprise Brain* bio, including its public professional background, for the author note only. This supersedes the blanket employer-identification exclusion for that narrow purpose; private employer records stay excluded. Credit the book jointly and do not imply coauthor endorsement. See `research/reworked-review/README.md`.
+The owner selected **The Enterprise, Reworked** and, on December 6, the subtitle **Where AI earns its place, and where ordinary software is enough**. Follow the current manuscript and prior-book/public-bio sections in `AGENTS.md`. The owner authorized his published *The Enterprise Brain* bio, including its public professional background, for the author note only. This supersedes the blanket employer-identification exclusion for that narrow purpose; private employer records stay excluded. Credit the book jointly and do not imply coauthor endorsement. See `research/reworked-review/README.md`.
 
 ## Original November 30 instructions (retained)
 

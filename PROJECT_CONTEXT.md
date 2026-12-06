@@ -15,7 +15,7 @@ The owner reviewed the conclusions and explicitly chose to retain the original b
 Implementation decisions within this authorization: one TypeScript domain engine, versioned synthetic content and a static Vite interface; no hosted services are required for the first local build. This is an implementation choice by the agent, not a separately owner-selected vendor. Live model provider/budget, final licenses, public sharing, push, deployment and merge remain separate decisions. No paid model runs until budget/provider authorization. Existing archive exposure remains unresolved. Work on `codex/atlas-enterprise-build`.
 
 
-Current context: December 6, 2026. Target release: December 18, 2026. The owner selected **The Enterprise, Reworked** as the publication title; subtitle wording remains under editorial review. Atlas Lab remains the companion name. This is a technical/project handoff, not a full conversation transcript or an approved implementation specification.
+Current context: December 6, 2026. Target release: December 18, 2026. The owner selected **The Enterprise, Reworked** as the publication title; the owner-selected subtitle (December 6) is “Where AI earns its place, and where ordinary software is enough”. Atlas Lab remains the companion name. This is a technical/project handoff, not a full conversation transcript or an approved implementation specification.
 
 ## Direction and current boundary
 

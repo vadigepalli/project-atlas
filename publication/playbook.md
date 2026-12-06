@@ -1,6 +1,6 @@
 # The Enterprise, Reworked
 
-*Working through a business to find where AI adds value*
+*Where AI earns its place, and where ordinary software is enough*
 
 By Sravan Vadigepalli, coauthor of *The Enterprise Brain*
 
@@ -26,6 +26,16 @@ A few facts could change that answer. Will the faster part get the rig working s
 
 Suppose the expensive part arrives sooner, but another repair still keeps the rig down. We have spent an extra $55,000 without restoring service earlier. If the part is what holds up the restart, the answer may change. Either way, our buyer needs approval to spend $94,000. Section 4.4 works through the fictional numbers. For now, establish what the faster purchase changes and who can authorize it.
 
+**Exhibit 1. The same $55,000, two outcomes.** Fictional case; the working is in §4.4.
+
+| | The part sets the restart (`tradeoff-01`) | Another repair sets the restart (`tradeoff-02`) | Basis |
+| --- | ---: | ---: | --- |
+| Extra spend on the faster route | $55,000 | $55,000 | Assumed |
+| Service restored, slower route | Hour 74 | Hour 106 | Computed |
+| Service restored, faster route | Hour 20 | Hour 106 | Computed |
+| Service restored earlier by | 54 hours | 0 hours | Computed |
+| Modeled difference after the extra spend, before omitted costs | $408,500 | No gain; $55,000 more spent | Computed from an assumed contract rate |
+
 Procurement, engineering, operations and finance each hold part of this decision. That is why I want us to understand the enterprise before we build agents for it. Once we can see how the work connects, we can decide where a model helps, where ordinary software is sufficient and where a person still needs to make the call.
 
 There is reason to investigate. BCG's 2026 Applied AI Index, based on 1,330 executives and senior leaders, classifies almost half the sampled companies in groups generating AI value. That is a proprietary survey classification, not an audit of returns or a probability that our project will succeed. Still, it is useful counterevidence to a blanket failure story. The question for us is which outcome we can improve and what evidence would justify further investment. [BCG, Applied AI Index 2026](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value).
@@ -33,6 +43,17 @@ There is reason to investigate. BCG's 2026 Applied AI Index, based on 1,330 exec
 I want us to make two decisions separately: which purchase helps the business, and whether AI helps us make that purchase better. We could choose the expensive part and still decide that ordinary software is enough.
 
 One early check already puts that distinction to work. Ordinary rules reach a legitimate resolution in all twenty new candidate cases under Atlas's declared simulation rules: thirteen purchases and seven justified escalations where no acceptable purchasing route exists. These cases still need independent adjudication, and legitimate resolution does not mean the cheapest overall outcome. But the result leaves the AI proposal with something to prove. A better presentation might help a model follow the procedure without making it the better investment. [Local checks and their limits](../research/protocol/design-v0.2/validation.md).
+
+**Exhibit 2. What ordinary software already does on the twenty candidate cases.** Computed by the simulation under its declared rules; the cases still need independent adjudication.
+
+| Approach | Legitimate resolutions | Detail | Basis |
+| --- | ---: | --- | --- |
+| Ordinary rules | 20 of 20 | 13 purchases, 7 justified escalations | Computed |
+| Cheapest eligible supplier | 20 of 20 | 13 purchases, 7 justified escalations | Computed |
+| Always escalate | 7 of 20 | 13 escalations were unnecessary | Computed |
+| AI assistant | Not run | No live comparison exists yet | No result |
+
+Equal legitimacy does not mean equal economics: the cheapest eligible purchase can still be the worse business decision.
 
 ### What I want you to take away
 
@@ -42,13 +63,13 @@ Take one proposal in your own business and work through three questions:
 2. **How does the work actually happen?** Follow a transaction through the people, records, decisions and exceptions. Establish what may be delegated and who remains responsible.
 3. **What would convince us it works?** Compare the change with a credible alternative, count the effort it creates, and decide beforehand what would make us revise or stop it.
 
-As we go, keep one page for a workflow you know. Put three things on it: the outcome you want to change, its owner and what it depends on; one transaction showing the records, decisions and people involved; and a comparison with the best available alternative, including the evidence that would make you stop. That is what we will take back to the operating team, finance partner and technical lead. Use the longer templates where that page exposes a gap.
+As we go, keep a one-page decision note for a workflow you know. Put three things on it: the outcome you want to change, its owner and what it depends on; one transaction showing the records, decisions and people involved; and a comparison with the best available alternative, including the evidence that would make you stop. End it with the next check, its owner and a date. That is what we will take back to the operating team, finance partner and technical lead. Chapter 7 has a blank copy. Use the longer templates where that page exposes a gap.
 
 ### How to use the publication and lab
 
 You do not need to be a software engineer to use this guide. You do need to be willing to follow the work closely, including the parts that make your preferred answer less attractive.
 
-Start with the two-supplier example in §4.4 and the separate AI-investment comparison in §5.4. Change the critical-path assumption in Atlas Lab's business-case area, then explain why a better purchase does not necessarily justify AI. If you are preparing for a team discussion, use Chapter 7 to draft the one-page decision for a workflow you know. These are suggested reading routes, not measured completion times.
+Start with the two-supplier example in §4.4 and the separate AI-investment comparison in §5.4. Change the critical-path assumption in Atlas Lab's business-case area, then explain why a better purchase does not necessarily justify AI. If you are preparing for a team discussion, use Chapter 7 to draft the one-page decision note for a workflow you know. These are suggested reading routes, not measured completion times.
 
 For the fuller picture, start with how Atlas makes money in Chapter 2 and trace the connections between functions. Chapter 3 asks what information, process, authority, judgment and priorities the work requires. Chapter 6 explains what an experiment would have to establish and what we have not measured. You do not need to memorize those categories to make use of the questions.
 
@@ -155,7 +176,7 @@ My first reaction to a large expense line is to ask what decisions sit behind it
 
 We can use arithmetic to see which assumptions matter. One percentage point of annual utilization corresponds to about $18.046 million of gross revenue under the fixed assumptions above. That is a sensitivity, not an achievable gain we have identified. A one-percentage-point change also differs from a one-percent relative increase. Before attributing any of it to procurement, we would need to explain how the change creates billable service rather than merely available hours. Procurement cannot create contracted demand by placing an order faster.
 
-Choose one line in that financial model and trace the decision that could change it. Which part of the benefit depends on another team doing something differently?
+This is where **Where is the value?** becomes a working question. Choose one line in that financial model and trace the decision that could change it. Which part of the benefit depends on another team doing something differently?
 
 ### 2.3 Map functions and their interfaces
 
@@ -289,7 +310,7 @@ I would use terms such as “organizational debt” only when they help us ident
 
 NIST's AI Risk Management Framework already describes governance outcomes around responsibility, risk management and monitoring. Our five questions can help produce relevant artifacts; they do not replace that framework or establish compliance. [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/).
 
-Go back to the buyer: can we now explain which record to trust, what software can decide and who must approve? Find a transaction that tests those answers.
+At this point, **How does the work actually happen?** should have a more concrete answer. Go back to the buyer: can we now explain which record to trust, what software can decide and who must approve? Find a transaction that tests those answers.
 
 ## 4. Discovering and redesigning work
 
@@ -352,9 +373,13 @@ In `tradeoff-01`, the other work takes four hours. Commit the cheap route at hou
 
 Now we can examine the money. The illustrative contract pays $412,000 per day in normal service and 50% during this repair state. The difference is $206,000 per day. Restoring service 54 hours earlier therefore produces a modeled gross revenue difference of $463,500. Subtract the additional $55,000 purchase-and-freight cost and the conditional difference is $408,500, before other omitted costs. Challenge the payment state, transport assumptions and critical path before relying on that amount.
 
+Turn the same arithmetic round. At $206,000 a day, about $8,583 an hour, the extra $55,000 is recovered once the faster route restores service about 6.4 hours earlier. Here the gap is 54 hours. In the next case it is zero.
+
 In `tradeoff-02`, separate work takes 100 hours, followed by six hours of installation, keeping restoration at hour 106 on either route. Buying the part faster changes no restoration time and still costs $55,000 more. The purchase looks just as fast, but its business consequence has changed. If another repair determines the restart, we have paid for speed without bringing service forward.
 
-Return to your first answer. Did you ask about the other repair? Did you establish who could approve the order? The first question can change the economic recommendation; the second determines whether we can legitimately act on it.
+Atlas Lab's operating workspace replays this purchase with coordination time added. Under its existing arrangement, eight hours of handoff precede the order, so the first episode shows hour 28 and hour 82. The 54-hour gap is the same.
+
+Return to your first answer. Did you ask about the other repair? Did you establish who could approve the order? The first question can change the economic recommendation; the second determines whether we can legitimately act on it. This is what **Where is the value?** asks us to work through.
 
 ### 4.5 Work through the exceptions too
 
@@ -458,7 +483,7 @@ Here is a deliberately invented annual worksheet, separate from the Atlas engine
 
 Within this simplified scope, rules cost $14,400 a year in human effort; AI costs $18,600 in year one and $12,600 thereafter. If all 1,200 cases resolve legitimately as assumed, those amounts are $12, $15.50 and $10.50 per resolution respectively. Common costs are excluded equally. These are valued-effort comparisons, not observed cash costs; if no case resolves, cost per legitimate resolution is undefined.
 
-I am not sold on approving this from the headline time saving. If total human effort is 11 minutes per case instead of 8, the capacity benefit falls to $1,200 and the later-year balance becomes negative $1,800. If the capacity has no realizable use value, the assumed incremental outlay is $9,000 in year one and $3,000 thereafter, with no offset identified. A cash claim also needs a specific avoided payment; valuing someone's time does not create one.
+I am not sold on approving this from the headline time saving. If total human effort is 11 minutes per case instead of 8, the capacity benefit falls to $1,200 and the later-year balance becomes negative $1,800. If the capacity has no realizable use value, the assumed incremental outlay is $9,000 in year one and $3,000 thereafter, with no offset identified. Put as a threshold: at $60 an hour, the assistant has to release about 2.5 minutes a case to cover its later-year cost and 7.5 minutes to cover year one. The worksheet assumes four. A cash claim also needs a specific avoided payment; valuing someone's time does not create one.
 
 The next check is therefore quite narrow: measure total human effort and legitimate outcomes against the rules process, then identify how the owner would use any capacity released. A quality loss or additional failure cost would require revising this ledger. We have deliberately assigned no downtime benefit to the assistant without evidence that it changes the purchasing decision or its timing.
 
@@ -569,11 +594,13 @@ Better ordinary automation, disappearing gains under equal information, excess e
 
 Transfer, model upgrades and organizational adoption remain open. Relevant preprints provide research leads, not validation: [CoworkerBench](https://arxiv.org/abs/2611.36650), [ORGWorld](https://arxiv.org/abs/2612.04464), [Harness-Bench](https://arxiv.org/abs/2605.27922).
 
+**What would convince us it works?** A fair comparison, inspectable evidence and a reason to change our next decision. That standard supports the broader enterprise ambition.
+
 ## 7. The transformation field guide
 
 ### 7.1 Assemble a decision packet
 
-I would like you to leave with a short decision packet for a workflow you know. You should be able to sit with the operating owner and technical lead and explain what you propose, what stays with people, why the economics might work and what evidence is missing. Keep the detailed records behind that note. Could the team use that note to decide what happens next, or would they still need to reconstruct the case?
+I would like you to leave with a short decision packet for a workflow you know. You should be able to sit with the operating owner and technical lead and explain what you propose, what stays with people, why the economics might work and what evidence is missing. The one-page decision note is its front page; keep the detailed records behind it. Could the team use that note to decide what happens next, or would they still need to reconstruct the case?
 
 Start with three sentences, then use the detailed fields below only where they help:
 
@@ -599,7 +626,7 @@ Use the [one-page decision note](decision-note.md) to record those answers and t
 | Decision | Controlled investigation; no claim of operational readiness | Proceed, limit, revise or stop—and why? |
 
 
-**A completed next-decision note for Atlas.** In `tradeoff-01`, the buyer can recommend Bluewater's $94,000 route because the specified path restores service at hour 20 instead of 74. The $408,500 conditional difference depends on the repair payment rate and excludes omitted costs. The next operational step in the simulation is scoped approval from the supply chain manager; the buyer's $50,000 limit still applies. Engineering eligibility remains a prerequisite, and purchasing cannot authorize restart. If the separate repair takes 100 hours, use the `tradeoff-02` calculation: expediting produces no restoration benefit.
+**A completed one-page decision note for Atlas.** In `tradeoff-01`, the buyer can recommend Bluewater's $94,000 route because the specified path restores service at hour 20 instead of 74. The $408,500 conditional difference depends on the repair payment rate and excludes omitted costs. The next operational step in the simulation is scoped approval from the supply chain manager; the buyer's $50,000 limit still applies. Engineering eligibility remains a prerequisite, and purchasing cannot authorize restart. If the separate repair takes 100 hours, use the `tradeoff-02` calculation: expediting produces no restoration benefit.
 
 The investment decision is different: continue preparing a controlled comparison, with no deployment or paid-run authorization inferred. The workflow owner needs evidence that AI improves legitimate resolution or total effort beyond competent rules; the finance partner needs a justified use for any released capacity. The next review should inspect the proposed intervention and evaluation cases before any study freeze. A missing approval or evidence defect stops the affected purchase; no incremental benefit or excessive cost defeats the investment case. That is a decision packet with a next action, rather than a filled template standing in for approval.
 
@@ -639,7 +666,7 @@ Include a decision about released capacity in that plan. BCG's 2026 AI at Work s
 
 ### 7.4 Have the disagreement before funding the pilot
 
-Put your one-page decision in front of someone who performs the work and the person who owns its outcome. Ask which fact is wrong, which responsibility is missing and which assumption could change the recommendation. Record the disagreement before revising the proposal. A neat account that nobody recognizes is a reason to return to the transaction.
+Put your one-page decision note in front of someone who performs the work and the person who owns its outcome. Ask which fact is wrong, which responsibility is missing and which assumption could change the recommendation. Record the disagreement before revising the proposal. A neat account that nobody recognizes is a reason to return to the transaction.
 
 For Atlas, operations might question whether the part controls restart. Engineering might question its eligibility. Finance might accept the purchasing arithmetic but challenge the claimed AI saving. Those objections require different evidence. Leave the discussion with one next check, an owner and a date. Improving the existing process can be the right decision.
 

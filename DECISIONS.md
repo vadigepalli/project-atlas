@@ -130,3 +130,23 @@ Owner request on December 6: keep **The Enterprise, Reworked** "with a good subt
 Done under this request, with no manuscript, engine or product source changed: five AI desk reviews and a synthesis in `research/paper-review-3/`; three design directions drawn as real screens with the product's own figures, kept outside the repository as a private design canvas for the owner.
 
 Not decided, and waiting for the owner: the subtitle (recommendation in the synthesis, §5); which manuscript changes to apply (ranked list, §4); which first-person positions the owner holds; the byline; the design direction. Per the working rules the rebuild starts only after the owner chooses a direction. The publication, provider, budget, push and merge gates are unchanged.
+
+## D-2026-12-06-20 — Build on top of the working edition; the restructure is not adopted
+
+Owner decisions on December 6, after the third paper review:
+
+- Paper first; the product redesign waits until the paper lands.
+- Subtitle: **Where AI earns its place, and where ordinary software is enough**.
+- The owner declined a full revision that would have cut about a fifth of the text, moved the templates and the study into appendices and recast Chapter 6. Direction given with the 48-page working edition attached: that edition "is where we landed"; "use this and build on top of this."
+- New first-person opinion sentences may be drafted but must be visibly marked; the owner strikes any on reading.
+- Voice is drawn from the owner's own chat turns.
+
+The owner then approved a plan of additions only. The 48-page PDF corresponds to commit `abcb596`; `publication/playbook.md` is that edition one revision later (retitled, with the earlier-book lineage). Structure, chapter order, section numbers, the three questions, the templates, the ninety-day sequence and Chapter 6 stay as they are. Nothing is moved to an appendix and no section or paragraph is removed.
+
+Additions applied in the first piece: the subtitle; four chapter closings from the working edition that tie Chapters 2, 3, 4 and 6 back to the three questions (the later revision had dropped them; the approved plan described them as five sentences in Chapters 1, 4, 5 and 6, which was a miscount); Exhibit 1 (the same $55,000, two outcomes) and Exhibit 2 (rules 20 of 20, AI not run) in the Executive perspective; break-even lines in §4.4 and §5.4; one name, "one-page decision note", for the page the reader keeps; and one sentence in each document explaining why the paper shows hour 20 and 74 where the lab's first episode shows 28 and 82.
+
+Figures new to the text are all derived from figures already printed or from the engine: $8,583 an hour, 6.4 hours, 2.5 and 7.5 minutes a case, and hours 28 and 82. They are recorded against C17, C18 and C44 in `publication/claims.md`.
+
+The edition as it stood before these additions is kept byte for byte in `publication/editions/2026-12-06/`. The reader review pack still pins that edition and is unchanged.
+
+The structural recommendations in `research/paper-review-3/README.md` remain as dated review findings; they are not adopted. Still to come under this decision: marked opinion sentences and a line edit for voice, sampled on the Executive perspective and §4.4 for the owner to read before it is applied elsewhere. Publication, provider, budget, push and merge gates are unchanged.

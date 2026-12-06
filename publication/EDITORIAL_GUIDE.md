@@ -1,6 +1,6 @@
 # Editorial guide: voice, usefulness and recall
 
-December 6, 2026. Applies to **The Enterprise, Reworked**, the owner-selected title for the broad enterprise publication. Proposed subtitle: **Working through a business to find where AI adds value**. Keep scientific accuracy without making the main narrative read like a review checklist.
+December 6, 2026. Applies to **The Enterprise, Reworked**, the owner-selected title for the broad enterprise publication. Owner-selected subtitle (December 6): **Where AI earns its place, and where ordinary software is enough**. Keep scientific accuracy without making the main narrative read like a review checklist.
 
 ## Voice
 

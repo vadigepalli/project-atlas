@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-12-06",
+  "repository": "https://github.com/vadigepalli/project-atlas",
+  "remote_visibility_observed": "public",
+  "base_commit": "9465d8ddc0b96cfb71da238522b0bb2397d1c34d",
+  "local_branch": "codex/thesis-validation-2026-12-06",
+  "tracked_baseline_files": {
+    "CLAUDE.md": "cb9efeeb1fb7d8bb29c3331aa76872b0b88ac58eb5c673a17e1cc4fd94ec5721",
+    "DECISIONS.md": "2a656615940f1ea1bab5258f9275742065b7b963c45675d175c13b7a64322901",
+    "README.md": "b70706d4de58ad0e758d342e4cfac4a2e163db81ec490e58e04f00ca31d0694a",
+    "ROADMAP.md": "b95235c743d44ad6719bcfef349756ad0fb66adb7bcdf31f9a5bc4f4907580ce",
+    "company/atlas-profile.md": "6c244a563812f0080e3dcec260a6a92d65a97606614dc07c6df318dc1942f54c",
+    "private/PROJECT_GENESIS.md": "95b9ccff459661b60f34f3adee8a4a800bca6d0e1a78f7cb4f64a583551b367e",
+    "private/reference-research/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "handoff_source_sha256": "be9616474f1f2946b530f0922af51ba821f8a5106917303cf0d78d7765a548ad",
+  "application_implemented_at_baseline": false,
+  "review_scope": "documentation and independent research only; no application implementation, publication, push, or merge"
+}

@@ -1,3 +1,33 @@
+# Roadmap — current and historical plans
+
+Updated December 6, 2026. **Implementation is on hold pending owner review of the thesis conclusions.** Dates below are conditional planning targets, not authorized work or completion claims. See `STATUS.md` for actual state and `research/thesis-validation.md` for acceptance criteria.
+
+## Current phase: independent validation
+
+Eight role-specific research reports, a synthesis, repository audit and reconciled working instructions are the current deliverables. The owner has confirmed more dedicated time is available; hours and team size are not specified. The November schedule below is retained historically, not used as a current capacity estimate.
+
+## Proposed sequence after the owner reviews the conclusions
+
+| Target window | Work proposed | Exit evidence / decision |
+| --- | --- | --- |
+| Dec 7–8 | Decide thesis/title/scope; specify one procurement case; preregister the comparison; review industry assumptions and repository exposure | Owner chooses scope; policy and evaluator specifications frozen; implementation design approved |
+| Dec 9–11 | Implement only the deterministic workflow and independent checks, if authorized; prepare the worked decision packet | Reset, authority, eligibility, timing, oracle and negative controls verified; decide whether model evaluation is ready |
+| Dec 12–14 | Conduct frozen paired evaluation if ready; draft evidence section; add a minimal inspection interface only if it serves a tested reader need | Complete failure accounting, real traces and scenario-level results; otherwise choose an explicitly labeled teaching/protocol preview |
+| Dec 15–17 | Freeze evidence and manuscript; independent reproduction and reader walkthrough; resolve source, license and exposure issues | Release acceptance checklist complete; no unresolved critical defect; concrete candidate ready for owner review |
+| Dec 18 | Release decision | Publish or share only after explicit approval; otherwise retain a local reviewed candidate and record the remaining gaps |
+
+Do not compress evaluator or reproducibility checks to protect scope. If approval or foundations arrive late, reduce the product or move the empirical release. More agent concurrency is not a substitute for domain review, stable specifications or owner decisions.
+
+## Proposed scope limits
+
+Preferred first edition: one industrial workflow, one bounded comparison, one complete practitioner decision packet and a thin evidence viewer. Preserve the approximately 50-page ambition as optional depth, not a required minimum. A shorter edition or protocol-only fallback changes the original deliverable and needs the owner's acceptance. Neither counts as a completed empirical validation.
+
+Defer additional workflows, a whole-enterprise portal, generalized compiler, anonymous live inference, multi-provider infrastructure, uploads, multi-tenant services and broad model leaderboards. Stack and licenses remain unchosen. Apply the detailed release gates in the synthesis, including the existing public/private-history contradiction.
+
+## Historical November 30 plan (retained verbatim below)
+
+This plan explains earlier decisions. Its private-only schedule and capacity assumption have been superseded; the deterministic-first principle and negative controls remain useful. The four-level context design is a historical proposal, not a completed experiment.
+
 # Roadmap
 
 ## December 2026 pilot: one thin slice, one experiment

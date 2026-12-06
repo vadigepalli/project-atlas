@@ -1,3 +1,20 @@
+# Claude Code entry point — reconciled December 6, 2026
+
+Read `AGENTS.md` for the current shared Codex/Claude Code instructions, then `STATUS.md`, `PROJECT_CONTEXT.md`, `ROADMAP.md`, `DECISIONS.md` and the review synthesis. Preserve the original rules below as history and continue the rules not explicitly amended here.
+
+## Current amendments
+
+1. **Implementation hold:** the owner must review the completed thesis review before any application build. A previous instruction to build in parallel does not apply. Research and documentation reconciliation are authorized now; publication, push and merge are not.
+2. **Open research direction:** the December 6 request authorizes rigorous research, including contrary evidence and prior-art review. The original applied focus remains; the phrase “not academic research” does not prohibit this work or excuse weak evidence.
+3. **Source attribution:** public companies and publications may be named in `research/` for the requested primary-source citations. Fictional company records remain fictional. Employer information, personal context and private archives stay excluded from outputs.
+4. **Privacy reality:** the baseline repository is public and tracks private project history. The original “never released” rule expresses intent, not verified access control. See `research/repository-audit.md`; do not silently rewrite history or alter visibility.
+5. **Schedule/capacity:** December 18 is the current release target, and the owner confirms more dedicated time than the old ten-hours/week assumption. Neither statement authorizes release or establishes staffing. Scope recommendations await review.
+6. **Evidence and decisions:** review findings are not experimental results. Recommendations, proposed stacks/licenses and revised protocols remain pending. The approved company profile is unchanged.
+
+The short design brief, owner understanding, small pieces, plain-language walkthrough and weekly explain-back rules remain in force once building is authorized. Avoid repeated approval for choices the owner has already made.
+
+## Original November 30 instructions (retained)
+
 # Working rules for agents
 
 ## Who is driving

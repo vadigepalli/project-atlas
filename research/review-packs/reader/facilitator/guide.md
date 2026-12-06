@@ -26,7 +26,7 @@ Give `00-information.md`, explain storage/retention, and record agreement to ses
 | 4. Change | `04-changed-condition.md`, roughly 3–5 minutes | Save a separate update; do not let it overwrite the first AP note. |
 | 5. Feedback | `05-feedback.md`, roughly 5–10 minutes | Ask about usefulness, wording and a reason to save/share. Distinguish interest from action. |
 | 6. Delayed recall | `06-follow-up.md`, target 48 hours later | Record actual elapsed hours and all intervening exposure. Ask all memory questions before debriefing. |
-| 7. Optional title exercise | After recall answers are locked, before debrief | Use the [separate staged instructions](../../../naming/title-test/README.md); preserve missing/exposed recall status. No title cards before the memory questions. |
+| 7. Optional cover feedback | After recall answers are locked, before debrief | Use the [selected-cover instructions](../../../naming/selected-cover-feedback.md); preserve missing/exposed recall status. No cover wording before the memory questions. The old title-comparison cards are retired. |
 | 8. Debrief | After follow-up and any title exercise | Explain the worked answers and limitations if wanted. Only provide the full book or app when sharing is authorized. |
 
 These time ranges are planning assumptions, not measured completion-time promises or pass/fail cutoffs. Offer breaks or accessibility adjustments. If the session reaches 60 minutes, offer to stop or continue voluntarily; record incomplete work and actual time. No stopping-point exclusion should be chosen because the answer is inconvenient.

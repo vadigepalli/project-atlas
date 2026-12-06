@@ -10,7 +10,7 @@ Updated December 6, 2026. The owner reviewed the eight reports and retained the 
 | Application | Six connected areas; responsive local preview; downloads and interactive procurement/economics | External reader walkthrough, release accessibility check and final polish |
 | Procurement | Twenty teaching cases, common controls, three conventional strategies, independent history evaluator | Separate independently challenged evaluation set; qualification of domain fidelity |
 | Experiments | Deterministic runner; v0.2 design, 20 new candidate records, matched examples, 120-slot order and 60 offline comparator checks | Implement v0.2; independent case/semantic adjudication; frozen inputs, adapter/ledger/analysis checks; provider and budget choice, then actual model comparison |
-| Publication | Full ~14,700-word manuscript; complete voice edit; source-backed evidence pack; fresh AI reader reviews; aligned six templates and printable edition | Methods voice pass and staged review packs prepared; conduct human reader/domain challenge, choose title and final design; replace no-results section only with genuine evidence |
+| Publication | 49-page selected-title manuscript; complete voice edit and book continuity; source-backed evidence pack; fresh AI reader reviews; decision note, six templates and printable edition | Methods voice pass and staged review packs prepared; conduct human reader/domain challenge, review subtitle and final design; replace no-results section only with genuine evidence |
 | Release | Local branch, clean-source reproduction, source/asset separation, private-file serving checks | Existing archive exposure remediation, final licenses, release-candidate reproduction and explicit release/merge approval |
 
 ## Dated checkpoints
@@ -18,7 +18,7 @@ Updated December 6, 2026. The owner reviewed the eight reports and retained the 
 | Dates | Milestone | Acceptance evidence |
 | --- | --- | --- |
 | Dec 6–8 | Integrate enterprise breadth and first deep case | Connected local experience, meaningful tests, complete working manuscript, documented limits and independent implementation audit |
-| Dec 9–11 | Challenge cases and freeze the research design | v0.2 projections integrated and checked; candidate/evaluator adjudication; authorized reader/domain sessions underway, with 48-hour follow-up; title decision; no unresolved control defect |
+| Dec 9–11 | Challenge cases and freeze the research design | v0.2 projections integrated and checked; candidate/evaluator adjudication; authorized reader/domain sessions underway, with 48-hour follow-up; selected-title/subtitle review; no unresolved control defect |
 | Dec 12–14 | Conduct authorized evaluation and revise publication | Only after provider/budget choice: pinned inputs, all failures/retries, paired family-aware analysis, costs and null/adverse results retained |
 | Dec 15–17 | Prepare release candidate | Reproduction, edited publication, checked figures/links/claims, accessibility, rights/privacy and matching artifact manifest |
 | Dec 18 | Owner release decision | Concrete candidate approved; no automatic public action because of the date |

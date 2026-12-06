@@ -20,6 +20,10 @@ Read `AGENTS.md` for the current shared Codex/Claude Code instructions, then `ST
 
 The short design brief, owner understanding, small pieces, plain-language walkthrough and weekly explain-back rules remain in force once building is authorized. Avoid repeated approval for choices the owner has already made.
 
+## Publication and public-bio amendment — December 6
+
+The owner selected **The Enterprise, Reworked**; subtitle remains proposed. Follow the current manuscript and prior-book/public-bio sections in `AGENTS.md`. The owner authorized his published *The Enterprise Brain* bio, including its public professional background, for the author note only. This supersedes the blanket employer-identification exclusion for that narrow purpose; private employer records stay excluded. Credit the book jointly and do not imply coauthor endorsement. See `research/reworked-review/README.md`.
+
 ## Original November 30 instructions (retained)
 
 # Working rules for agents

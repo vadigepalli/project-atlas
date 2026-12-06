@@ -26,7 +26,7 @@ The owner's latest explicit instructions take precedence. Confirmed decisions ou
 
 ## Project and evidence boundaries
 
-The initiative is open research with an applied practitioner focus. The working publication is **The AI Transformation Playbook** and the companion is **Atlas Lab**, targeting December 18, 2026. There is no commercialization workstream. A new general theory, validated maturity model or universal binding constraint has not been established.
+The initiative is open research with an applied practitioner focus. The owner-selected publication title is **The Enterprise, Reworked** and the companion is **Atlas Lab**, targeting December 18, 2026. There is no commercialization workstream. A new general theory, validated maturity model or universal binding constraint has not been established.
 
 Atlas Industries is fictional. Preserve the approved `company/atlas-profile.md` v0.1 until an owner-reviewed amendment is accepted. Its facts are synthetic assumptions, not findings about a real company. Keep real source attribution separate from fictional identities and records.
 
@@ -53,8 +53,12 @@ The baseline repository is public and already tracks `private/PROJECT_GENESIS.md
 
 ## Manuscript voice and reader value
 
-For publication work, follow `publication/EDITORIAL_GUIDE.md`: business-first reasoning, concrete decisions, natural first person without invented personal experience, and three recurring reader questions. Preserve evidence boundaries and source attribution. The owner called the full December 6 pass much closer to his voice and requested the same treatment for methods. This supports that direction, not exact approval of every sentence. Methods, review packs and provider-neutral study design may be prepared locally. The publication title is under reconsideration; do not silently rename the project, application or historical records.
+For publication work, follow `publication/EDITORIAL_GUIDE.md`: business-first reasoning, concrete decisions, natural first person without invented personal experience, and three recurring reader questions. Preserve evidence boundaries and source attribution. The owner called the full December 6 pass much closer to his voice and requested the same treatment for methods. This supports that direction, not exact approval of every sentence. Methods, review packs and provider-neutral study design may be prepared locally. The owner selected **The Enterprise, Reworked** and requested a full-paper swarm review of practical value, actionable takeaways, voice and author positioning. Apply the selected publication name to current surfaces; preserve historical titles and Atlas Lab. Develop the owner's distinct practitioner position through evidence and useful artifacts; do not invent credentials or imitate another writer's voice. Subtitle wording remains an editorial proposal until accepted.
 
 ## Handoff discipline
 
 Update `STATUS.md` with actual state, `ROADMAP.md` with remaining work, and `DECISIONS.md` with dated decisions and rationale. Keep proposals visibly pending. Cite the relevant file and revision in handoffs. Do not read unrelated project archives to fill gaps. If prior material is unavailable, say so rather than reconstructing it as fact.
+
+## Prior book and authorized public bio
+
+The owner explicitly authorized using his bio from the coauthored **The Enterprise Brain** and instructed us to read that book as context. Its published public author bio may identify his professional background and employer names; this narrow authorization supersedes the earlier blanket employer-identification exclusion for the author note only. No private employer records or client cases may enter Atlas. Credit Ragy Thomas, Sravan Vadigepalli and Chandhu Nair together for the book. Do not attribute collective anecdotes or shared ideas solely to Sravan, imply the other authors endorse Atlas, or turn the book's architectural proposals into measured Atlas findings. Source book files/extracts remain local and are excluded from publication bundles. See the book-continuity records in `research/reworked-review/`.

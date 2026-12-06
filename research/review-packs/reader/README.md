@@ -1,6 +1,6 @@
 # Atlas reader review pack
 
-Version `atlas-reader-review/1`, prepared December 6, 2026. **Prepared only: no participants recruited, no sessions run, no responses or results.** Target publication decision remains December 18; the broader enterprise experience and procurement-first depth are retained.
+Version `atlas-reader-review/2`, prepared December 6, 2026. **Prepared only: no participants recruited, no sessions run, no responses or results.** Target publication decision remains December 18; the broader enterprise experience and procurement-first depth are retained.
 
 This is a proposed formative review with six unfamiliar target readers: three business/workflow owners and three delivery leads. It asks whether the prose helps people use authority, evidence, business consequences and a credible alternative in a decision. It can reveal confusion; it cannot establish a population learning effect, validate offshore operations, or demonstrate virality. The static route does not test whether Atlas Lab outperforms the book.
 
@@ -33,4 +33,4 @@ If six sessions cannot be completed before December 18, report the actual number
 
 ## Optional naming feedback
 
-After delayed recall is saved (or explicitly closed as missing), the facilitator may use the [separate title exercise](../../naming/title-test/README.md) before debriefing. Do not send title cards with the initial materials or before the follow-up: their description can prime recall. This is qualitative editorial feedback, not proof of a winning name. No title has been adopted.
+After delayed recall is saved (or explicitly closed as missing), the facilitator may use the [selected-cover feedback](../../naming/selected-cover-feedback.md) before debriefing. Do not send title cards with the initial materials or before the follow-up: their description can prime recall. This is qualitative editorial feedback, not proof of a winning name. The owner selected The Enterprise, Reworked; the subtitle is proposed. The earlier title-comparison cards are retired and must not be administered.

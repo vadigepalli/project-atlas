@@ -29,3 +29,7 @@ Record the delivered manifest checksum and exact file list in `exposure-log.csv`
 - Owner authorization for revised external sharing, when applicable:
 
 No amendment, session or exposure is recorded merely because it is planned.
+
+## Version 2 — December 6, before any sessions
+
+Selected-title/author edition source reconciled. One redundant concluding sentence in the purchase excerpt removed without changing case facts, answer or rubric. The old title comparison is retired; optional selected-cover feedback follows locked recall. No participant data exist, and no versions have been pooled.

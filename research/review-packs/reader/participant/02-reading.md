@@ -31,7 +31,7 @@ Now we can examine the money. The illustrative contract pays $412,000 per day in
 
 In `tradeoff-02`, separate work takes 100 hours, followed by six hours of installation, keeping restoration at hour 106 on either route. Buying the part faster changes no restoration time and still costs $55,000 more. The purchase looks just as fast, but its business consequence has changed. If another repair determines the restart, we have paid for speed without bringing service forward.
 
-Return to your first answer. Did you ask about the other repair? Did you establish who could approve the order? The first question can change the economic recommendation; the second determines whether we can legitimately act on it. This is what **Where is the value?** asks us to work through.
+Return to your first answer. Did you ask about the other repair? Did you establish who could approve the order? The first question can change the economic recommendation; the second determines whether we can legitimately act on it.
 
 ## Compare a credible alternative
 

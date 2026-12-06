@@ -1,5 +1,7 @@
 # Optional title exercise — facilitator instructions
 
+> **Retired before use:** the owner selected **The Enterprise, Reworked**. No sessions occurred. Do not administer these old title-comparison cards; they remain an unused historical design. Selected-cover expectation feedback may be prepared after the updated subtitle and paper review.
+
 Prepared December 6, 2026. No sessions or results. This is a supplement to the reader review, not a replacement for it. Keep these instructions and the card-to-option mapping from participants. Preparation does not authorize invitations or external sharing.
 
 Run this **only after every 48-hour recall response has been saved unchanged**, before the debrief. Do not mention the naming question during the initial session. If recall is missing, record it as missing and close that measurement before using these cards; no later response may be labeled unexposed recall. Record all prior title exposure. Readers who have completed the material are informed readers, so this exercise tests fit and expectations after use, not cold market appeal.

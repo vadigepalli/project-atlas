@@ -192,13 +192,13 @@ test('economics exposes no-benefit counterexamples and rejects invalid fractions
 test('playbook chapters and working-draft downloads provide substantive content', async ({page}) => {
   await page.goto('/#playbook');
   await page.locator('.chapter-list button').filter({hasText:'5. Underwriting the economics'}).click();
-  await expect(page.locator('.prose')).toContainText('Choose the counterfactual');
+  await expect(page.locator('.prose')).toContainText('Decide what we are comparing');
   await expect(page.locator('.template-card')).toHaveCount(6);
   const bookDownload=page.waitForEvent('download');
   await page.getByRole('button', {name:'Download manuscript', exact:true}).click();
   const book=await readDownload(await bookDownload);
   expect(book.split(/\s+/).length).toBeGreaterThan(8000);
-  expect(book).toContain('no live-model procurement experiment');
+  expect(book).toContain('No live Atlas model experiment has been conducted.');
   expect(book).toContain('tradeoff-01');
   const templateDownload=page.waitForEvent('download');
   await page.locator('[data-action="download-template"]').first().click();
@@ -207,9 +207,13 @@ test('playbook chapters and working-draft downloads provide substantive content'
   const printablePage=page.waitForEvent('popup');
   await page.getByRole('button', {name:'Print / save PDF'}).click();
   const printable=await printablePage;
-  await expect(printable.getByRole('heading', {name:'The AI Transformation Playbook', exact:true})).toBeVisible();
-  await expect(printable.locator('body')).toContainText('no live-model procurement experiment');
+  await expect(printable.getByRole('heading', {name:'The Enterprise, Reworked', exact:true})).toBeVisible();
+  await expect(printable.locator('body')).toContainText('No live Atlas model experiment has been conducted.');
   await printable.close();
+  await page.locator('.chapter-list button').filter({hasText:'7. The transformation field guide'}).click();
+  const noteDownload=page.waitForEvent('download');
+  await page.getByRole('link', {name:'one-page decision note', exact:true}).click();
+  expect(await readDownload(await noteDownload)).toContain('The specific task proposed for AI is');
   await page.locator('.chapter-list button').filter({hasText:'Research notes and provenance'}).click();
   const ledgerDownload=page.waitForEvent('download');
   await page.getByRole('link', {name:'The claim ledger', exact:true}).click();

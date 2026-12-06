@@ -1,4 +1,4 @@
-# Atlas Lab and The AI Transformation Playbook
+# Atlas Lab and The Enterprise, Reworked
 
 Explore a fictional enterprise, follow its work across functions, and inspect the first deep procurement example. The original broad vision is retained with explicit boundaries between mapped processes, executable simulation and empirical evidence.
 
@@ -11,7 +11,7 @@ Explore a fictional enterprise, follow its work across functions, and inspect th
 - **Organizational design:** five questions, common policy controls and an equal-fact serialization pilot. This is not yet the broader semantic representation experiment.
 - **Experiments:** conventional baselines, independently reconstructed outcome checks, trace exports, draft protocol and a provider-neutral runner tested only with mocks.
 - **Economics:** contract-state and critical-path sensitivity, explicit cost allocations, and loading a comparison from the current procurement case.
-- **Playbook:** full broad working manuscript, claim ledger, six downloadable templates, chapter reader and printable edition. Approximately fifty designed pages remains the editorial target, not a claim about this draft.
+- **Field guide:** full broad working manuscript, claim ledger, six downloadable templates, chapter reader and printable edition. Approximately fifty designed pages remains the editorial target, not a claim about this draft.
 
 Atlas Industries and every operational entity, transaction and financial figure are fictional. An order is not authorization to repair or resume operations. No real industrial or procurement systems are connected.
 

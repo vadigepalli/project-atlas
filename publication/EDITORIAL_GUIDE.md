@@ -1,6 +1,6 @@
 # Editorial guide: voice, usefulness and recall
 
-December 6, 2026. Applies to the owner-authorized broad playbook. Keep scientific accuracy without making the main narrative read like a review checklist.
+December 6, 2026. Applies to **The Enterprise, Reworked**, the owner-selected title for the broad enterprise publication. Proposed subtitle: **Working through a business to find where AI adds value**. Keep scientific accuracy without making the main narrative read like a review checklist.
 
 ## Voice
 
@@ -37,3 +37,15 @@ Ask unfamiliar target readers to attempt the first case and a transfer case with
 The December 6 full revision follows three stages: primary-source research, complete section-by-section voice editing, and fresh AI reviews of practical value, recall/shareability and evidence integrity. The opening and all seven chapters have now been edited; source versions, assumptions and controls remain explicit. The owner has not yet approved the resulting prose as an exact voice match. Human recall, transfer and sharing remain unmeasured. See `research/reader-reviews/README.md` for findings, remediation and the proposed human check.
 
 Keep the reader's action concrete. The supplier-route calculation and AI-investment ledger answer different questions. The latter uses separate teaching assumptions, including all human effort and a capable rules alternative. Preserve that distinction in excerpts. Use first person for a view, question or uncertainty; do not introduce every instruction with “I would.” Keep internal release logistics in provenance, and keep the reader-facing guide focused on the next decision.
+
+## Author-positioning revision
+
+The owner requests a recognizable practitioner position: work through an enterprise decision, identify where AI might help, and show what evidence would justify the investment. Demonstrate knowledge through explicit choices, calculations, comparisons and corrections. Preserve inconvenient results, including competent rules resolving all current candidate cases. Add no unverified credentials, client experience, quantified reputation or claim to be a leading expert.
+
+Use Mollick's public research translation and usable artifacts as references for publishing practice, not as a voice template or a promise of comparable standing. This project uses AI-assisted research, drafting, review and implementation; disclose that actual process. The author's final review remains necessary before public release.
+
+Three questions should produce one decision note: outcome/owner/dependency; a transaction/evidence/authority trail; and a fair comparison with complete effort and stop conditions. Longer templates support the note. A hypothetical interpretation example may identify a possible AI task but must not be presented as a tested model response or inserted into the existing study as if already approved.
+
+## Prior-book continuity
+
+The owner authorized his published *The Enterprise Brain* bio and requested full-book reading. Use `research/reworked-review/README.md` and its three reading reports for chapter-specific continuity and challenges. Credit the shared argument to all three authors. The new paper works through concrete decisions and tests; it does not claim to validate the entire book architecture or carry the coauthors' endorsement. Published public bio is authorized; private employer records remain excluded.

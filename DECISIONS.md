@@ -94,3 +94,11 @@ The owner described the revised manuscript as much closer to his voice and reque
 ## D-2026-12-06-12 — Reconsider the publication title
 
 The owner questioned the value and distinctiveness signaled by “AI Transformation Playbook” and requested a novel approach. Research and alternative positioning are authorized. The title is now provisional; no replacement has been selected. See `research/naming/positioning-and-title-review.md`. The original name remains historical context, and Atlas Lab remains unchanged. The perception of lower value is a concern to investigate, not a measured finding.
+
+## D-2026-12-06-13 — Selected title and author-positioning review
+
+The owner selected **The Enterprise, Reworked**, requested a good subtitle, and authorized another full-paper agent review from practical value, few actionable takeaways, his voice/no AI slop, practitioner authority and personal-brand angles. This supersedes the provisional-name state and the earlier agent preference for “The Business Has to Work.” Atlas Lab is unchanged; historical titles stay in dated records. The owner seeks a stronger public profile, using Ethan Mollick as a reference point. This authorizes research and local editorial/positioning work, not claims of equivalent credentials, measured reputation, outreach or publication. Distinct author voice, inspectable work and accurate evidence boundaries remain required.
+
+## D-2026-12-06-14 — Prior-book continuity and public author bio
+
+In response to the author-note question, the owner authorized using his **The Enterprise Brain** bio, confirmed coauthorship, and requested that we read the book as we build this work. A local published EPUB and author-bio document were found. Read the entire book through assigned coverage and retain a chapter-level crosswalk. Use a concise, sourced public bio and credit the book's shared authorship; do not copy the book into the repository or release packet. Atlas remains a separate initiative, with no inferred coauthor/employer endorsement. This authorization permits public employer names in the bio, not private organizational evidence or copied anecdotes as Atlas results.

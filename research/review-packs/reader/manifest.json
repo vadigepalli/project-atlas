@@ -1,9 +1,9 @@
 {
-  "pack_version": "atlas-reader-review/1",
+  "pack_version": "atlas-reader-review/2",
   "prepared_date": "2026-12-06",
   "status": "prepared-not-conducted-not-authorized-for-external-sharing",
   "source_manuscript": "publication/playbook.md",
-  "source_manuscript_sha256": "93e18c618f5230ad33f078493d7649aae51026e2d093ffe0891337a83a760a95",
+  "source_manuscript_sha256": "2f37102e28e940dd5ec5c374a92a3d0c0a74a4177d6e179a65bffddaa0ff3679",
   "planned_participants": {
     "workflow_business_owners": 3,
     "delivery_leads": 3
@@ -19,8 +19,8 @@
     },
     {
       "id": "4.4-worked-case",
-      "sha256": "8ef1f8500bfc08676188aab7411c15e6c525ee338b23d8c88451cbb1ecf13661",
-      "words": 440
+      "sha256": "5db8593094c2d65fa197c9909acd4a8b48a5ca106bfdebbb327ce3203aa3c996",
+      "words": 428
     },
     {
       "id": "4.3-conventional-comparison",
@@ -36,7 +36,7 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "69f6aa4f375010d3b658841622b7ff4c000200af5900a0d3f8fca42a80b6650c",
+      "sha256": "22e3f775c5e69c1163aebf9a84e68b6ea2f50296ef95fc4bf559675f20d3b659",
       "audience": "facilitator-only"
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "path": "facilitator/guide.md",
-      "sha256": "726e01315675a7d52233f73138ce0963cb0e48d59351f2e69fc7d8bb08b2973a",
+      "sha256": "f1db15570caa955ad38cb0aff238b7e919c172e2980d7bf906656e956db5ae9e",
       "audience": "facilitator-only"
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "path": "participant/02-reading.md",
-      "sha256": "f9a13a4737dfa95383d0e9e4aa6b273ce7a1d932c6e2b5c2583e89b6ebc2e0cf",
+      "sha256": "537ad3c31bdd8e7eb5e22f84c42b75fccf6751ef736e7f36907bfa54375bf321",
       "audience": "participant-staged"
     },
     {
@@ -111,9 +111,9 @@
     },
     {
       "path": "records/version-log.md",
-      "sha256": "c840c1975d04615d09fb3b75bca57e0e00b07b9e2d7818eb5175d72ef867c0f3",
+      "sha256": "1ef1c626431fa1d81f920be5006c975712fdf36f7433b3743a91176a2ec92a2f",
       "audience": "facilitator-only"
     }
   ],
-  "amendment": "Before any participant sessions: methods source hash reconciled; optional title exercise linked after delayed recall. Excerpts unchanged."
+  "amendment": "Before any participant sessions: selected title and book/bio continuity; redundant purchase-excerpt closing sentence removed. Old title comparison retired; optional selected-cover feedback follows locked recall. Case facts/rubric unchanged."
 }

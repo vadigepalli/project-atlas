@@ -16,7 +16,7 @@ Updated December 6, 2026. Target first release: December 18, 2026.
 | Evaluation | Separately authored full-history checker; deterministic baseline runner with all executions and provenance |
 | Live experiments | None. No provider configured or paid calls made. Draft plans and mock-only runner tests do not count as model evidence |
 | Intervention | Runtime remains serialization pilot. v0.2 design and 20 new candidate records prepared and AI-audited; integration, adjudication and freeze pending |
-| Manuscript | Complete broad working draft of approximately 14,700 words plus claim ledger, templates and printable edition; not externally validated or released |
+| Manuscript | Complete broad working draft of approximately 15,000 words plus claim ledger, templates and printable edition; not externally validated or released |
 | Local stack | TypeScript + Vite, no hosted database or login; pinned dependencies and repeatable build |
 | Branch | `codex/atlas-enterprise-build`, based on local review commit `b9e6554` |
 | Remote | No push, merge, deployment or publication |
@@ -30,13 +30,13 @@ The owner requested the Josh discovery angle, closer alignment with his voice, a
 
 The owner requested research first, a complete voice edit and a fresh reader-value/virality challenge. Nine separately assigned AI agents completed three sequential groups: research, writing and review. The opening and all seven chapters are now edited. Twenty source records distinguish consulting surveys, empirical studies and practitioner material, including original X sources. The manuscript adds bounded findings, preserves contrary evidence and uses current published versions where verified. See `research/evidence/README.md`.
 
-Fresh reviewers identified and rechecked concrete corrections: cohort wording, repeated voice scaffolding, the late case payoff, a missing worked AI-investment comparison, a generic decision packet and an underspecified transfer task. The book and six downloadable templates now agree. The three reader questions remain unchanged. See `research/reader-reviews/README.md` and `docs/EVIDENCE_EDITION_VERIFICATION.md` for actual checks. This supersedes the earlier selected-pass limitation; The owner subsequently called this much closer to his voice; exact sentence approval and human reader validation remain pending.
+Fresh reviewers identified and rechecked concrete corrections: cohort wording, repeated voice scaffolding, the late case payoff, a missing worked AI-investment comparison, a generic decision packet and an underspecified transfer task. The book and six downloadable templates now agree. The three reader questions remain unchanged. See `research/reader-reviews/README.md` and `docs/EVIDENCE_EDITION_VERIFICATION.md` for actual checks. This supersedes the earlier selected-pass limitation. The owner subsequently called this much closer to his voice; exact sentence approval and human reader validation remain pending.
 
 ## Verification and remaining work
 
 See `docs/BUILD_VERIFICATION.md` for the final checks and artifact manifest, `docs/BROWSER_QA.md` for desktop/mobile interactions, and `docs/INDEPENDENT_BUILD_REVIEW.md` for adversarial findings and remediation verification. Tests check the declared simulation, not offshore safety, real ROI or learner effectiveness.
 
-Next work is authorized reader/domain sessions, independent candidate adjudication, implementation of the specified representation study, owner title choice, targeted refinement and release preparation. Independent clean-source reproduction has passed using cached dependencies. Provider/model, budget, practical effect threshold, licensing and archive-exposure decisions remain outstanding. Do not relabel teaching fixtures held-out or mock tests real model runs.
+Next work is authorized reader/domain sessions, independent candidate adjudication, implementation of the specified representation study, subtitle review, targeted refinement and release preparation. Independent clean-source reproduction has passed using cached dependencies. Provider/model, budget, practical effect threshold, licensing and archive-exposure decisions remain outstanding. Do not relabel teaching fixtures held-out or mock tests real model runs.
 
 Run locally with `npm ci` then `npm run dev`; see README for all verification commands. No background autonomous work is implied by the dated roadmap. Continue in active sessions without reopening the already authorized broad build.
 
@@ -46,4 +46,16 @@ Methods now uses the same business-led voice, with the technical choices in the 
 
 The concrete design specifies 20 new candidate cases, 120 B/C episodes, matched inputs, execution order, limits, failure accounting and analysis. Sixty offline comparator paths were checked: rules and cheapest-eligible each 20/20 legitimate; always-escalate 7/20. Zero live calls. These are designed-case checks, not AI performance or industry validation. Independent AI audits identified and prompted corrections; execution remains blocked pending integration, adjudication, provider/model and monetary authorization. The +10-point progression margin is a proposed research choice, not an approved business-return threshold.
 
-The publication title is provisional following the owner's concern about a crowded category. The naming memo proposes alternatives; the manuscript/application have not been renamed. December 18 remains the release-decision target, with external review, title, study evidence and release gates still explicit.
+The earlier provisional naming stage is superseded by the owner's selection of **The Enterprise, Reworked**. Current manuscript, app and PDF surfaces now use it; Atlas Lab and historical naming records remain unchanged. Subtitle wording remains proposed. December 18 remains the release-decision target, with external review, study evidence and release gates still explicit.
+
+## Full-paper author and reader-value review — December 6
+
+The owner requested another agent swarm across practical value, actionable takeaways, his voice, demonstrated knowledge and personal-brand development. Three initial full-paper AI reviewers examined practical value/takeaways, voice and author positioning; two fresh AI challengers examined the revised whole paper for reader value and evidence/trust. A separate agent reconciled publication surfaces. Reports and resolution appear in `research/reworked-review/`; none are human reader outcomes or evidence of reputation.
+
+Focused revisions bring the purchase-versus-AI-investment distinction and the thirteen-purchase/seven-escalation rules result into the opening. A separate, untested supplier-message illustration identifies an interpretive task AI might earn. Three questions now lead to a downloadable one-page decision note. Chapter 7 stays with the reader's next action; learning-product evaluation moved to provenance. Authorship identifies Sravan and accurately discloses AI assistance without inventing credentials. The proposed subtitle is “Working through a business to find where AI adds value.” No public-profile edits, outreach or publication occurred.
+
+## Published-book continuity and review delivery — December 6
+
+At the owner's request, three reading agents collectively read all 25 chapters of the published *The Enterprise Brain* and inspected its 26 substantive figures; the coordinating agent read front/back matter and integrated the findings. This is partitioned AI reading, not independent validation of the book's evidence. The manuscript now connects its outcome-first discipline, governor role and observable evidence to that shared prior work. The owner-authorized public bio and coauthor credit are included, with no inferred endorsement. Source book files and extracts remain excluded from delivery.
+
+The full-paper review supports an owner-review edition. It does not establish human usefulness, recall, virality, reputation or AI efficacy. See [review synthesis](research/reworked-review/README.md) and [actual checks](docs/REWORKED_EDITION_VERIFICATION.md). Current PDF: 49 pages. No live calls or external sessions occurred.

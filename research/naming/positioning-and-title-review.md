@@ -1,5 +1,7 @@
 # Publication positioning and title review
 
+> **Subsequent owner decision, December 6:** selected **The Enterprise, Reworked**. The recommendation below is preserved as historical advice and is superseded. Subtitle and author-positioning review continue under `research/reworked-review/`.
+
 December 6, 2026. **Editorial recommendation, pending owner choice.** No manuscript, application, repository or initiative has been renamed. No title interviews or market tests have been conducted. The December 18 target and broad enterprise vision remain unchanged.
 
 ## Recommendation

@@ -1,6 +1,6 @@
 # Publication claim and provenance ledger
 
-Version 0.1, December 6, 2026. This ledger supports the working manuscript, not a completed fact-check certification. Source access was established in the December 6 reviews; selected records were also checked by the synthesizing agent. Where a review used an abstract or vendor documentation, that limitation persists here. No cited experiment was independently reproduced for Atlas.
+Version 0.2, December 6, 2026. Editorial revision after the initial working build. This ledger supports the working manuscript, not a completed fact-check certification. Source access was established in the December 6 reviews; selected records were also checked by the synthesizing agent. Where a review used an abstract or vendor documentation, that limitation persists here. No cited experiment was independently reproduced for Atlas.
 
 ## Evidence classes
 
@@ -46,6 +46,8 @@ Version 0.1, December 6, 2026. This ledger supports the working manuscript, not 
 | C28 | Broad enterprise exploration plus one deep case can be educationally useful; executive perspective/Chapter 7 | Product hypothesis and owner-selected direction | No demonstrated reader-learning effect; compare with simpler artifact. |
 | C29 | Ninety-day sequence can organize work; §7.3 | Planning recommendation | Not evidence of completion time, a universal standard or promised outcome. |
 | C30 | No live-model results are reported in this version; front matter/§6.6 | Current publication state | Update only from identified genuine runs; never fill missing results with illustrative traces. |
+| C31 | Transaction-based discovery, four decision categories and portfolio/dependency framing; §§3.4,4.1,5.6 | Practitioner proposals: [Josh's original X article](https://x.com/joshcons0/status/2128652575113134575), original text read directly in browser December 6; §§3–6,10–13 | Northfield is expressly hypothetical. Attribute ideas; no real implementation, causal finding or original Atlas invention claimed. Detailed source-access amendment in `research/sources/josh-discovery.md`. |
+| C32 | Three-question recall structure, first-session exercise and accounts-payable transfer task; executive perspective, §§4.8,7.6 | Atlas editorial design and proposed learning objectives | No measured recall, completion-time guarantee or validated reader benefit. Fifteen-minute/hour reading routes are suggestions. |
 
 ## Checks required before publication
 
@@ -60,4 +62,4 @@ Version 0.1, December 6, 2026. This ledger supports the working manuscript, not 
 
 ## Deliberate exclusions
 
-The inaccessible Northfield social-post lead is not used to support facts. No “first,” “new general theory,” universal binding-constraint, realized ROI, production-safety, industry-validation or demonstrated-learning claim is made. The evidence review's no-go objection to the combined scope remains part of project history even though the owner elected to retain the broad vision. Continuing the build does not convert that objection into consensus.
+The original Northfield social-post lead is now directly accessible in the browser and credited as practitioner framing. Its hypothetical figures are not used as empirical evidence. Earlier reports remain unchanged as dated reviews; the new source-access record supersedes only the unresolved-access status. No “first,” “new general theory,” universal binding-constraint, realized ROI, production-safety, industry-validation or demonstrated-learning claim is made. The evidence review's no-go objection to the combined scope remains part of project history even though the owner elected to retain the broad vision. Continuing the build does not convert that objection into consensus.

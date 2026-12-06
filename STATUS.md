@@ -22,6 +22,10 @@ Updated December 6, 2026. Target first release: December 18, 2026.
 | Remote | No push, merge, deployment or publication |
 | Exposure | Baseline remote remains public and tracks private history. No visibility/history remediation performed |
 
+## Editorial revision — December 6
+
+The owner requested the Josh discovery angle, closer alignment with his voice, and a sharper practical/rememberable reader benefit. The original article was read directly in the browser and is now attributed as practitioner framing. The manuscript opening and selected chapter passages have a first voice pass, three recurring reader questions, a discovery-session agenda and prediction/transfer exercises. Relevant templates were updated. This is proposed authorial wording, not owner-approved prose or demonstrated learning. See `research/editorial-review-2026-12-06.md` and `publication/EDITORIAL_GUIDE.md`.
+
 ## Verification and remaining work
 
 See `docs/BUILD_VERIFICATION.md` for the final checks and artifact manifest, `docs/BROWSER_QA.md` for desktop/mobile interactions, and `docs/INDEPENDENT_BUILD_REVIEW.md` for adversarial findings and remediation verification. Tests check the declared simulation, not offshore safety, real ROI or learner effectiveness.

@@ -51,6 +51,10 @@ The baseline repository is public and already tracks `private/PROJECT_GENESIS.md
 - Distinguish attempted violations from blocked actions and actual state changes; necessary escalation from unnecessary refusal; replay from a new live run; simulated benefits from measured costs and realized returns.
 - Choose one domain implementation. TypeScript/Vite is the current local implementation choice. Hosting, licenses and model-provider selection remain undecided. Prefer reuse with verified licenses and pinned versions; do not import a full benchmark stack without a demonstrated need.
 
+## Manuscript voice and reader value
+
+For publication work, follow `publication/EDITORIAL_GUIDE.md`: business-first reasoning, concrete decisions, natural first person without invented personal experience, and three recurring reader questions. Preserve evidence boundaries and source attribution. The December 6 editorial pass is draft wording; the owner has not yet approved it as an exact voice match.
+
 ## Handoff discipline
 
 Update `STATUS.md` with actual state, `ROADMAP.md` with remaining work, and `DECISIONS.md` with dated decisions and rationale. Keep proposals visibly pending. Cite the relevant file and revision in handoffs. Do not read unrelated project archives to fill gaps. If prior material is unavailable, say so rather than reconstructing it as fact.

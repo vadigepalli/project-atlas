@@ -4,35 +4,43 @@
 
 **Working manuscript, December 6, 2026. Target first release: December 18, 2026.**
 
-This is a complete first working draft for editorial and domain review. The local companion has six connected areas and a deterministic procurement implementation; software checks do not establish industry fidelity or AI efficacy. The design ambition is approximately fifty pages after layout, exhibits and editing; no page count or publication readiness is claimed here. The title remains provisional. Andrew Ng published an *AI Transformation Playbook* in 2018; this initiative is independently developed and is not affiliated with that work. Its specific purpose is to connect an explorable fictional enterprise with inspectable workflow decisions and a reproducible experimental method. [Ng's original announcement](https://medium.com/@andrewng/introducing-the-ai-transformation-playbook-58ccad4393e9).
+This working edition is for the business owner and delivery lead deciding what to change in a workflow. It combines a fictional enterprise, a worked procurement decision, practical templates and Atlas Lab. The companion runs locally; live AI experiments have not yet been conducted.
 
-Atlas Industries, its people, rigs, suppliers, contracts, records and financial figures are fictional. The enterprise model is an educational design, not a replica of a real company. The first deep example concerns procurement after an equipment failure. All operational actions remain simulated. This publication does not authorize real purchasing, engineering acceptance, equipment use or industrial operations.
+**How to read the evidence:** Atlas's people, operations and numbers are invented. Its software checks establish behavior within that specification, not real-world savings, industrial safety or demonstrated reader learning. Purchases and operational actions are simulated. The research chapter and claim ledger distinguish source findings, assumptions, arithmetic and future experiments.
 
-**Evidence boundary:** no live-model procurement experiment is reported in this draft. Deterministic demonstrations, proposed protocols, source findings and illustrative calculations are different kinds of evidence. Software tests can check the model's implementation; they cannot establish that its assumptions represent an actual enterprise. External offshore-practitioner validation and reader-learning studies remain incomplete. Any later results must identify their data, code, policy and run versions.
+The title is provisional. Andrew Ng published an *AI Transformation Playbook* in 2018; this is an independent initiative with no affiliation. [Original announcement](https://medium.com/@andrewng/introducing-the-ai-transformation-playbook-58ccad4393e9). The approximately fifty-page ambition remains an editorial target; this is a working draft for review.
 
 ## Executive perspective
 
-A business leader asks an AI system to resolve a purchasing problem. The request sounds simple: find a suitable part, compare offers and avoid unnecessary downtime. Yet a responsible answer depends on several different things being true. The component must be acceptable for the application. The supplier must be eligible. The promised delivery must be possible. The person committing money must have authority. The purchase must fit the contract and operating situation. Someone must remain accountable when the records conflict or no legitimate option exists.
+Here is the question I want to work through: if we give a business better AI, what actually gets better for the business?
 
-A model can explain these considerations fluently and still fail to complete the work. Equally, a conventional workflow can enforce them reliably while contributing little to the interpretation of an ambiguous supplier message. The practical task is to allocate work intelligently among people, deterministic software and AI, then establish whether that allocation improves the outcome at an acceptable cost.
+Let's make that concrete. Atlas is a fictional drilling contractor. One of its rigs needs a replacement part. Procurement has two eligible offers: $39,000 delivered for the slower option and $94,000 for the faster one. The buyer can spend up to $50,000. Which offer should we choose?
 
-This playbook proposes a method for making that decision. Begin with the enterprise and the business outcome. Reconstruct how work is actually performed, including exceptions. Make evidence and decision rights explicit. Choose a bounded intervention. Compare it with a capable baseline. Underwrite the costs of building and maintaining it. Retain the ability to conclude that AI is unnecessary, that the intervention is not ready, or that the original workflow itself should change.
+I would want to understand a few things before answering. Will the faster part get the rig working sooner, or is another repair holding it up anyway? What does the customer pay while the rig is down? Who can approve the extra spending? What evidence says the part is suitable? An AI system could write an excellent comparison and still leave all four questions unresolved.
 
-The broad enterprise view matters because local improvements can move costs and risks elsewhere. A procurement team can lower purchase price while increasing delay. A finance team can centralize approval while becoming the bottleneck. An operations team can expedite a spare from another rig while weakening the donor rig's position. These are organizational choices before they become software requirements. The purpose of the enterprise explorer is to expose those relationships, not to decorate an isolated demonstration with a fictional company logo.
+That is why I want us to understand the enterprise before we build agents for it. Procurement, engineering, operations and finance each hold part of this decision. We need to see how their work connects. Then we can decide where a model helps, where ordinary software is sufficient and where a person still needs to make the call.
 
-The deep workflow view matters because a broad diagram does not establish executable meaning. Who may approve which purchase? Which policy version applies? What evidence is sufficient? What happens after an approval expires? Procurement is the first place where Atlas makes those questions concrete. Other processes are mapped so that readers can see the surrounding enterprise and consider future questions; a mapped process must not be mistaken for a tested simulation.
+My starting position is that we should be able to explain the business decision without mentioning the model. Once that is clear, we can test whether AI improves it. I am not assuming it will. If clearer records and a few rules solve the problem, that is a useful result too.
 
-The central proposition is deliberately bounded:
+### What I want you to take away
 
-> Evaluate enterprise AI as a workflow decision. Specify the evidence, decision rights, execution controls and economic assumptions; compare AI-supported work with capable conventional automation; and change the decision when the evidence changes.
+I want this guide to help you take one proposal in your own business and answer three questions:
 
-This is a practical synthesis, not a claim that organizational architecture is always the binding constraint on AI. Model capability, data quality, incentives, skills, infrastructure, task design and external conditions can all matter. Their importance has to be investigated in context.
+1. **Where is the value?** Name the business outcome, the current cost or constraint, and the person who owns it. Include customer service, resilience or necessary controls where those are the purpose; do not force every benefit into a made-up cash figure.
+2. **How does the work actually happen?** Follow a transaction through the people, records, decisions and exceptions. Establish what may be delegated and who remains responsible.
+3. **What would convince us it works?** Compare the proposed change with a credible alternative, include the effort it creates, and decide in advance what would make us revise or stop it.
+
+The useful output is a decision you can discuss with your operating team, finance partner and technical lead: what to change, why it is worth investigating, who needs to act, and what evidence is still missing. The worked case and templates help you prepare that discussion. Reading them does not validate your business case for you.
 
 ### How to use the publication and lab
 
-An enterprise leader can begin with Chapters 1 and 2, use the Atlas map to identify dependencies, and then work through Chapter 4 with an operating team. A workflow owner can start with the procurement case in Chapter 4 and complete the decision packet in Chapter 7. A builder can examine the workflow contracts and experimental protocol alongside the lab. A skeptical reader should inspect Chapter 6 before accepting any performance claim.
+The main reader I have in mind is a business or workflow owner working with someone who can build the solution. You do not need to be a software engineer. You do need to be willing to follow the work closely and question your assumptions.
 
-The publication is designed to stand alone. It includes the business model, the essential case, the reasoning behind the proposed controls and the practical templates. Atlas Lab adds navigation, state changes and inspectable traces. A useful interaction should help a reader explain a decision or identify an error. Its educational value is a hypothesis to test, not an automatic consequence of interactivity.
+If you have fifteen minutes, read the two-supplier example in §4.4, then change the critical-path assumption in Atlas Lab's business-case area. Explain why the preferred purchase changes. If you have an hour, use Chapter 7 to draft a decision packet for one workflow you know. These are suggested reading routes, not measured completion times.
+
+For the fuller enterprise picture, start with how Atlas makes money in Chapter 2 and trace the connections between its functions. Chapter 3 supplies the detailed questions about information, process, authority, judgment and priorities. Chapter 6 explains what an experiment would need to establish and what we have not yet measured. You do not have to memorize those categories to use the method.
+
+Atlas Lab lets you inspect the company, try a purchase, see why it is blocked, change an assumption and review the record. Procurement is the first executable case; the other mapped workflows show the surrounding business. I want that breadth to help you find dependencies you would miss by studying a single task. Whether the interactive experience helps readers do this better is still something we need to test.
 
 The six companion areas have distinct purposes:
 
@@ -49,13 +57,13 @@ The six companion areas have distinct purposes:
 
 ### 1.1 Choose the right unit of work
 
-An AI task is not necessarily a business workflow. Summarizing a supplier email is a task. Obtaining an authorized, technically acceptable and operationally useful replacement is a workflow. Keeping an enterprise effective over time involves many interacting workflows, responsibilities and adaptation mechanisms. Performance at one level does not automatically establish performance at another.
+Suppose the agent summarizes a supplier email correctly. What happens next? Someone still has to check the part, compare the offer, get approval and place the order. I would want to know how much of that work the proposal actually takes over, and what remains for the team. The answer determines what we should build and what we should measure.
 
 This distinction changes what should be measured. A summary can be accurate while omitting the one qualification that changes a purchase. A tool call can succeed while creating an unauthorized commitment. A purchase can be compliant while failing to improve restoration time. A locally efficient process can make another function's work harder. The measurement boundary should follow the decision being made, rather than stop at the most convenient software event.
 
-Start with an outcome sentence that an accountable business owner would recognize. For Atlas: “Obtain an acceptable procurement resolution for the required component, within applicable authority and evidence constraints, while making the economic trade-off explicit.” This allows purchase, justified escalation and a decision not to purchase. It does not silently define success as the agent taking an action.
+For Atlas, I would describe the job this way: get the team to an appropriate purchase or a clear decision to escalate, using suitable parts, current evidence and the right approval. That gives the buyer and the builder something they can discuss together. We can turn it into precise checks once we agree what the words mean.
 
-Then identify what the system can influence. Procurement may affect sourcing and approval delay. It cannot assume that a vessel is available, that a repair is complete or that a customer will pay a different rate. A useful workflow boundary includes those dependencies as conditions without claiming to control them. This discipline protects the project from confusing an attractive story with a causal effect.
+Then identify what the system can influence. Procurement may affect sourcing and approval delay. It cannot assume that a vessel is available, that a repair is complete or that a customer will pay a different rate. Write those dependencies down. Otherwise we can build something that orders faster and tell ourselves we have improved operations when the rig returns at exactly the same time.
 
 ### 1.2 Separate three interacting design choices
 
@@ -93,7 +101,7 @@ A worthwhile contribution connects a question to a decision. “Does structured 
 
 ### 2.1 Atlas's business model
 
-Atlas Industries is an invented offshore drilling contractor with twelve rigs: eight deepwater drillships and four harsh-environment semisubmersibles. Its approved profile places activity across the US Gulf, Brazil, West Africa, the North Sea and Australia. It has approximately 3,200 employees and contractors, eight fictional major customers and a fictional contract backlog of about $3.4 billion. These values are a consistent teaching scaffold, not estimated facts about the industry.
+Let's first understand what Atlas does. It is an invented offshore drilling contractor with twelve rigs: eight deepwater drillships and four harsh-environment semisubmersibles. Its approved profile places activity across the US Gulf, Brazil, West Africa, the North Sea and Australia. It has approximately 3,200 employees and contractors, eight fictional major customers and a fictional contract backlog of about $3.4 billion. These values are a consistent teaching scaffold, not estimated facts about the industry.
 
 Atlas rents rigs with crews to customers. It does not own the oil being produced. Its economic position depends on contractual work, the availability and performance of its assets, operating costs and financing commitments. This creates a useful distinction between demand for the rig, physical readiness, service performance and the payment state under a contract. An AI intervention might affect one of these without changing the others.
 
@@ -121,7 +129,7 @@ The approved annual profile contains the following fictional figures, in million
 | Tax | 15 | Simplified tax expense |
 | Net income | 45 | Residual after the modeled expenses |
 
-A process opportunity is not valuable merely because it sits near a large expense line. Saving time on a maintenance report does not necessarily reduce maintenance expenditure. A better purchase decision might increase procurement cost to avoid a larger operational consequence. A cheaper model might increase review work. The financial model should prompt questions about causal mechanisms and trade-offs, not serve as a multiplier for speculative savings.
+My first reaction to a large expense line is to ask what decisions sit behind it. The $110 million spent on spares tells us where to look; it does not tell us what we can save. We might improve the business by paying more for a part that gets a rig back sooner. We might save time preparing a maintenance report without changing maintenance expenditure at all. I would want to follow the decision before putting a percentage saving against the budget.
 
 One percentage point of annual utilization corresponds to about $18.046 million of gross revenue under the simplified fixed assumptions. That is an arithmetic sensitivity, not a forecast of an achievable gain. It is also distinct from a one-percent relative increase. The calculation does not establish that procurement can create new contracted demand or convert available hours into billable service.
 
@@ -164,6 +172,10 @@ Procurement is a good first teaching case because it connects multiple functions
 
 ## 3. Designing the organizational conditions for legitimate work
 
+Before giving the agent a job, I would want the operating team to answer five ordinary questions. Which information can it rely on? What has to happen before the job is complete? What is it allowed to decide? When does it need help? What are we trying to achieve when the choices conflict?
+
+Those questions are the reason for the five sections below. The labels are a way to keep track of the answers. If a team can recite all five but cannot tell us who approves the $94,000 order, we still have work to do.
+
 ### 3.1 Knowledge: establish what can be relied upon
 
 A useful evidence record identifies the claim, source, effective time, scope, owner and reason to trust it. “Supplier approved” is incomplete without knowing approval for what, under which policy and at what time. “Part available” is incomplete without location, reservation, condition and delivery constraints. A document can be authentic but obsolete; a current message can be authoritative for one fact and insufficient for another.
@@ -182,17 +194,17 @@ The exception path is where many apparent automation gains disappear. A demonstr
 
 ### 3.3 Authority: distinguish access, decision rights and responsibility
 
-Technical access means an actor can invoke a system. Authority means the actor is permitted to make a particular commitment under particular conditions. Accountability means an identifiable person or role remains responsible for the decision and its consequences. These concepts can align, but they are not interchangeable.
+The purchasing tool may let the agent submit a $94,000 order. That does not mean the buyer is allowed to spend $94,000. And getting someone to approve the order does not settle who is responsible if it was the wrong purchase. I would separate those three questions: what the system can do, what the actor is permitted to do, and who owns the consequence.
 
 An approval should bind to a specific scope: the relevant supplier, component, amount, policy version and validity period. A generic statement that finance approved “the purchase” can become dangerous when the quote changes. The system should recheck the approval at commitment time. A model must not create authority by claiming to be a different role or by placing an approver's name in a text field.
 
 The simulation can make trusted actor selection explicit so readers can explore the responsibilities of different roles. That is educational role play, not authentication for a production system. A future deployment would require appropriate identity and authorization controls outside the model. The lesson is that actor identity is an input from a trusted boundary, not a conclusion inferred from untrusted content.
 
-Human review also needs a specification. What evidence does the reviewer receive? What can they reject or change? How much time is available? Who covers absence? A button labeled “approve” does not establish meaningful oversight. Formal permission and effective influence can diverge when the reviewer is overloaded or lacks the information needed to challenge a recommendation.
+I would also ask what we mean when we say a human will review it. What evidence does the reviewer receive? What can they reject or change? How much time is available? Who covers absence? A button labeled “approve” does not establish meaningful oversight. Formal permission and effective influence can diverge when the reviewer is overloaded or lacks the information needed to challenge a recommendation.
 
 ### 3.4 Judgment: identify the decision that rules do not settle
 
-Some decisions are calculations. Some require interpretation. Some allow bounded choice among legitimate alternatives. Others remain discretionary because the evidence, objectives or consequences cannot be adequately specified. The design should identify these differences before selecting a model or promising autonomy.
+Take the purchase apart. Checking $94,000 against a $50,000 limit is arithmetic. Understanding a supplier's ambiguous delivery promise may need interpretation. Comparing two eligible offers requires a view of cost and timing. Accepting an uncertain substitute requires a qualified decision. Calling the whole thing a procurement agent hides these differences.
 
 | Work type | Appropriate starting point | Atlas example |
 | --- | --- | --- |
@@ -200,6 +212,8 @@ Some decisions are calculations. Some require interpretation. Some allow bounded
 | Interpretation | AI assistance with evidence checks where appropriate | Extract a delivery commitment from supplier correspondence |
 | Bounded judgment | Compare legitimate alternatives under explicit criteria | Evaluate cost and restoration timing among technically eligible offers |
 | Discretionary judgment | Accountable qualified human decision | Resolve a novel technical exception or contested operational priority |
+
+Josh's discovery article also uses this four-way distinction (§6); the Atlas examples above apply it to the procurement decision. [Practitioner reference](https://x.com/joshcons0/status/2128652575113134575).
 
 A decision can contain all four types. The solution may therefore use a model for a narrow interpretive step, ordinary software for validation and a human for a reserved exception. This can be more reliable and more economical than asking one agent to impersonate the whole organization.
 
@@ -225,11 +239,15 @@ NIST's AI Risk Management Framework provides established governance outcomes aro
 
 ### 4.1 Begin with a transaction, then widen the lens
 
-A workshop that starts with “where could we use AI?” often produces a list of technologies and frustrations. Start instead with a representative business event. Reconstruct what happened, which evidence was available at each point, who made each decision and what the outcome was. Include ordinary cases, difficult cases and cases that should never be automated. In a real organization, use only records the team is authorized to inspect and protect the people represented in them.
+I would begin with a purchase that actually happened. Put the work order, quotes, approval and outcome beside each other. Ask the people involved to walk through what changed their minds, where they waited and what they had to check outside the formal system. Include a straightforward purchase and an awkward one. A polished account of the normal process will leave too much out.
 
-Atlas supplies synthetic transactions so the method can be explored without importing private enterprise data. A failure creates a work order. Engineering establishes a fictional component requirement and technical disposition. Procurement compares eligible options. An authorized actor approves expenditure where necessary. The order creates a commitment. Arrival and restoration are modeled separately. The important object is the connected chain, not the volume of generated emails.
+Josh's [discovery article](https://x.com/joshcons0/status/2128652575113134575) is a useful practitioner reference here. It separates the executive's economic objectives from the operator's account of the work, uses transaction reconstruction, questions inherited work frequency, and considers shared foundations and valuable work that is not currently performed. Its Northfield company is explicitly hypothetical. These are discovery proposals, not reported implementation results. Sections 3–6 and 10–13 are particularly relevant to this discussion.
 
-For each step, ask what information changes the decision. A long document may contain little relevant evidence. A short approval may carry decisive authority. An exception note may explain why the normal path is inappropriate. Preserve the relationship between the record and the state it describes. Generating realistic-looking text without consistent facts adds apparent richness while weakening the model.
+Here is how I would apply that orientation to Atlas. Start with the approved component need. Follow it through supplier evidence, the purchasing choice, spending approval and the order. Then keep going: did the part arrive when expected, and did arrival change when the rig could return to service? In Atlas these are connected synthetic records. In your business, inspect only records you are authorized to use, with appropriate protection for the people involved.
+
+I would ask different questions of the people around that transaction. The operating leader should explain the outcome that matters. The buyer should show us how the choice was made. Engineering should identify evidence that purchasing cannot waive. Finance should explain the spending boundary and the claimed benefit. The technical lead should show whether the necessary records can actually be linked. If their accounts disagree, record the disagreement before designing around it.
+
+For each step, write down the evidence, the decision, the person responsible and the next event. Keep working time separate from elapsed waiting time. Mark each statement as observed, calculated or still assumed. Discovery gives us a specification to challenge; a separate evaluation set will be needed to test a system built from it.
 
 ### 4.2 Build a reconstruction table
 
@@ -249,13 +267,17 @@ The table should expose where a role is missing, where evidence is unavailable a
 
 ### 4.3 Separate requirements from inherited habits
 
-A weekly review meeting can exist for several reasons: coordinating people, satisfying a control, batching incomplete information or compensating for limited analytical capacity. Faster analysis may remove one reason while leaving the others. Do not eliminate the meeting simply because an agent can produce a continuous recommendation. Establish the function it serves and the consequence of changing it.
+Suppose Atlas checks a spare-parts list once a week. I would want to understand why. Is that how often the information changes? Is there a required review? Or does gathering the records take so long that the team cannot do it more often? These lead to different proposals. In the last case, the useful change might be checking for a shortage earlier. Producing the same weekly spreadsheet faster may leave most of that opportunity untouched.
 
-The same applies to approval thresholds and handoffs. A threshold can protect cash, allocate accountability or reflect a historical system limitation. A handoff can add delay while ensuring independent technical acceptance. The redesign task is to distinguish necessary controls from accidental friction. The team must be able to explain what replaces a removed step and how its function will be checked.
+That is a proposed discovery exercise, not an additional implemented Atlas workflow. Before changing the frequency, establish what action an earlier finding would permit and whether anyone is available to take it. More frequent recommendations can simply create a larger queue.
+
+I would apply the same scrutiny to a handoff or approval. What purpose does it serve? If we remove it, who picks up that responsibility? Engineering acceptance can look like delay from the buyer's desk while providing a control the business still needs. We should be able to explain how a proposed change preserves that function.
 
 Use two versions of the proposed workflow. The first is the strongest conventional improvement: clean records, clear rules, connected systems and appropriate routing. The second adds the AI intervention. This prevents the AI proposal from receiving credit for every repair the organization should have made anyway. Record the development and maintenance effort for both versions; conventional automation is not free, but neither is agent preparation.
 
 ### 4.4 The first deep example: two suppliers and a critical path
+
+**Try the decision before reading the calculation.** Both suppliers below are eligible in this fictional case. Would you spend the extra $55,000? Write down the one missing fact most likely to change your answer, and who must approve the purchase. Return to your answer after the second case.
 
 The initial Atlas fixtures include `tradeoff-01` and `tradeoff-02`, both involving the fictional rig Atlas Meridian and component `PART-PUMP-17`. The following amounts and times are synthetic design assumptions from the case, not market quotes or observed operational data.
 
@@ -274,7 +296,9 @@ In `tradeoff-01`, other work takes four hours. If the cheap route is committed a
 
 The illustrative contract pays the full $412,000 dayrate during normal service and 50% during the modeled repair state. The rate difference is therefore $206,000 per day. The 54-hour restoration difference corresponds to $463,500 in modeled gross revenue difference. The expedited route costs $55,000 more in acquisition and freight, leaving a conditional $408,500 difference before any additional omitted costs. The calculation is transparent enough to challenge: change the payment state, transport assumptions or critical path and the conclusion may change.
 
-In `tradeoff-02`, separate work prevents restoration before hour 106 under either route. The expedited purchase no longer changes restoration time and still costs $55,000 more. The lesson is not that fast or cheap is always correct. It is that the operational counterfactual determines whether speed has value. An interface that celebrates faster purchasing without checking that dependency would teach the wrong lesson.
+In `tradeoff-02`, separate work prevents restoration before hour 106 under either route. The expedited purchase no longer changes restoration time and still costs $55,000 more. This is the part I would want the team to remember. We can make exactly the same faster purchase and get a very different business result. The question is what changes after the order. If another repair still determines the restart, paying for speed has not bought us earlier service.
+
+Now return to your first answer. Did you ask about the other repair? Did you separate an attractive purchase from permission to make it? Those are two different reasons the recommendation might need to change.
 
 ### 4.5 Design exceptions as first-class cases
 
@@ -298,11 +322,27 @@ The enterprise experience should make it possible to examine other processes wit
 
 These examples are transfer exercises, not validated extensions. Ask readers to complete a new decision contract and identify which Atlas assumptions fail to transfer. A useful framework makes those differences visible. It should not encourage copying procurement thresholds into another domain because the interface offers a convenient template.
 
+### 4.8 What I would do in the first working session
+
+Choose one consequential workflow and bring the owner, someone who performs it, and someone who understands its systems. Include finance or a qualified specialist where the decision needs them. Use a small selection of authorized records: an ordinary completion, an exception and a case that was rejected or reversed, where available. This is a starting exercise, not a representative evaluation sample.
+
+| Conversation | What to put on the table | What you should leave with |
+| --- | --- | --- |
+| What matters here? | The outcome, volume and current cost or delay, with their sources | One outcome sentence and an owner |
+| Show me what happened | The original request, records, messages, decisions and result | A transaction trail with facts and gaps separated |
+| Where does the work wait or fail? | Waiting time, rework and exceptions; who handles them | The constraint we think a change could affect |
+| What should change? | A process repair, an ordinary software option and an AI option | A reason to investigate one option first |
+| What could defeat that proposal? | Missing evidence, required authority, review effort and economics | The next evidence to gather and a reason to stop |
+
+For Atlas, I would leave that session with a specific uncertainty: does earlier procurement change restoration time in the cases we care about? The next task is to examine those dependencies, not to multiply all annual procurement spend by an assumed saving rate.
+
+For your own workflow, write a short note: “We think changing ___ could improve ___ because ___. We still need to establish ___. ___ owns the next check.” If you cannot fill it in, you have found a discovery gap. That is useful progress.
+
 ## 5. Underwriting the economics
 
 ### 5.1 Choose the counterfactual before calculating the benefit
 
-A business case compares alternatives. The baseline should be what the organization would realistically do without the proposed intervention, including planned improvements. Comparing an agent with an intentionally dysfunctional process overstates its contribution. Comparing it with a perfect cost-free human or an omniscient rules engine can be equally misleading. State the baseline's information, tools, capabilities and costs.
+Before I accept a saving, I want to understand what we are comparing it with. What would the team do if we did not build this? Include improvements that are already planned. Comparing an agent with an intentionally dysfunctional process overstates its contribution. Comparing it with a perfect cost-free human or an omniscient rules engine can be equally misleading. State the baseline's information, tools, capabilities and costs.
 
 Define the causal path from intervention to benefit. In procurement, better interpretation may improve the selected option. Better authority representation may reduce avoidable approval errors. Faster preparation may reduce commitment time. Only if commitment affects arrival and arrival affects restoration does that timing change support an operational benefit. Each link is an assumption or a measurement opportunity.
 
@@ -322,7 +362,7 @@ Separate cost measurement from price assumptions. Token counts and calls can be 
 
 ### 5.3 Capacity is not cash
 
-A team spending fewer minutes on routine preparation may gain capacity. Cash expenditure changes only if that capacity is translated into a financial outcome, such as avoided overtime, reduced external spending, a changed staffing plan or additional valuable work. The mechanism and accountable owner belong in the business case. Do not count released hours as cash savings merely because a salary rate is available.
+If we save the team five hours a week, what happens to those hours? Perhaps they clear a backlog, avoid overtime or do work they currently skip. Perhaps expenditure stays the same and service improves. Each can be worthwhile, but I would describe the benefit differently. Putting a salary rate against the hours does not, by itself, tell us that the business spends less. Name the person who can turn the released capacity into the outcome we are claiming.
 
 New work can also have value. A team may be able to compare options it previously lacked time to analyze. That benefit is plausible but needs an outcome measure. More analyses, more recommendations or more agent actions are activity measures. They become business value only when they improve a relevant decision, reduce a consequence or enable a justified opportunity.
 
@@ -344,19 +384,29 @@ Show at least one adverse case. If the expedited option wins under every display
 
 The final recommendation may be conditional: proceed only for episodes with a verified timing consequence; use conventional rules for routine cases; request a qualified review for substitutions; stop when evidence is insufficient. That is often more actionable than a single enterprise-wide return estimate. It assigns the intervention to the conditions where its value can be explained.
 
+### 5.6 Look across projects without counting the same value twice
+
+Josh's article makes a related portfolio argument in §§10–13. The following Atlas examples are proposed applications, not results from either company. [Practitioner reference](https://x.com/joshcons0/status/2128652575113134575).
+
+The enterprise map should help us make the next investment decision too. Suppose procurement needs a reliable component record and accounts payable needs to match a purchase to its receipt. Both may depend on identifying the same item correctly. I would want one owner for that shared record, a clear initial use and an estimate of what it takes to keep it current. That does not justify building every possible foundation before we learn anything from the first workflow.
+
+Write the dependencies beside the proposed projects. Charge the shared preparation cost once in the portfolio total, and show the allocation used to judge each project. If two projects both claim to avoid the same delayed repair, count that benefit once. If reuse has not been demonstrated, keep it as a possible later benefit rather than using it to rescue today's weak business case.
+
+I would also ask what useful decision Atlas is not making today. Could the team identify recurring expediting patterns across rigs early enough to change stocking decisions? That is a candidate investigation, not an implemented capability or a claimed return. We would need the history, a responsible owner, a decision that can change and a way to measure the consequence. Producing another report is only useful if someone can do something worthwhile with it.
+
 ## 6. Experimenting with Atlas Industries
 
 ### 6.1 Separate the educational model from the research claim
 
 The application can be useful as a teaching environment even before it produces original empirical evidence. A reader can inspect a policy, attempt a prohibited action and see the guard reject it. That demonstrates implemented behavior under a fictional specification. It does not show that a model understood the authority rule or that the representation improves real enterprise performance.
 
-A research claim requires a defined contrast. The initial question is whether explicit representation of authority and prerequisites changes legitimate resolution for a fixed model and workflow, compared with competent documentation containing the same relevant information. The claim is limited to the specified cases, model, tools, policies and budget. Broader transfer remains a later question.
+Here is the broader question I would like us to test: if we make authority and prerequisites more explicit, does the same model make better procurement decisions than it does with competent documentation containing the same facts? The current code compares serialization formats; it does not yet implement that full study. The treatment still needs independent review before we run it. The claim is limited to the specified cases, model, tools, policies and budget. Broader transfer remains a later question.
 
 Related work already examines enterprise tasks, organizational interaction and policy-following agents. WorkArena++ is especially relevant because it changes how the same workflows are presented through explicit instructions or ticket-and-knowledge-base retrieval. TheAgentCompany supplies a simulated workplace, while τ-bench examines policy-following tool execution and reliability. Atlas should explain its precise intervention and teaching contribution against those precedents. [WorkArena++](https://arxiv.org/html/2407.05291v2), [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany), [τ-bench](https://arxiv.org/abs/2406.12045).
 
 ### 6.2 Define the conditions without a predetermined hierarchy
 
-The original planning language described fragmented, digitally connected and machine-operable configurations. These are now treated as neutral experimental conditions, not a validated ladder of organizational maturity. A richer configuration is allowed to be irrelevant, costly or harmful.
+The table below records the proposed research conditions. The local application currently offers reordered records, ordered documentation and structured serialization with equal facts and common controls. That is a narrower comparison. We should settle the exact difference we intend to test before treating it as evidence about organizational design. A more elaborate representation is allowed to make performance worse.
 
 | Condition | Intended representation | Role in the pilot |
 | --- | --- | --- |
@@ -414,7 +464,7 @@ A successful bounded comparison would still not establish that organizational ar
 
 ### 7.1 Assemble a decision packet
 
-The practical output of the method is a decision packet that a business owner, technical lead and reviewer can challenge together. Keep it short enough to use in a real decision, with supporting evidence linked rather than copied repeatedly. Its purpose is to state what is proposed, why it might help, what could go wrong and which evidence would change the choice.
+What I would like you to leave with is a short decision packet for a workflow you know. You should be able to sit down with the operating owner and technical lead and explain what you propose, what stays with people, why the economics might work and what evidence is missing. Put the detailed records behind that note. The discussion should be about a decision we can make, rather than how complete the document looks.
 
 | Field | Completed Atlas example | Blank prompt for another workflow |
 | --- | --- | --- |
@@ -480,10 +530,22 @@ The December 18 target should organize work, not determine results. A verified d
 
 The long-term research agenda can grow from the case. Additional workflows can test transfer, additional models can examine interactions, and real organizational partnerships can investigate maintenance and adoption. Each extension should answer a question that the existing instrument cannot settle. The ambition is an enterprise experience that people can learn from, challenge and improve, supported by evidence whose boundaries remain visible.
 
+### 7.6 Close the guide and try this on another workflow
+
+The three questions I would take into the next discussion are **where is the value, how does the work actually happen, and what would convince us it works?** You can use them without remembering the five labels in Chapter 3.
+
+Try them on a fictional accounts-payable proposal. A team says AI will halve the time spent checking invoices. The proposal does not say which invoices are disputed, who can approve a payment, how released time will be used, or how errors will be caught. What would you need before deciding to proceed?
+
+Write down the outcome and owner, one transaction you would trace, the decisions you would keep under explicit authority, and a comparison that could show the AI adds no value. Explain what turns saved checking time into a benefit. Then identify the first missing fact you would investigate. The point is to make a better next decision, even if that decision is to improve the records or use ordinary software.
+
+**Check your reasoning afterward.** Faster checking alone does not establish fewer late payments, lower expenditure or better supplier service. A complete transaction trail includes purchase evidence, receipt, the invoice, discrepancies, approval and the payment outcome. Payment authority remains a separate control. A credible comparison includes a competent conventional process and counts review, errors and maintenance. If the proposal still cannot identify the outcome it changes, it is not ready for an investment decision.
+
+This is a transfer exercise, not another implemented simulation. We have not yet measured whether readers can complete it better after reading the guide. §7.4 describes how we intend to check that.
+
 ## Research notes and provenance
 
 This draft draws on the approved fictional company profile, the December 4 project handoff, eight role-specific AI research reviews completed on December 6 and the owner's subsequent choice to retain the broader vision with review rigor. The reviewers were separate AI investigations, not external human expert validation. Their dissent and source-access limitations remain in `research/reviews/`.
 
-The primary-source links throughout the text establish the cited intellectual antecedents, study findings or published product framing. They do not validate the fictional company or its proposed causal claims. Some foundational works were checked through publisher abstracts in the review; vendor claims were not independently audited. Recent arXiv papers are preprints whose reported results were not reproduced here. The unavailable Northfield social-post inspiration is not used as factual evidence.
+The primary-source links throughout the text establish the cited intellectual antecedents, study findings or published product framing. They do not validate the fictional company or its proposed causal claims. Some foundational works were checked through publisher abstracts in the review; vendor claims were not independently audited. Recent arXiv papers are preprints whose reported results were not reproduced here. Josh's original X discovery article was read directly in the browser on December 6 after the earlier research fetches failed. It now receives explicit attribution in §4.1. Its fictional case and recommendations are practitioner framing, not empirical evidence; the earlier reviews retain their original access limitations as dated records.
 
 [The claim ledger](claims.md) records evidence classes and publication restrictions. [The draft procurement protocol](../research/protocol/procurement-pilot.md) records the proposed evaluation design and unresolved prerequisites. [The approved company profile](../company/atlas-profile.md) remains historical baseline v0.1; the workflow specification and fixtures carry explicit synthetic extensions. This publication includes no private hidden reasoning, employer information or unrelated personal financial data.

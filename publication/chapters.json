@@ -2,7 +2,7 @@
   {
     "id": "executive",
     "title": "Executive perspective",
-    "summary": "A business decision before a technology choice. How to navigate the enterprise and the evidence.",
+    "summary": "Three questions to take into an AI investment discussion: value, actual work and evidence.",
     "anchor": "executive-perspective",
     "appRoute": "playbook",
     "status": "working-draft"
@@ -18,7 +18,7 @@
   {
     "id": "enterprise",
     "title": "Understand the enterprise",
-    "summary": "Explore Atlas’s business model, functions, process dependencies, incentives and levels of modeling depth.",
+    "summary": "Understand how Atlas makes money and trace the dependencies behind a purchase.",
     "anchor": "2-understanding-the-enterprise-before-choosing-the-intervention",
     "appRoute": "enterprise",
     "status": "working-draft"
@@ -26,7 +26,7 @@
   {
     "id": "organizational-design",
     "title": "Design legitimate work",
-    "summary": "Make knowledge, process, authority, judgment and intent concrete without assuming a validated maturity ladder.",
+    "summary": "Work out what the system needs to know, may decide and must refer to someone else.",
     "anchor": "3-designing-the-organizational-conditions-for-legitimate-work",
     "appRoute": "harness",
     "status": "working-draft"
@@ -34,7 +34,7 @@
   {
     "id": "workflows",
     "title": "Discover and redesign workflows",
-    "summary": "Reconstruct transactions, compare alternatives and work through the first deep procurement case.",
+    "summary": "Trace a transaction, question the existing process and make the two-supplier decision.",
     "anchor": "4-discovering-and-redesigning-work",
     "appRoute": "workflows",
     "status": "working-draft"
@@ -42,7 +42,7 @@
   {
     "id": "economics",
     "title": "Underwrite the economics",
-    "summary": "Separate measured costs from conditional benefits, test the critical path and expose assumptions that reverse the decision.",
+    "summary": "Test what changes after the purchase, what the change costs and which assumptions reverse the answer.",
     "anchor": "5-underwriting-the-economics",
     "appRoute": "economics",
     "status": "working-draft"
@@ -58,7 +58,7 @@
   {
     "id": "field-guide",
     "title": "The transformation field guide",
-    "summary": "Complete a decision packet, use six templates and plan a ninety-day discovery-to-decision sequence.",
+    "summary": "Prepare a decision packet for your team, then try the questions on a different workflow.",
     "anchor": "7-the-transformation-field-guide",
     "appRoute": "playbook",
     "status": "working-draft"

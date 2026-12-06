@@ -2,6 +2,8 @@
 
 December 6, 2026. Local branch: `codex/atlas-enterprise-build`, based on review commit `b9e655418b840e9cd3c071da195e7d108e5da036`. This records an integrated working edition, not a released product or an empirical AI result. The delivery bundle manifest identifies the final local commit and artifact hashes.
 
+**Historical build checkpoint:** the counts below describe the initial working edition at `9c4c042`, including its 36-page manuscript. The subsequent editorial revision and its current checks are recorded in [EDITORIAL_VERIFICATION.md](EDITORIAL_VERIFICATION.md).
+
 ## Checks completed
 
 | Check | Observed result | Boundary |

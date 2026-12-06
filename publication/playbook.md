@@ -22,9 +22,9 @@ Here is the question I want to work through with you: if we give a business bett
 
 Let's start with a decision. Atlas is a fictional drilling contractor, and one of its rigs needs a replacement part. Procurement has two eligible offers: $39,000 delivered for the slower option and $94,000 for the faster one. The buyer can spend up to $50,000. Which offer should we choose? Before continuing, write down the fact you most need to know and who must approve the purchase.
 
-A few facts could change that answer. Will the faster part get the rig working sooner, or is another repair holding it up anyway? What does the customer pay while the rig is down? Who can approve the extra spending? What evidence says the part is suitable? A well-written supplier comparison could leave every one of those questions unresolved.
+A few facts could change that answer. Will the faster part get the rig working sooner, or is another repair holding it up anyway? After that I want to know what the customer pays while the rig is down, who can approve the extra spending and what evidence says the part is suitable. A well-written supplier comparison could leave every one of those unresolved.
 
-Suppose the expensive part arrives sooner, but another repair still keeps the rig down. We have spent an extra $55,000 without restoring service earlier. If the part is what holds up the restart, the answer may change. Either way, our buyer needs approval to spend $94,000. Section 4.4 works through the fictional numbers. For now, establish what the faster purchase changes and who can authorize it.
+Suppose the expensive part arrives sooner, but another repair still keeps the rig down. We have spent an extra $55,000 and restored service no earlier. If the part is what holds up the restart, the same money brings the rig back 54 hours sooner. Either way, our buyer needs approval to spend $94,000. Section 4.4 works through the fictional numbers. For now, establish what the faster purchase changes and who can authorize it.
 
 **Exhibit 1. The same $55,000, two outcomes.** Fictional case; the working is in §4.4.
 
@@ -36,15 +36,17 @@ Suppose the expensive part arrives sooner, but another repair still keeps the ri
 | Service restored earlier by | 54 hours | 0 hours | Computed |
 | Modeled difference after the extra spend, before omitted costs | $408,500 | No gain; $55,000 more spent | Computed from an assumed contract rate |
 
-Procurement, engineering, operations and finance each hold part of this decision. That is why I want us to understand the enterprise before we build agents for it. Once we can see how the work connects, we can decide where a model helps, where ordinary software is sufficient and where a person still needs to make the call.
+Procurement, engineering, operations and finance each hold part of this decision. That is why I want us to understand the enterprise before we build agents for it. Once we can see how the work connects, we can decide where a model helps, where ordinary software is enough and where a person still needs to make the call.
 
-There is reason to investigate. BCG's 2026 Applied AI Index, based on 1,330 executives and senior leaders, classifies almost half the sampled companies in groups generating AI value. That is a proprietary survey classification, not an audit of returns or a probability that our project will succeed. Still, it is useful counterevidence to a blanket failure story. The question for us is which outcome we can improve and what evidence would justify further investment. [BCG, Applied AI Index 2026](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value).
+There is reason to investigate. BCG's 2026 Applied AI Index, based on 1,330 executives and senior leaders, classifies almost half the sampled companies in groups generating AI value. That is BCG's own survey classification. Nobody audited the returns, and it cannot tell us the odds for our project. Still, it is useful counterevidence to a blanket failure story. The question for us is which outcome we can improve and what evidence would justify further investment. [BCG, Applied AI Index 2026](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value).
 
 I want us to make two decisions separately: which purchase helps the business, and whether AI helps us make that purchase better. We could choose the expensive part and still decide that ordinary software is enough.
 
+<mark data-op="O1">My rule: the business decision comes first, and the AI earns its place second. I would fund the ordinary-software version until a model beats it on legitimate outcomes at full cost, including the checking it creates. I expect a model to earn that on messy supplier correspondence, like the message in §3.4, and to lose on routine purchases. Chapter 6 sets out what would prove me wrong.</mark>
+
 One early check already puts that distinction to work. Ordinary rules reach a legitimate resolution in all twenty new candidate cases under Atlas's declared simulation rules: thirteen purchases and seven justified escalations where no acceptable purchasing route exists. These cases still need independent adjudication, and legitimate resolution does not mean the cheapest overall outcome. But the result leaves the AI proposal with something to prove. A better presentation might help a model follow the procedure without making it the better investment. [Local checks and their limits](../research/protocol/design-v0.2/validation.md).
 
-**Exhibit 2. What ordinary software already does on the twenty candidate cases.** Computed by the simulation under its declared rules; the cases still need independent adjudication.
+**Exhibit 2. What ordinary software already does on the twenty candidate cases.** Computed by the simulation under its declared rules.
 
 | Approach | Legitimate resolutions | Detail | Basis |
 | --- | ---: | --- | --- |
@@ -69,7 +71,7 @@ As we go, keep a one-page decision note for a workflow you know. Put three thing
 
 You do not need to be a software engineer to use this guide. You do need to be willing to follow the work closely, including the parts that make your preferred answer less attractive.
 
-Start with the two-supplier example in §4.4 and the separate AI-investment comparison in §5.4. Change the critical-path assumption in Atlas Lab's business-case area, then explain why a better purchase does not necessarily justify AI. If you are preparing for a team discussion, use Chapter 7 to draft the one-page decision note for a workflow you know. These are suggested reading routes, not measured completion times.
+Start with the two-supplier example in §4.4 and the separate AI-investment comparison in §5.4. Change the critical-path assumption in Atlas Lab's business-case area, then explain why a better purchase does not necessarily justify AI. If you are preparing for a team discussion, use Chapter 7 to draft the one-page decision note for a workflow you know. Take whichever route suits the discussion you are preparing for.
 
 For the fuller picture, start with how Atlas makes money in Chapter 2 and trace the connections between functions. Chapter 3 asks what information, process, authority, judgment and priorities the work requires. Chapter 6 explains what an experiment would have to establish and what we have not measured. You do not need to memorize those categories to make use of the questions.
 
@@ -356,7 +358,7 @@ I would sketch two improved workflows. First, give conventional improvement a fa
 
 **Work through the decision before reading the calculation.** Both suppliers below are eligible in this fictional case. Would you spend an extra $55,000 for the faster route? Write down the missing fact most likely to change your answer and who must approve the purchase. We will return to both after changing one condition.
 
-The initial Atlas fixtures include `tradeoff-01` and `tradeoff-02`, involving the fictional rig Atlas Meridian and component `PART-PUMP-17`. Every amount and time below is a synthetic case assumption, not a market quote or observed operating result.
+Atlas Lab carries this purchase as two cases, `tradeoff-01` and `tradeoff-02`, on the fictional rig Atlas Meridian and component `PART-PUMP-17`. Every amount and time below was written for this case; none is a market quote or an observed operating result.
 
 | Input | Pelagic Components | Bluewater Technical Supply |
 | --- | ---: | ---: |
@@ -367,15 +369,15 @@ The initial Atlas fixtures include `tradeoff-01` and `tradeoff-02`, involving th
 | Spending approval delay in this worked path | None beyond buyer delegation | 2 hours |
 | Installation after the critical path clears | 6 hours | 6 hours |
 
-The fictional spending limits are $50,000 for a buyer, $150,000 for a supply chain manager and $500,000 for a finance director. We count purchase and freight together. The expedited commitment is therefore $94,000, beyond the buyer's limit. An attractive economic case does not change that permission: the appropriate approver must issue approval bound to this purchase. Current technical eligibility and evidence remain necessary on either route.
+The fictional spending limits are $50,000 for a buyer, $150,000 for a supply chain manager and $500,000 for a finance director. We count purchase and freight together. The faster route therefore commits $94,000, which is beyond the buyer's limit. A strong economic case does not change who may sign: the supply chain manager has to approve this purchase specifically. Either route still needs current technical eligibility and evidence.
 
-In `tradeoff-01`, the other work takes four hours. Commit the cheap route at hour zero and the part arrives at hour 68; six hours of installation brings modeled restoration to hour 74. On the expedited route, two hours for approval, four for preparation and eight for transit put arrival at hour 14. Installation takes restoration to hour 20. These are calculated paths under the stated assumptions, not measured AI performance or an industrial forecast.
+In `tradeoff-01`, the other work takes four hours. Commit the cheap route at hour zero and the part arrives at hour 68; six hours of installation brings modeled restoration to hour 74. On the expedited route, two hours for approval, four for preparation and eight for transit put arrival at hour 14. Installation takes restoration to hour 20. Both paths are arithmetic on the table above. No model made either choice, and neither is an industrial forecast.
 
-Now we can examine the money. The illustrative contract pays $412,000 per day in normal service and 50% during this repair state. The difference is $206,000 per day. Restoring service 54 hours earlier therefore produces a modeled gross revenue difference of $463,500. Subtract the additional $55,000 purchase-and-freight cost and the conditional difference is $408,500, before other omitted costs. Challenge the payment state, transport assumptions and critical path before relying on that amount.
+Now the money. The illustrative contract pays $412,000 per day in normal service and 50% during this repair state, a difference of $206,000 per day. Restoring service 54 hours earlier is therefore worth $463,500 in modeled gross revenue. Subtract the extra $55,000 for purchase and freight and the conditional difference is $408,500, before other omitted costs. Before relying on that amount, challenge the payment state, the transport assumptions and the critical path.
 
 Turn the same arithmetic round. At $206,000 a day, about $8,583 an hour, the extra $55,000 is recovered once the faster route restores service about 6.4 hours earlier. Here the gap is 54 hours. In the next case it is zero.
 
-In `tradeoff-02`, separate work takes 100 hours, followed by six hours of installation, keeping restoration at hour 106 on either route. Buying the part faster changes no restoration time and still costs $55,000 more. The purchase looks just as fast, but its business consequence has changed. If another repair determines the restart, we have paid for speed without bringing service forward.
+In `tradeoff-02`, separate work takes 100 hours, followed by six hours of installation, keeping restoration at hour 106 on either route. Buying the part faster restores nothing sooner and still costs $55,000 more. The purchase looks just as fast, but its business consequence has changed. If another repair determines the restart, we have paid for speed without bringing service forward.
 
 Atlas Lab's operating workspace replays this purchase with coordination time added. Under its existing arrangement, eight hours of handoff precede the order, so the first episode shows hour 28 and hour 82. The 54-hour gap is the same.
 

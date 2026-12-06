@@ -31,9 +31,11 @@ The first implementation is a bounded sequence of events, not a calibrated whole
 | Step | Acceptance evidence | State |
 | --- | --- | --- |
 | Third paper review from five angles | Five reports and a synthesis with cross-checked counts; ranked changes; subtitle candidates | Done; `research/paper-review-3/` |
-| Owner decisions on the paper | Subtitle chosen; change list accepted or amended; first-person positions confirmed; a sample of the owner's own prose supplied | Waiting for the owner |
-| Revised reader edition | Written beside the current manuscript, not over it; every figure traced to the engine or the existing text; claims ledger unchanged or updated with reasons | Not started |
-| Design direction | Three directions drawn with the product's own figures at desktop and phone size | Done; owner chooses |
+| Owner decisions on the paper | Subtitle chosen; change list accepted or amended; first-person positions confirmed; a sample of the owner's own prose supplied | Done December 6: subtitle chosen; restructure declined; additions on top of the working edition approved (D-2026-12-06-20) |
+| Additions 1–6 on the working edition | Subtitle, two exhibits, break-even lines, restored chapter closings, one name for the decision note, paper and lab hours reconciled; no number, link or heading lost; engine digest unchanged; previous edition kept byte for byte | Done; `publication/editions/2026-12-06/` holds the previous edition |
+| Voice sample | Executive perspective and §4.4 line-edited in place with one marked opinion paragraph; owner reads and corrects | Sample ready; waiting for the owner's read |
+| Line edit of the remaining chapters and three more marked opinions | Chapter by chapter under the corrected style; every caveat kept where first needed; full PDF and a list of marked sentences to the owner | Not started; follows the owner's read of the sample |
+| Design direction | Three directions drawn with the product's own figures at desktop and phone size | Done; parked by the owner until the paper lands |
 | Rebuild in the chosen direction | Engine files and reproduction digest unchanged; prediction, replay, exports and evidence labels preserved; browser suite updated and passing at both sizes; before and after screenshots | Not started |
 
 The redesign and the paper revision both land before the reader and domain sessions, which need the version readers will actually see. That moves those sessions later than December 9–11 unless the owner prefers to test the current build.

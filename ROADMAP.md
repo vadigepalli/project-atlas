@@ -26,6 +26,18 @@ The first implementation is a bounded sequence of events, not a calibrated whole
 
 **Next step: the owner works through the product.** Acceptance: one full episode and one adverse comparison at the owner's normal screen size, unaided; the owner can say what changed between arrangements and tell cash from exposure; the five questions in `docs/INDEPENDENT_REVIEW_2026-12-06.md` are answered. This precedes the reader and domain sessions of December 9–11, which need a build the owner has accepted. A licence choice is what makes the public repository open source and is needed before the December 18 decision.
 
+## Paper revision and product redesign — requested December 6
+
+| Step | Acceptance evidence | State |
+| --- | --- | --- |
+| Third paper review from five angles | Five reports and a synthesis with cross-checked counts; ranked changes; subtitle candidates | Done; `research/paper-review-3/` |
+| Owner decisions on the paper | Subtitle chosen; change list accepted or amended; first-person positions confirmed; a sample of the owner's own prose supplied | Waiting for the owner |
+| Revised reader edition | Written beside the current manuscript, not over it; every figure traced to the engine or the existing text; claims ledger unchanged or updated with reasons | Not started |
+| Design direction | Three directions drawn with the product's own figures at desktop and phone size | Done; owner chooses |
+| Rebuild in the chosen direction | Engine files and reproduction digest unchanged; prediction, replay, exports and evidence labels preserved; browser suite updated and passing at both sizes; before and after screenshots | Not started |
+
+The redesign and the paper revision both land before the reader and domain sessions, which need the version readers will actually see. That moves those sessions later than December 9–11 unless the owner prefers to test the current build.
+
 ## Current delivery tracks
 
 | Track | Implemented now | Remaining to December 18 |

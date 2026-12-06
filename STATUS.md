@@ -69,3 +69,9 @@ The owner explicitly approved three operating designs, a connected enterprise ep
 A second session reproduced the edition from clean source on a different machine, ran the full browser regression for the first time (27 of 30 at `ee81b33`), worked through the product at desktop and phone size, and closed eight findings in the operating workspace and one on the business-case page. Current checks: 84 unit tests, build, 30 episodes in 10 comparisons with an unchanged digest, and 40 of 40 browser runs. Engine, scenarios, figures, both manuscripts, the claim ledger, the study protocol and the review packs are unchanged. Record: `docs/INDEPENDENT_REVIEW_2026-12-06.md`.
 
 Still true: no live AI calls, no human reader or domain validation, no licence, no release. Five small questions are waiting for the owner in section 5 of that record. The owner's own walkthrough of the product has not happened yet and is the next step.
+
+## Third paper review and redesign directions — December 6
+
+Five AI desk reviews of the manuscript and companion are in `research/paper-review-3/` with a synthesis (`README.md`). All five recommend replacing the subtitle; the main findings are that the two-decision thesis is present but not claimed as the author's, the opening delays the case, the first person is not yet owned, and about a fifth of the text can move to appendices. One new inconsistency was found: the manuscript restores service at hour 20 or 74 and the lab's first episode at 28 or 82 for what reads as the same purchase, with no explaining sentence found in the companion. Nothing in either manuscript was changed.
+
+Three product design directions exist as screens on a private design canvas (not in the repository). No product source changed. The rebuild waits for the owner's choice of direction. See D-2026-12-06-19.

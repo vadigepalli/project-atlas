@@ -150,3 +150,13 @@ Figures new to the text are all derived from figures already printed or from the
 The edition as it stood before these additions is kept byte for byte in `publication/editions/2026-12-06/`. The reader review pack still pins that edition and is unchanged.
 
 The structural recommendations in `research/paper-review-3/README.md` remain as dated review findings; they are not adopted. Still to come under this decision: marked opinion sentences and a line edit for voice, sampled on the Executive perspective and §4.4 for the owner to read before it is applied elsewhere. Publication, provider, budget, push and merge gates are unchanged.
+
+## D-2026-12-06-21 — Owner asks to restart the thesis and the problem; nothing changed yet
+
+After reading the working PDF with the additions, the owner asked on December 6 to: lead with the fictional company, why it exists and what the reader can expect; address the guide to a company under about $1B in revenue with legacy processes working out its next step with AI, and not to the question of whether a given process needs AI; replace the supplier example; cut the citations; and start from scratch on the thesis and the problem, using a swarm of agents to see where to land.
+
+Done under this request, with no manuscript, engine or product source changed: six AI desk reviews and three AI role-plays of target readers in `research/thesis-reset/`, with a synthesis in its `README.md`. The coordinating session re-ran the worked-example figures on the unchanged engine and re-fetched two of the survey sources.
+
+Consequences for earlier decisions, pending the owner: the subtitle chosen under D-2026-12-06-20 and the highlighted opinion paragraph (O1) both rest on the framing the owner has now set aside, so both are open again. The sentence-level voice edit of the remaining chapters is on hold. The restructure the owner declined earlier is not revived by this entry; the landing proposes a different reshaping around the connected operating episode, and it needs the owner's decision before any text changes.
+
+Waiting for the owner: the thesis; how the paper opens; whether the seven-chapter reshaping is wanted; whether the honest next step may contain no AI; how to treat the small option prices in the episode; how to describe a reader under $1B beside a $1.3B Atlas; the subtitle. Publication, provider, budget, push and merge gates are unchanged.

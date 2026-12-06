@@ -77,7 +77,11 @@ The supporting example in report 5, two stock records that disagree, is where "w
 
 ## Citations
 
-See `6-citations.md` for the counts and the proposed rule.
+Counted in the main text (everything before the research notes): 39 external links to 34 sources, cited 43 times; 31 sentences whose main job is to qualify a source; 17 cross-references to the paper's own sections, 11 of them in the Executive perspective. Chapters 1 and 6 hold 21 of the 39 links. By role: 7 sources carry an argument, 7 credit a borrowed idea, 5 add colour and 15 are there to show the homework.
+
+Proposed rule: name a source in the chapters only where the chapter's argument rests on its finding (at most one per chapter) or where the page uses someone else's framework. Every other source becomes a plain sentence with a numbered note at the back, and the method and limits of each source live in its note.
+
+Applied, that leaves five named sources in the chapters, no links in running text and 26 numbered notes. No borrowed idea loses its credit and no figure loses its support. If Chapters 1 and 6 move to a research note as proposed above, most of the remaining citations move with them. Plain superscript markers need no change to the PDF script.
 
 ## Limits
 

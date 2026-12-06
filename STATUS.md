@@ -83,3 +83,7 @@ The owner declined a restructuring revision and approved additions only (D-2026-
 Verified on this state: typecheck, 84 unit tests, build, 40 browser runs with the tests unedited, engine digest `dc1374d7…0a12` unchanged, PDF rendered at 50 pages, and a before/after comparison showing no number, link, heading or code span lost. Length is 16,265 words against 15,709 before.
 
 Not done: the voice edit outside the sample, three further marked opinion sentences and the first-person author note, all waiting for the owner's read of the sample. A highlighted sentence is proposed wording and must not be released until the owner has accepted or struck it. The reader review pack still pins the previous edition, kept in `publication/editions/2026-12-06/`. Nothing has been pushed or published.
+
+## Thesis reset — December 6
+
+The owner read the working PDF and asked to restart the thesis and problem for a reader at a company under about $1B with legacy processes (D-2026-12-06-21). Nine AI reports and a synthesis are in `research/thesis-reset/`. Proposed landing: find what decides the result, then choose among a few priced moves; open on Atlas and one rig breakdown; make the connected operating episode the spine; move literature positioning and the study protocol to a research note; keep five named sources in the chapters. No manuscript text has changed since the voice sample. The subtitle, the highlighted paragraph and the remaining voice edit wait on the owner's decisions.

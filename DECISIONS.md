@@ -160,3 +160,13 @@ Done under this request, with no manuscript, engine or product source changed: s
 Consequences for earlier decisions, pending the owner: the subtitle chosen under D-2026-12-06-20 and the highlighted opinion paragraph (O1) both rest on the framing the owner has now set aside, so both are open again. The sentence-level voice edit of the remaining chapters is on hold. The restructure the owner declined earlier is not revived by this entry; the landing proposes a different reshaping around the connected operating episode, and it needs the owner's decision before any text changes.
 
 Waiting for the owner: the thesis; how the paper opens; whether the seven-chapter reshaping is wanted; whether the honest next step may contain no AI; how to treat the small option prices in the episode; how to describe a reader under $1B beside a $1.3B Atlas; the subtitle. Publication, provider, budget, push and merge gates are unchanged.
+
+## D-2026-12-06-22 — Reshaping approved; chapters drafted one at a time, opening first
+
+Owner on December 6, after the thesis-reset synthesis: "go ahead with the reshaping, draft the new opening first. will do one chapter at a time."
+
+This accepts the landing in `research/thesis-reset/README.md`: the two-step thesis (find what decides the result; then choose a move), the opening on Atlas and one breakdown, the connected operating episode as the spine, the seven-chapter shape, and the citation rule. It supersedes, for the reshaped guide, the earlier direction to leave the working edition's structure untouched (D-2026-12-06-20). That edition and its additions remain in `publication/playbook.md` and in `publication/editions/2026-12-06/`.
+
+How it is being done: each chapter is drafted in `publication/reshape/` for the owner to read before the next is started. The live manuscript, the app, the PDF script and the tests are not changed until the owner accepts the chapters and asks for them to be moved in.
+
+The owner did not answer three of the open questions, so the drafts use the handling recommended in the synthesis until told otherwise: the current subtitle is kept with an audience line under it; the episode's setup prices are kept and explained as teaching amounts, with no engine change; the reader is described as mid-sized, up to around a billion, and the approved $1.3B profile is unchanged. Chapter 1 carries one highlighted opinion sentence (O2) for the owner to keep or strike. Publication, provider, budget, push and merge gates are unchanged.

@@ -3,7 +3,7 @@
 Paste the following into Claude Code after opening the supplied repository snapshot:
 
 ```text
-Continue Project Atlas from this repository snapshot. Start by reading AGENTS.md, CLAUDE.md, PROJECT_CONTEXT.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/CHAT_HANDOFF_2026-12-06.md, docs/OPERATING_LAB_DESIGN.md, docs/OPERATING_LAB_WALKTHROUGH.md, docs/OPERATING_LAB_VERIFICATION.md, and the two operating-lab review reports. Treat repository state and these files as the source of truth; the chat handoff summarizes today's discussion but is not a verbatim transcript.
+Continue Project Atlas from this repository. Start by reading AGENTS.md, CLAUDE.md, PROJECT_CONTEXT.md, STATUS.md, ROADMAP.md, DECISIONS.md, docs/CHAT_HANDOFF_2026-12-06.md, docs/CHAT_TRANSCRIPT_2026-12-06.md, docs/OPERATING_LAB_DESIGN.md, docs/OPERATING_LAB_WALKTHROUGH.md, docs/OPERATING_LAB_VERIFICATION.md, and the two operating-lab review reports. The transcript preserves the visible user prompts and substantive assistant answers from today's conversation, including the earlier model's discussion. Treat current repository state and decision files as authoritative where historical conversation proposals differ.
 
 The direction is owner-approved: preserve the broad synthetic enterprise, use procurement as the first deep example, and extend Atlas Lab into an ambitious, carefully designed operating workspace. The current integrated edition has three operating designs, a connected enterprise episode, matched comparisons, a decision brief, replayable synthetic scenarios, and an executable companion paper. The target remains December 18, 2026.
 

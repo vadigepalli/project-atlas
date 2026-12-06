@@ -102,3 +102,13 @@ The owner selected **The Enterprise, Reworked**, requested a good subtitle, and 
 ## D-2026-12-06-14 — Prior-book continuity and public author bio
 
 In response to the author-note question, the owner authorized using his **The Enterprise Brain** bio, confirmed coauthorship, and requested that we read the book as we build this work. A local published EPUB and author-bio document were found. Read the entire book through assigned coverage and retain a chapter-level crosswalk. Use a concise, sourced public bio and credit the book's shared authorship; do not copy the book into the repository or release packet. Atlas remains a separate initiative, with no inferred coauthor/employer endorsement. This authorization permits public employer names in the bio, not private organizational evidence or copied anecdotes as Atlas results.
+
+## D-2026-12-06-15 — Operate and redesign the enterprise
+
+The owner accepted the proposal to make Atlas an open, inspectable enterprise people can operate, redesign and challenge, and directed a swarm across three operating designs, a connected enterprise episode and an executable paper. Preserve the established edition; build the new layer on `codex/atlas-operating-lab` from `953cebf`. The three designs are existing arrangements, assistance within existing arrangements and selected organizational redesign. The connected episode links restoration, recurring work and investment, with persistent state and competing objectives. This expands executable product scope beyond procurement while keeping the bounded procurement study separate.
+
+Implementation choice within the approved plan: extend the existing TypeScript/Vite application with a deterministic operating-episode module, an interactive route and companion argument; keep all six existing areas. New timing/cost/capacity relationships are explicit synthetic assumptions, not sourced industry estimates or AI results. State changes, comparison inputs, costs and failure conditions must be inspectable. Product quality is the current emphasis; distribution remains deferred. December 18 remains the target. No paid calls or release actions are authorized.
+
+## D-2026-12-06-16 — Deliberate product design
+
+The owner rejected a product that visibly looks casually AI-generated and requested ambitious design quality. A dedicated design pass replaces the initial long hero/card/form layout with an operating workspace and refines the shared application shell. Preserve the working engine, controls, prediction/reflection, comparison, validated replay and exports. Verify actual desktop/mobile layouts and all prior areas. See `docs/PRODUCT_DESIGN_DIRECTION.md`. This is authorized local product refinement, not publication approval.

@@ -1,5 +1,13 @@
 # The Enterprise, Reworked and Atlas Lab
 
+## Operating-lab expansion — owner authorized December 6, 2026
+
+The owner explicitly approved building the larger ambition: three operating designs, a connected enterprise episode and an executable paper, using a swarm, while preserving prior work and rigor toward December 18. This supersedes the earlier procurement-only executable boundary for this new product layer. Local design, implementation, integration, tests and editorial additions within that scope are authorized; do not ask to approve the same plan again. Current branch: `codex/atlas-operating-lab`, created from `953cebf` on `codex/atlas-enterprise-build`.
+
+Build the same fictional enterprise under existing arrangements, assistance within existing arrangements, and selected organizational redesign. Connect restoration, recurring work and investment decisions with persistent consequences and explicit assumptions. No preferred operating design must win. These are simulated design alternatives, not the procurement experiment's A/B/C information arms or evidence of measured AI performance. Keep that existing study, approved profile, manuscript and prior review history intact. New fictional extensions must be labeled and documented. Preserve capable conventional alternatives, transition/maintenance costs, separate authority and technical qualification, inspectable formulas and adverse conditions. User emphasis is product/work quality; distribution is deferred.
+
+The existing publication, paid-provider/budget and external-action gates remain. No paid calls, push, merge, deployment, public sharing or outreach is authorized by this expansion. Prior book/bio rules remain in force. Target December 18 remains a release decision, not automatic permission to publish.
+
 ## Owner-authorized build — December 6, 2026
 
 The owner reviewed the conclusions and explicitly chose to retain the original broader enterprise experience, with procurement as the first deep example, applying the research rigor and using parallel agents. This supersedes the implementation hold and the proposed reduction to a narrow-only product. Local implementation, manuscript drafting, tests and integration are authorized. Keep the approximately 50-page publication ambition and six connected experience areas; distinguish mapped enterprise breadth from executable/validated workflow depth. Review conclusions and dissent remain historical evidence, not overwritten.

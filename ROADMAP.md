@@ -2,6 +2,20 @@
 
 Updated December 6, 2026. The owner reviewed the eight reports and retained the original broader enterprise experience with procurement as the first deep case. Parallel local implementation is authorized. Paid model runs are explicitly deferred until provider and budget are chosen. No push, publication, deployment or merge is authorized.
 
+## Operating-lab expansion — December 6
+
+The owner approved the larger product ambition: operate, redesign and challenge the enterprise across three simulated operating arrangements, one connected episode and an executable paper. Distribution is deferred. Work continues on `codex/atlas-operating-lab`; the existing edition is preserved at `953cebf` and in its delivery artifacts.
+
+| Product increment | Acceptance evidence |
+| --- | --- |
+| Three operating designs | Identical external conditions, inspectable design differences, common constraints, explicit setup/recurring/transition assumptions; no preferred winner |
+| Connected episode | Restoration, preparation for recurrence and investment decisions carry cash, inventory, workload and unresolved exceptions forward |
+| Redesign interaction | User can change the arrangement through valid choices, see prerequisites and consequences, reset and export an inspectable trace |
+| Executable argument | Prediction before outcome; proposition, trace, counterexample, revised judgment and own-work decision brief linked to actual simulation |
+| Integrated candidate | Existing six areas still work; meaningful engine/adversarial/browser checks; responsive inspection; source and result manifests |
+
+The first implementation is a bounded sequence of events, not a calibrated whole-company digital twin. The new operating-design comparison does not replace the existing narrower scientific protocol. Complete local integration and adversarial review first, then use the December 9–17 checkpoints below for domain/reader challenge, authorized empirical work and release preparation. Finish the actual candidate before requesting release approval. A mapped enterprise, simulated consequence, software test, human review and measured AI result remain different forms of evidence.
+
 ## Current delivery tracks
 
 | Track | Implemented now | Remaining to December 18 |

@@ -28,8 +28,8 @@ test.afterEach(async ({page}) => {
   expect((page as Page & {atlasErrors?: string[]}).atlasErrors ?? [], 'Uncaught JavaScript errors').toEqual([]);
 });
 
-test('all six areas navigate, retain evidence labels and fit the viewport', async ({page}) => {
-  await page.goto('/');
+test('all six preserved areas navigate, retain evidence labels and fit the viewport', async ({page}) => {
+  await page.goto('/#enterprise');
   await expect(page.getByRole('heading', {name: /The enterprise, made visible/})).toBeVisible();
   await expect(page.locator('.top-status')).toContainText('No live AI runs');
   await noPageOverflow(page);

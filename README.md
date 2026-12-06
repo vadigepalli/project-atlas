@@ -1,17 +1,18 @@
 # Atlas Lab and The Enterprise, Reworked
 
-Explore a fictional enterprise, follow its work across functions, and inspect the first deep procurement example. The original broad vision is retained with explicit boundaries between mapped processes, executable simulation and empirical evidence.
+Operate a fictional enterprise, change how its work is organized, and inspect what follows. The connected operating lab extends the existing enterprise map, procurement engine and manuscript; mapped breadth, executable simulation and empirical evidence remain distinct.
 
-**Current state:** integrated local working edition on `codex/atlas-enterprise-build`. The owner reviewed the eight research reports and authorized the broad build. No live AI experiment, public deployment, push or merge has occurred. December 18, 2026 remains the release target, subject to the gates in [ROADMAP.md](ROADMAP.md).
+**Current state:** operating-lab working edition on `codex/atlas-operating-lab`; prior author-review edition preserved at `953cebf`. The owner reviewed the eight research reports and authorized the broad build. No live AI experiment, public deployment, push or merge has occurred. December 18, 2026 remains the release target, subject to the gates in [ROADMAP.md](ROADMAP.md).
 
 ## What is implemented
 
+- **Operate and redesign:** three operating designs, five external conditions and three connected checkpoints in an illustrative 30-day period. Restore service, redesign recurring work and choose an investment; retain cash, inventory, service exposure, review effort and exceptions. Inspect matched comparisons, record predictions/revisions, export a decision brief and reconstruct a saved episode locally.
 - **Enterprise:** nine functions, twenty mapped processes, twelve rigs, financial model, leadership, connected value flows and eleven systems.
 - **Workflows:** searchable process catalog with dependencies and records; twenty executable procurement teaching cases across ten exception families.
 - **Organizational design:** five questions, common policy controls and an equal-fact serialization pilot. This is not yet the broader semantic representation experiment.
 - **Experiments:** conventional baselines, independently reconstructed outcome checks, trace exports, draft protocol and a provider-neutral runner tested only with mocks.
 - **Economics:** contract-state and critical-path sensitivity, explicit cost allocations, and loading a comparison from the current procurement case.
-- **Field guide:** full broad working manuscript, claim ledger, six downloadable templates, chapter reader and printable edition. Approximately fifty designed pages remains the editorial target, not a claim about this draft.
+- **Field guide:** preserved 49-page working manuscript, claim ledger, six templates and new executable-paper companion. The companion links the operating decisions to predictions, trace inspection, counterexamples and revised judgment.
 
 Atlas Industries and every operational entity, transaction and financial figure are fictional. An order is not authorization to repair or resume operations. No real industrial or procurement systems are connected.
 
@@ -33,9 +34,11 @@ npm test
 npm run build
 npm run baseline
 npm run experiment:prepare
+npm run operating:reproduce
 ```
 
-- `npm test` checks data, authority, eligibility, timing, independent evaluation, economics and mock-runner boundaries.
+- `npm test` checks data, authority, eligibility, timing, independent evaluation, economics, mock-runner boundaries and the connected episode. Independent operating tests also traverse 3,360 finite completed paths; these are software paths, not independent business cases.
+- `npm run operating:reproduce` writes 30 deterministic teaching episodes in ten matched comparisons under `output/operating/`, with exact replay checks and source hashes. Zero live AI calls; these outputs do not execute or replace the planned procurement study.
 - `npm run baseline` exports 180 deterministic executions: twenty teaching cases × three strategies × three presentations. Artifacts include full records, evaluations, failures, source hashes and a semantic result digest. The app's quick suite runs sixty executions under B only. Neither is AI effectiveness evidence.
 - `npm run experiment:prepare` prints an explicitly draft, unregistered plan. No provider is installed or contacted. The owner chose to defer provider and spending decisions. The present provider-study freeze is blocked pending independent semantic/protocol review and a separately reviewed evaluation dataset.
 - Provider integration must preserve a persistent plan-wide budget owner and full episode evidence; mocks do not establish remote billing or cancellation guarantees.
@@ -65,6 +68,8 @@ This generates HTML, PDF and a source manifest in ignored `output/pdf/`. It neve
 | [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) | Shared current agent instructions and preserved historical rules |
 | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md), [STATUS.md](STATUS.md) | Context and observed state |
 | [ROADMAP.md](ROADMAP.md), [DECISIONS.md](DECISIONS.md) | Dated milestones, owner direction, implementation choices and history |
+| [docs/OPERATING_LAB_DESIGN.md](docs/OPERATING_LAB_DESIGN.md), [docs/PRODUCT_DESIGN_DIRECTION.md](docs/PRODUCT_DESIGN_DIRECTION.md) | Current operating-lab implementation and product design |
+| [company/operating-episode.md](company/operating-episode.md), [publication/operating-lab.md](publication/operating-lab.md) | Synthetic operating specification and executable argument |
 | [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) | Shared design and parallel work ownership |
 | [docs/BUILD_VERIFICATION.md](docs/BUILD_VERIFICATION.md) | Integrated verification and remaining release gates |
 | [docs/INDEPENDENT_BUILD_REVIEW.md](docs/INDEPENDENT_BUILD_REVIEW.md) | Independent adversarial findings and verified remediation |

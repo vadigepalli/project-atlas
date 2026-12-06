@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit",
     "baseline": "node --import tsx scripts/run-baselines.ts",
     "experiment:prepare": "node --import tsx scripts/prepare-experiment.ts",
-    "publication:render": "node --import tsx scripts/render-publication.ts"
+    "publication:render": "node --import tsx scripts/render-publication.ts",
+    "operating:reproduce": "node --import tsx scripts/run-operating.ts"
   },
   "engines": {
     "node": ">=22.12.0"

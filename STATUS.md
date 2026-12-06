@@ -2,7 +2,7 @@
 
 Updated December 6, 2026. Target first release: December 18, 2026.
 
-**Current phase: authorized broad build; integrated local working edition.** The owner reviewed the thesis findings, retained the original enterprise vision, chose procurement as the first deep example and requested parallel execution. The implementation hold is satisfied. Paid model comparisons are deferred by explicit owner choice; publication and merge remain approval-gated.
+**Current phase: owner-authorized operating-lab expansion in progress; prior integrated edition preserved.** The owner reviewed the thesis findings, retained the original enterprise vision, chose procurement as the first deep example and requested parallel execution. The implementation hold is satisfied. Paid model comparisons are deferred by explicit owner choice; publication and merge remain approval-gated.
 
 ## Actual state
 
@@ -18,7 +18,7 @@ Updated December 6, 2026. Target first release: December 18, 2026.
 | Intervention | Runtime remains serialization pilot. v0.2 design and 20 new candidate records prepared and AI-audited; integration, adjudication and freeze pending |
 | Manuscript | Complete broad working draft of approximately 15,000 words plus claim ledger, templates and printable edition; not externally validated or released |
 | Local stack | TypeScript + Vite, no hosted database or login; pinned dependencies and repeatable build |
-| Branch | `codex/atlas-enterprise-build`, based on local review commit `b9e6554` |
+| Branch | `codex/atlas-operating-lab`, from author-review edition `953cebf`; prior build branch preserved |
 | Remote | No push, merge, deployment or publication |
 | Exposure | Baseline remote remains public and tracks private history. No visibility/history remediation performed |
 
@@ -59,3 +59,7 @@ Focused revisions bring the purchase-versus-AI-investment distinction and the th
 At the owner's request, three reading agents collectively read all 25 chapters of the published *The Enterprise Brain* and inspected its 26 substantive figures; the coordinating agent read front/back matter and integrated the findings. This is partitioned AI reading, not independent validation of the book's evidence. The manuscript now connects its outcome-first discipline, governor role and observable evidence to that shared prior work. The owner-authorized public bio and coauthor credit are included, with no inferred endorsement. Source book files and extracts remain excluded from delivery.
 
 The full-paper review supports an owner-review edition. It does not establish human usefulness, recall, virality, reputation or AI efficacy. See [review synthesis](research/reworked-review/README.md) and [actual checks](docs/REWORKED_EDITION_VERIFICATION.md). Current PDF: 49 pages. No live calls or external sessions occurred.
+
+## Operating-lab build — December 6, integrated owner-review edition
+
+The owner explicitly approved three operating designs, a connected enterprise episode and an executable paper. The integrated local edition is available on `codex/atlas-operating-lab`; deterministic engine, workbench, matched comparisons, decision brief, export/replay, companion paper and adversarial review are complete. Distribution is deferred. Verification and limitations are recorded in `docs/OPERATING_LAB_VERIFICATION.md`; design findings are in `docs/OPERATING_PRODUCT_REVIEW.md`. The existing procurement study, approved profile and 49-page manuscript remain preserved. This is ready for owner review, not public release: human/domain validation, privacy/licensing decisions and any live-model study remain future gates. December 18 remains the target.

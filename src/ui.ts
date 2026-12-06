@@ -5,6 +5,7 @@ export function download(name: string, content: string, type='text/plain') {
 }
 export function icon(name: string) {
  const paths:Record<string,string>={
+ operate:'<path d="M3 6h18M3 12h18M3 18h18M7 3v6m10 0v6M9 15v6"/>',
  enterprise:'<path d="M3 21V7l9-4 9 4v14M3 11h18M8 11v10m8-10v10M1 21h22"/>',
  workflows:'<rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="15" width="7" height="6" rx="1"/><path d="M6 9v9h9m-3-3 3 3-3 3"/>',
  harness:'<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7 5l10 5"/>',

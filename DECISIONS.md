@@ -80,3 +80,9 @@ The private-only schedule, original capacity and research wording have been supe
 | --- | --- |
 | Stack for the slice | Python with SQLite and plain scripts; add a web UI only when an experiment needs one |
 | Agent team | Three roles: researcher (public sources into Atlas facts), builder, and a skeptic that checks integrity and challenges results |
+
+## D-2026-12-06-09 — Full evidence and voice revision
+
+Owner instruction: research public X and web material first, including consulting and empirical studies; then use agents for a full practitioner-voice edit and a third group to challenge virality and reader value. The three stages were performed locally by nine separately assigned AI agents. Twenty source records were selectively integrated, with primary citations, study-version corrections and limits. The original enterprise vision and procurement-first depth remain.
+
+Editorial choices within that instruction: preserve the three reader questions; add a distinct synthetic AI-versus-rules ledger, a completed next-decision note and concrete AP transfer facts; align the sixth template as a roadmap plus go/no-go record; move internal release logistics to provenance. These teaching additions do not change the approved company profile or engine. Agent desk review cannot establish virality, human learning or exact author voice; those remain open. Provider/budget deferral and no-publish/no-merge instructions are unchanged.

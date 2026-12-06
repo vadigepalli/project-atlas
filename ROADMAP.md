@@ -10,7 +10,7 @@ Updated December 6, 2026. The owner reviewed the eight reports and retained the 
 | Application | Six connected areas; responsive local preview; downloads and interactive procurement/economics | External reader walkthrough, release accessibility check and final polish |
 | Procurement | Twenty teaching cases, common controls, three conventional strategies, independent history evaluator | Separate independently challenged evaluation set; qualification of domain fidelity |
 | Experiments | Reproducible deterministic runner; provider-neutral boundary, mock tests, plan-bound budgets, draft protocol | Independently reviewed intervention, frozen dataset/prompts/thresholds, provider and spending choice, then actual model comparison |
-| Publication | Full ~10,000-word broad manuscript, claim ledger, six templates, printable working edition | Editorial/domain review, exhibits and editing toward ~50 designed pages; replace no-results section only with genuine evidence |
+| Publication | Full ~14,700-word manuscript; complete voice edit; source-backed evidence pack; fresh AI reader reviews; aligned six templates and printable edition | Owner voice assessment, human reader/domain challenge and final design; replace no-results section only with genuine evidence |
 | Release | Local branch, clean-source reproduction, source/asset separation, private-file serving checks | Existing archive exposure remediation, final licenses, release-candidate reproduction and explicit release/merge approval |
 
 ## Dated checkpoints

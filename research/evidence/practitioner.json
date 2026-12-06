@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P-01",
+    "title": "How to Conduct an AI Discovery Across a $350M Enterprise",
+    "author": "Josh (@joshcons0)",
+    "url": "https://x.com/joshcons0/status/2128652575113134575",
+    "date": "2026-12-03 (displayed date; timezone unspecified)",
+    "sample": "Hypothetical enterprise; no measured deployment sample.",
+    "design": "Practitioner guidance and illustrative enterprise discovery, not an empirical study.",
+    "finding": "An enterprise discovery argument connects work-level investigation to business priorities and a portfolio of potential interventions.",
+    "limitations": "The company is explicitly hypothetical. No numerical outcome, measured implementation effect or validation of Atlas follows from this source. Methodological overlap must be credited.",
+    "implication": "Retain the transaction-to-enterprise discovery approach already credited in Atlas; make the reader collect evidence for a decision rather than reproduce a discovery checklist.",
+    "placement": "Existing citations in publication/playbook.md §§3.4, 4.1 and 5.6; avoid expanding into a parallel 17-step structure.",
+    "access": "Original-page main article, including hypothetical-company label and sections 1–17, verified by root browser review recorded in research/sources/josh-discovery.md on 2026-12-06. Embedded image tables were not transcribed or used. This reviewer relies on that explicit shared verification record; web fetch/mirror failures are not evidence."
+  },
+  {
+    "id": "P-02",
+    "title": "Reflexive AI usage is now a baseline expectation at Shopify",
+    "author": "Tobi Lütke (@tobi)",
+    "url": "https://x.com/tobi/status/1909251946235437514",
+    "date": "2025-04-07",
+    "sample": "Public management memo concerning Shopify; no evaluated employee sample.",
+    "design": "Primary company policy announcement published by its author; not causal or outcome evidence.",
+    "finding": "The memo makes AI use an expectation, connects it to performance and peer reviews, calls for sharing successes and failures, and asks teams seeking resources to explain why AI cannot meet the need.",
+    "limitations": "A stated policy does not establish implementation quality, productivity, profitability or employee response. Exceptional multiplication claims are not used. The policy's consequences and suitability for Atlas remain questions.",
+    "implication": "Expose adoption incentives: does a pilot reward a useful business outcome and an honest negative result, or merely visible AI use? Treat any risk of suppressed failures as an Atlas hypothesis, not an observed Shopify outcome.",
+    "placement": "§2.4 incentives, with a short callback in §7.3 rollout decisions.",
+    "access": "Full original X article read in Chrome on 2026-12-06 by this reviewer, reached through the author's original memo post https://x.com/tobi/status/1909231499448401946. Independently verified by root reviewer. Private internal links were not accessed."
+  },
+  {
+    "id": "P-03",
+    "title": "Posts on retaining meaningful human work and experimenting with augmentation",
+    "author": "Ethan Mollick (@emollick)",
+    "url": "https://x.com/emollick/status/2124342498625740988",
+    "date": "2026-11-21 (root browser displayed date; timezone unspecified)",
+    "sample": "None; public argument about task and interface design.",
+    "design": "Practitioner/researcher opinion in an original X post and author reply; not a measured treatment effect.",
+    "finding": "Mollick argues that increasing model capability should prompt redesign of tasks and interfaces around human work, and that effective augmentation needs experimentation rather than treating people as the residual task list.",
+    "limitations": "The posts do not establish which work allocation succeeds or the magnitude of any benefit. The quoted chart and its empirical claims have not been evaluated here and must not be imported as evidence.",
+    "implication": "Add a second pass to the procurement design: after delegating work, inspect the job left for the buyer and approver. Test whether they retain enough context, time and authority to challenge the recommendation.",
+    "placement": "§1.2 design choices, §3.3 authority, or §4.6 decision contract; choose one main placement to avoid repetition.",
+    "access": "Root reviewer verified original post and author reply in browser on 2026-12-06: https://x.com/emollick/status/2124343640507977874. This review uses the root's explicit verification; a secondary mirror was a discovery lead only."
+  },
+  {
+    "id": "P-04",
+    "title": "Detecting the Secret Cyborgs",
+    "author": "Ethan Mollick",
+    "url": "https://www.oneusefulthing.org/p/detecting-the-secret-cyborgs",
+    "date": "2023-06-18",
+    "sample": "Anecdotal observations and an explicitly unscientific social-media poll; no representative sample used here.",
+    "design": "Original practitioner essay about disclosure incentives, with illustrative observations.",
+    "finding": "The essay identifies reasons employees may hide AI use, including concerns about policy, reputation and job security, and argues that organizations need incentives and trust to learn from employee experimentation.",
+    "limitations": "This does not estimate the prevalence of hidden use or prove any incentive intervention works. Poll proportions, broad productivity ranges and dated product/privacy assertions are excluded.",
+    "implication": "Ask how discovery creates a safe, approved way to surface actual work and unsuccessful experiments, and what happens to time saved. Do not request confidential examples or encourage unapproved tool use.",
+    "placement": "§2.4 incentives and one concrete question in §4.8 first working session.",
+    "access": "Original essay main text read through web retrieval on 2026-12-06; no paywall bypass or mirror attribution."
+  },
+  {
+    "id": "P-05",
+    "title": "Here's how I use LLMs to help me write code",
+    "author": "Simon Willison",
+    "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/",
+    "date": "2025-03-11",
+    "sample": "One experienced developer's self-reported practices and examples.",
+    "design": "First-person practitioner account, not a controlled productivity study.",
+    "finding": "Willison emphasizes testing generated work. His deployment example still requires human diagnosis and correction, illustrating that generated output is only part of completing a task.",
+    "limitations": "A selected developer case cannot estimate enterprise productivity, supervision costs or ROI. Reported timing and model charges are not generalized, and current model capability is not inferred from a 2025 account.",
+    "implication": "In Atlas, measure reviewer effort, correction and takeover through completion. Require the buyer to check supplier evidence and exceptions before accepting the recommendation; account for that time in the economic ledger.",
+    "placement": "§5.4 legitimate-outcome cost and §6.4 trajectory scoring; one main citation with a concise cross-reference.",
+    "access": "Original author post read through web retrieval on 2026-12-06, including the testing section and deployment debugging example."
+  }
+]
